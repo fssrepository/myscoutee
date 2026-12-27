@@ -1,6 +1,8 @@
 # Archived development proposals
 
-Work on these proposals was cancelled on 2026-12-22. The descriptions below preserve the original scope for reference.
+The first two sections preserve proposals cancelled on December 22, 2026.
+They use the original task numbers. [December decisions](#december-decisions)
+record why other ideas were set aside.
 
 ## MSC-142 · 1.6.1 stabilization and redesigns
 
@@ -62,3 +64,43 @@ Record script names, requests, transferred and decoded bytes and cache hits.
 Trace unexpected dependencies through Initiator and the build graph, including
 shared imports, re-exports and type-only imports. Batch the functional checks
 across the affected screens. Run profiles and npm builds serially.
+
+## December decisions
+
+### Updating only the website
+
+On December 22 we stopped and reverted an attempt to move web serving
+rules to the frontend. The [frontend workflow](https://github.com/fssrepository/myscoutee-frontend/blob/v1.6.1/.github/workflows/frontend.yml)
+already builds the website and Android app independently of Backend.
+The [nginx image](../../../server/docker/images/nginx/prod/Dockerfile) also
+contains the [rules for forwarding API, WebSocket, MCP and payment requests](../../../config/nginx/http/routing.conf).
+Moving the entire configuration would make the frontend responsible for
+server changes. Moving only the static files and cache rules would still
+leave Backend assembling that image.
+
+At the time, every [deployment option](../../../.github/workflows/partial.yml)
+included the server. A website-only release would also require a change
+to those options.
+
+### Other decisions
+
+| Idea | Why it was set aside |
+| --- | --- |
+| Hide Friends Only and Host Only in Lite (Dec 16) | The decision was to hide Calendar and Affiliate only. Keep the saved visibility choices. The proposed profile layout changes where the controls appear. |
+| Replace Go `net/http` with `fasthttp` (Dec 19) | With database reads the improvement did not repeat. The adapter also stalled the WebSocket handshake and delayed cancellation. See the [HTTP comparison](server-performance-1.6.0.md#http-server-decision). |
+| Use Hyper directly in Rust (Dec 19) | The [in-memory comparison](server-performance-1.6.0.md#http-server-decision) showed the same p95. No database-backed gain was established to justify replacing Axum routing and validation. |
+| Reduce Rust worker threads or limit memory allocation arenas (Dec 19) | [Reducing Tokio workers from 12 to 2](server-performance-1.6.0.md#rust-monolith-controls) did not reliably save memory. Limiting glibc arenas saved memory but increased response times and reduced throughput. |
+| Wrap every Base server language in one package format (Dec 20) | The first attempt added different names and extra steps to local development. The [Base build matrix](https://github.com/fssrepository/myscoutee-base/blob/v1.6.1/config/packaging/packages.py) now versions targets together and preserves each language's package layout. |
+| Move the 1.6.0 tag to squash older MSC-141 commits (Dec 22) | Published web, APK and server manifests already identify the original revision. Moving the tag would invalidate that match. |
+| Replace LLD with mold (Dec 26) | The [paired Template link test](server-performance-1.6.0.md#what-changes-the-result) saved 91 ms. [MSC-144](server-performance-1.6.0.md#msc-144-rust-release-builds) traced the faster repeat builds to cached code. The release compiler settings stayed fixed. |
+| Add an Admin / Operator switch (Dec 26) | Separate accounts were chosen for the release on December 23. The proposed switch for users with both permissions was dropped. |
+
+### Pagination and data loading
+
+The December 17 attempt changed many clients and queries at once during
+the Go and Rust port. It was reverted. On December 19 we kept the focused
+[list query fixes](server-performance-1.6.0.md#msc-136-backend-list-latency)
+and [client fixes](server-performance-1.6.0.md#msc-137-javascript-loading-and-page-requests).
+Changes to how clients request pages were deferred for review one screen
+at a time. If shared imports change, compare [cold and warm JavaScript loads](#javascript-loading-at-sign-in-and-on-first-use)
+at sign-in and when opening the affected list.

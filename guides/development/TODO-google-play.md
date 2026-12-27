@@ -41,7 +41,7 @@ download directory so a previous signed output cannot be overwritten.
 ## Application development
 
 Develop and test these features in Go and Angular, including any affected
-shared code. Record [server language gaps](TODO.md#server-language-gaps)
+shared code. Record [server language gaps](reference/server-language-gaps.md)
 for reference in case we switch backends.
 
 ### Profiles and contacts
