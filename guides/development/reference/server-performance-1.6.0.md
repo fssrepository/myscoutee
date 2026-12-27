@@ -1276,6 +1276,145 @@ The batches used different revisions and cache states. Compare large
 differences within a batch. These timings do not predict the cost of a
 single-file incremental build or the startup time of a process in isolation.
 
+## MSC-144 Rust release builds
+
+On December 26, 2026 the full server took 28.6 seconds with mold, a fresh
+Cargo target and a populated Kache store. Starting both caches empty took 321.1
+seconds with the same tools, compared with 336.4 seconds using plain
+Cargo. Template was faster cold with plain Cargo.
+
+Keep Cargo and LLD as the default. Kache is useful on persistent builders
+that often lose the Cargo target or rebuild unchanged crates. Repeating
+the unchanged plain Backend build took 2.54 seconds. Docker reused its
+build layer, skipped Cargo and exported the same executable.
+
+### Empty target versus empty compiler caches
+
+Each cell gives elapsed seconds from Buildx invocation through local
+executable export, followed by Cargo time in parentheses. The repeat used
+the same sources and Kache store with a second empty Cargo target. Each
+build in the table ran Cargo. The Docker layer cache could not supply the
+compiled application.
+
+| Product | Builder | Cold, seconds | Repeat, seconds | New hits / misses on repeat |
+| --- | --- | ---: | ---: | ---: |
+| Backend | Cargo + LLD | 336.4 (331) | — | — |
+| Backend | Kache + mold | 321.1 (312) | 28.6 (9.77) | 390 / 0 |
+| Template | Cargo + LLD | 197.8 (190.4) | — | — |
+| Template | Kache + LLD | 230.1 (214.8) | 23.6 (15.23) | 369 / 0 |
+| Template | Kache + mold | 218.3 (212) | 21.9 (7.14) | 369 / 0 |
+
+All cold Kache runs had zero hits. The repeats produced byte-identical
+executables within each pair. The counts are differences between cumulative
+Kache reports. The counters track compiler requests. The Backend
+store reported about 1 GiB of blobs under a 4 GiB limit. These measurements
+exclude transferring the store to a different CI runner.
+
+### What changes the result
+
+- **Linker.** On the same Template object files, the median final link
+  took 270 ms with LLD 23.1.5 and 179 ms with mold 3.1.0, a 91 ms saving.
+  The compiler driver ran LLD, mold, mold, LLD twice on identical inputs.
+  We verified the linker in each executable's ELF comment.
+  Sampling the plain Backend build every 20 ms put its final LLD invocation
+  at about 0.71 seconds.
+- **Application edit.** With third-party dependencies retained in both
+  targets, changing one error string in Template took 89 seconds in Cargo
+  with LLD alone and 27.66 seconds with Kache and LLD (34.0 seconds
+  including export). Kache recorded one hit for Base and one miss for the
+  application. Both binaries contained only the updated message. We compare
+  Cargo times because a missing linker timing file required a separate
+  export of the first compiled layer. The linker experiment above was a
+  separate run.
+- **Backend edit.** With the full application, Kache and mold reused Base
+  and rebuilt the edited server in 225.3 seconds including export. The
+  executable contained the backdated change. Other work on the host
+  increased memory pressure during this run. Treat this as an example of
+  a partial cache hit.
+- **Base edit.** Changing a Base startup string with the original Template
+  sources caused two misses. The 97.8-second build included the new Base
+  string and excluded the old one. Returning to the original inputs
+  restored the original binary byte for byte. The application links Base code,
+  so a Base change must invalidate the dependent executable.
+
+In the plain Template build Cargo attributed 78.9 seconds to Base, including
+26.7 seconds in the compiler front end and 52.2 seconds in code generation.
+Code generation was the larger share for that crate. Those timings do not
+isolate the trait solver or borrow checker, or establish that LLVM alone
+accounts for the build time.
+
+### What was tested
+
+The Linux x86-64 host had a Core i5-1335U, 12 logical CPUs and about 15 GiB
+of RAM. Docker Buildx 0.39.1 built only the native monolith's `artifact`
+target with Rust 1.100.1, Cargo `--locked --release` and the existing
+[release defaults](https://doc.rust-lang.org/cargo/reference/profiles.html#release)
+(opt-level 3, 16 codegen units, `lto = false`, panic unwind). The reported
+28-second CI build used fat LTO, one codegen unit and panic abort. We kept
+the product profile fixed to compare tools. The tests excluded application
+startup, runtime images, KVM services, publication and deployment.
+
+The inputs were Backend `caab985d0` with its Server submodule `e2e9367`,
+Template `7d0faf2` with its own server, and Base `v1.6.0` (`0166eb5`).
+Both locked Rust applications require Base `=1.6.0-rust`. The two recipes
+retain the MSC-134 safeguard from Backend `9671123d1` and Template
+`7b4c080`. On a Docker layer miss they clean the two local packages
+before compiling. This matters when source timestamps predate the outputs.
+All edit tests used disposable copies and backdated the changed files to
+January 1, 2000.
+
+Cold means no previously compiled application, Base or third-party crates.
+The toolchain, builder layers and downloaded crate sources could be reused.
+The Backend Kache run fetched some additional crate sources during the first
+few seconds. Individual runs on a shared host do not resolve small timing
+differences. Two interrupted trials under memory pressure were excluded.
+The experimental [mold build](https://github.com/rui314/mold/releases/tag/v3.1.0)
+used `-C link-arg=-fuse-ld=mold` and `MIMALLOC_ALLOW_THP=0`. We dropped
+that variant because it saved less than a tenth of a second in the paired
+link test.
+Both cold Backend builds emitted the same five unused-field warnings.
+
+### Repeating the cache test
+
+Run this from either product on a Linux amd64 Docker builder with the matching
+Base checkout at v1.6.0. The command exports only the executable into a
+new local directory. It downloads the pinned build tools into the builder
+on first use. It never starts the application, publishes an image or deploys
+a service.
+
+```bash
+set -euo pipefail
+TIMEFORMAT='Buildx elapsed %3R seconds'
+out=$(mktemp -d)
+key=msc144-${out##*/}
+for builder in plain kache; do
+  passes=(first)
+  if [[ "$builder" != plain ]]; then passes+=(repeat); fi
+  for pass in "${passes[@]}"; do
+    time docker buildx build --progress plain --target artifact \
+      --build-arg SERVER_LANGUAGE=rust \
+      --build-arg RUST_BUILDER="$builder" \
+      --build-arg RUST_TARGET_CACHE="$key-$builder-$pass" \
+      --build-arg RUST_ARTIFACT_CACHE="$key-$builder" \
+      --build-context server-base=../myscoutee-base/server/rust \
+      --file server/docker/images/server/native/e2e/Dockerfile \
+      --output "type=local,dest=$out/$builder-$pass" server \
+      2>&1 | tee "$out/$builder-$pass.log"
+    grep -F 'Finished `release`' "$out/$builder-$pass.log"
+  done
+  if [[ "$builder" != plain ]]; then
+    cmp "$out/$builder-first/server" "$out/$builder-repeat/server"
+  fi
+done
+```
+
+The unique target ID makes Cargo start empty on every pass and forces Docker
+to execute the build step. The Kache passes keep the same artifact store per
+builder. A new key starts the next pair cold. Registry downloads can be reused.
+Check the increase in Kache's cumulative hits and misses between runs.
+Both builders use LLD. The optional builder adds
+[Kache 2.6.0](https://github.com/kunobi-ninja/kache/releases/tag/v2.6.0).
+
 ## Docker image sizes
 
 On December 21, 2026, we inspected the existing 1.6.0 Linux/amd64 builds.
