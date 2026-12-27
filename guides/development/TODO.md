@@ -1,6 +1,44 @@
 # MyScoutee tasks
 
+## MSC-146
+
+Use Go for server changes. Read the Java tests as a reference. Record new
+differences in [server language gaps](reference/server-language-gaps.md).
+Leave Java and Rust builds and ports out of this work.
+
+### 146.01 · Full test coverage across Base, Server, Template, frontends and simulators
+
+Review all products and layers, including Lite and Advanced. This replaces **143.19**.
+Start from the [existing Lite checks](frontend-sharing.md#msc-13906--dating-lite-on-go)
+and [1.6.0 regression tests](releases/v1.6.0.md#verification). Compare behavior
+and assertions, including failures, permissions and retries. A table-driven
+Go test may cover several Java cases. Include Go-specific behavior even
+where no Java test exists.
+
+- [ ] **Accounts and access** — Cover sign-in, session limits, consent,
+  profile changes, Lite and Advanced, workspace boundaries, roles, privacy
+  and media access in both products.
+- [ ] **Discovery, events and communication** — Cover filters and paging,
+  affinity and matching, rooms, membership, invitations, contacts, chat,
+  unread counts, feedback and notifications.
+- [ ] **Booking and payments** — Cover assets and services, pricing, baskets,
+  saved cards, authorization, settlement, receipts, refunds and revenue.
+- [ ] **Other domains and shared services** — Cover administration, groups,
+  community, campaigns, content, help, email, localization, integrations,
+  operator settings, Registry, scheduled work and common infrastructure.
+- [ ] **Base, Template and product frontends** — Exercise shared behavior
+  in each consumer, including entry points, navigation, forms, HTTP adapters,
+  permission checks and error recovery. Use the existing frontend test runners.
+- [ ] **Verify coverage** — Use Sonar and local line and branch reports to
+  prioritize untested paths. Record results for each project separately.
+  Map remaining Java cases to Go tests or a specific
+  reason they do not apply. Keep unit and component tests independent of
+  running services. Count database integration tests and browser E2E separately.
+  Verify shared Base changes in Server and Template.
+
 ## MSC-143
+
+### Frontend and related Go changes
 
 - [ ] **143.02** Move the app installation button to its own **Settings** menu item.
 - [ ] **143.03** Add a database flag to hide the Lite/Advanced bar and show only
@@ -8,26 +46,39 @@
   When only Lite is available, hide the workspace selector on the landing
   screen and inside the app. Simplify Rates and hide Advanced-only actions.
 
-### Product notes from December 24–26
-
 - [ ] **143.04** Use the profile dropdown for Standard and Host Only. Keep the
   three visibility levels in a separate compact control at the top right of
   the profile photo bar, matching the field visibility controls.
+  - [ ] Check age on both `POST /auth/me/profile` and `POST /auth/me/profile-ext`.
+    Calculate it from `birthday`, ignore the submitted `age` and reject invalid
+    dates or users under 18 even when a request bypasses the form.
 - [ ] **143.05** Offer two weekly random rooms in Lite. Keep the existing room
   for new contacts. Add an opt-in room for people who have met, using their
   ratings to recompute groups each round. Add a flag to exclude pairs after
   their second meeting. Decide where to put the choice in Rates.
-- [ ] **143.06** Let members request a one-to-one chat from Met, report someone
-  from their profile and block them from chat. Keep Met ordered by date.
-  Open the blocked list from a separate Settings item with a red count.
-- [ ] **143.07** Review the proposed block rules. A block by either member
-  prevents direct messages and new shared group assignments or recommendations,
-  including indirect matches through mutual contacts. Keep ratings for use
-  after unblocking. Both members may still attend the same public event.
-  Preserve existing group chats. Consider hiding blocked messages with a reveal
-  option, allowing a penalty-free exit and keeping blocks private.
+- [ ] **143.06** Keep Met ordered by date and let members request a one-to-one
+  chat from there. Implement the related profile and contact actions together.
+  - [ ] Offer **Report** on a profile opened from a swipe card. Verify on the
+    server that the reporter could see the profile, even without a shared event.
+  - [ ] Let recipients report a contact message through the existing form.
+    Verify chat access, the message and its sender without requiring a shared
+    event. Preserve event chat checks.
+  - [ ] Let members block and unblock contacts from chat. Show the blocked
+    list in Settings with a red count. Enforce blocks on direct messages,
+    calls and new contact requests, including in open sessions.
+  - [ ] Offer **Leave chat** in the main chat window without opening the
+    member list, blocking a contact or leaving an event.
+  - [ ] On contact deletion, close the one-to-one channel in open sessions
+    and prevent earlier chat approval from reopening it.
+- [ ] **143.07** Keep existing group chats and event matching unchanged
+  pending a decision on how blocks affect them.
+  - [ ] Review excluding blocked pairs from new groups, recommendations
+    through mutual contacts and priority lists for the same event suggestion.
+    Allow both members to attend the same public event. Keep ratings for
+    use after unblocking.
+  - [ ] Decide whether to hide blocked messages in existing groups with
+    a reveal option, allow a penalty-free exit and keep blocks private.
 - [ ] **143.09** Allow horizontal swipes between open articles.
-- [ ] **143.11** Investigate why a Stripe bar appears during demo card tokenization.
 - [ ] **143.30** Show the demo registration button in bright red on page load.
   It currently looks faded until someone clicks it.
 
@@ -42,16 +93,6 @@
   before deciding where to run them.
 - [ ] **143.14** Review SEO and assess Google Play and OpenAI advertising alongside Facebook.
 
-### Work deferred in December
-
-- [ ] **143.19** Complete Dating Lite Go unit tests in Base and Server. Compare
-  the [existing coverage](frontend-sharing.md#msc-13906--dating-lite-on-go)
-  with the Java tests. The December 22 release prioritized
-  [high-risk cases](releases/v1.6.0.md) as credits ran low.
-  Cover only the gaps in login, profile and mode
-  changes, visibility, filtering, pagination, matching, room assignment,
-  contact permissions, chat and counters. Run without a database or server.
-
 ## Release checks for a later run
 
 - [ ] **143.17** Run GitHub Actions and GitLab CI on their runners. Verify a
@@ -65,16 +106,6 @@
   [archived 1.6.0 installer](releases/v1.6.0.md#archived-debian-package).
   After a successful rehearsal and approval, back up Netcup, update it
   and verify the app version, data and service health.
-
-## Separate Google Play publication
-
-- [ ] **141.04** The owner signs the mobile release manually and uploads it to Google Play.
-
-The [Google Play checklist](TODO-google-play.md) tracks Play Console setup.
-Its [development section](TODO-google-play.md#application-development) tracks
-server-side age checks, contact blocking, message and profile reports,
-leaving chat, revoking chat access after contact deletion, and live Stripe
-and Barion card registration. See **143.06–07** for matching and group chats.
 
 ## Performance
 

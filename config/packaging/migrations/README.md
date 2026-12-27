@@ -21,3 +21,7 @@ still matches 1.6.0. It preserves local edits and visibility. The same step
 keeps the original `v1` keys for all four Dating covers. The media runner
 replaces only verified seed bytes, preserving custom objects. It removes
 superseded files only after both databases reference the shipped covers.
+
+The 1.6.2 step clears the repeated child safety introduction from the summary
+when the full text already opens the section. It preserves the body, consent
+IDs and operator-edited revisions in all three workspaces.

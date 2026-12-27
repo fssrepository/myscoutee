@@ -80139,13 +80139,13 @@
     "_id": "i18n-message-en-landing-login",
     "key": "landing.login",
     "lang": "en",
-    "value": "Login"
+    "value": "Login | Sign Up"
   },
   {
     "_id": "i18n-message-hu-landing-login",
     "key": "landing.login",
     "lang": "hu",
-    "value": "Belépés"
+    "value": "Belépés | Regisztráció"
   },
   {
     "_id": "i18n-message-en-guide-empty-body",
@@ -122871,7 +122871,7 @@
     "_id": "i18n-message-de-landing-login",
     "key": "landing.login",
     "lang": "de",
-    "value": "Anmelden"
+    "value": "Anmelden | Registrieren"
   },
   {
     "_id": "i18n-message-de-landing-partners-api-description",
@@ -177153,7 +177153,7 @@
     "_id": "i18n-message-es-landing-login",
     "key": "landing.login",
     "lang": "es",
-    "value": "Iniciar sesión"
+    "value": "Iniciar sesión | Registrarse"
   },
   {
     "_id": "i18n-message-es-landing-partners-api-description",
@@ -220630,5 +220630,101 @@
     "key": "landing.work.hero.join.prompt",
     "lang": "hu",
     "value": "Kivel dolgoznál együtt?"
+  },
+  {
+    "_id": "i18n-message-de-payment-registration-consent",
+    "key": "payment.registration.consent",
+    "lang": "de",
+    "value": "Wenn du fortfährst, darf der Zahlungsanbieter deine Karte für zukünftige Zahlungen speichern, die du selbst auslöst. Gib die Kartendaten auf der Seite des Anbieters ein."
+  },
+  {
+    "_id": "i18n-message-de-payment-registration-continue",
+    "key": "payment.registration.continue",
+    "lang": "de",
+    "value": "Weiter zum Speichern der Karte"
+  },
+  {
+    "_id": "i18n-message-de-payment-registration-hold",
+    "key": "payment.registration.hold",
+    "lang": "de",
+    "value": "Deine Bank reserviert zur Kartenprüfung vorübergehend {amount}. Wir veranlassen die Freigabe sofort. Je nach Bank kann es einige Tage dauern, bis der Betrag wieder verfügbar ist."
+  },
+  {
+    "_id": "i18n-message-de-payment-registration-hold-simulated",
+    "key": "payment.registration.hold.simulated",
+    "lang": "de",
+    "value": "Der Simulator reserviert testweise {amount} und gibt den Betrag sofort wieder frei. Es fließt kein Geld."
+  },
+  {
+    "_id": "i18n-message-en-payment-registration-consent",
+    "key": "payment.registration.consent",
+    "lang": "en",
+    "value": "By continuing, you agree that the payment provider may save your card for future payments you initiate. Enter your card details on the provider’s site."
+  },
+  {
+    "_id": "i18n-message-en-payment-registration-continue",
+    "key": "payment.registration.continue",
+    "lang": "en",
+    "value": "Continue to save card"
+  },
+  {
+    "_id": "i18n-message-en-payment-registration-hold",
+    "key": "payment.registration.hold",
+    "lang": "en",
+    "value": "Your bank will temporarily hold {amount} to verify your card. We request release immediately. Your bank may take a few days to make the funds available."
+  },
+  {
+    "_id": "i18n-message-en-payment-registration-hold-simulated",
+    "key": "payment.registration.hold.simulated",
+    "lang": "en",
+    "value": "The simulator will place and immediately release a test hold of {amount}. No money moves."
+  },
+  {
+    "_id": "i18n-message-es-payment-registration-consent",
+    "key": "payment.registration.consent",
+    "lang": "es",
+    "value": "Al continuar, autorizas al proveedor de pagos a guardar tu tarjeta para futuros pagos que inicies. Introduce los datos de la tarjeta en la página del proveedor."
+  },
+  {
+    "_id": "i18n-message-es-payment-registration-continue",
+    "key": "payment.registration.continue",
+    "lang": "es",
+    "value": "Continuar para guardar la tarjeta"
+  },
+  {
+    "_id": "i18n-message-es-payment-registration-hold",
+    "key": "payment.registration.hold",
+    "lang": "es",
+    "value": "Tu banco retendrá temporalmente {amount} para verificar la tarjeta. Solicitaremos la liberación de inmediato. El banco puede tardar unos días en devolver la disponibilidad del importe."
+  },
+  {
+    "_id": "i18n-message-es-payment-registration-hold-simulated",
+    "key": "payment.registration.hold.simulated",
+    "lang": "es",
+    "value": "El simulador hará una retención de prueba de {amount} y la liberará de inmediato. No se moverá dinero real."
+  },
+  {
+    "_id": "i18n-message-hu-payment-registration-consent",
+    "key": "payment.registration.consent",
+    "lang": "hu",
+    "value": "A folytatással hozzájárulsz, hogy a fizetési szolgáltató mentse a kártyádat a később általad indított fizetésekhez. A kártyaadatokat a szolgáltató oldalán adhatod meg."
+  },
+  {
+    "_id": "i18n-message-hu-payment-registration-continue",
+    "key": "payment.registration.continue",
+    "lang": "hu",
+    "value": "Tovább a kártyamentéshez"
+  },
+  {
+    "_id": "i18n-message-hu-payment-registration-hold",
+    "key": "payment.registration.hold",
+    "lang": "hu",
+    "value": "A kártya ellenőrzéséhez a bank ideiglenesen {amount} összeget zárol. A feloldást azonnal kérjük. A bankodnál néhány napig tarthat, amíg az összeg újra elérhető."
+  },
+  {
+    "_id": "i18n-message-hu-payment-registration-hold-simulated",
+    "key": "payment.registration.hold.simulated",
+    "lang": "hu",
+    "value": "Tesztzárolás és azonnali feloldás {amount} összegben. Valódi pénzmozgás nincs."
   }
 ]
