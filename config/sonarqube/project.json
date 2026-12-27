@@ -6,7 +6,7 @@
   ],
   "modules": {
     "backend": "server/app/java",
-    "frontend": "frontend",
+    "frontend": "frontend/angular",
     "microservices": "."
   }
 }

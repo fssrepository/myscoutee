@@ -26,13 +26,7 @@
   after unblocking. Both members may still attend the same public event.
   Preserve existing group chats. Consider hiding blocked messages with a reveal
   option, allowing a penalty-free exit and keeping blocks private.
-- [ ] **143.08** Change the entry label to **Login / Sign Up**. Fix the
-  redirect after a successful demo admin sign-in. The app returns to the
-  landing page and leaves the demo session stuck. Investigate other cases
-  where the demo session gets stuck. Verify Firebase sign-in after ending
-  either a demo session or a regular session.
 - [ ] **143.09** Allow horizontal swipes between open articles.
-- [ ] **143.10** Fix the duplicated Child Safety heading and body.
 - [ ] **143.11** Investigate why a Stripe bar appears during demo card tokenization.
 - [ ] **143.30** Show the demo registration button in bright red on page load.
   It currently looks faded until someone clicks it.
