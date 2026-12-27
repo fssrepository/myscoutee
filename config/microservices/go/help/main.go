@@ -4,7 +4,7 @@ import (
 	"context"
 	"github.com/fssrepository/myscoutee-base/server/go/common/bootstrap"
 	helptransport "github.com/fssrepository/myscoutee-base/server/go/domain/help/transport"
-	helpconfig "github.com/fssrepository/myscoutee-server/go/domain/help/config"
+	helpconfig "github.com/fssrepository/myscoutee-backend/go/domain/help/config"
 	"net/http"
 )
 

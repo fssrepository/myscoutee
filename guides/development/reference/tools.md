@@ -1,6 +1,34 @@
 Tools
 =====
 
+## Local development
+
+Run these commands from the project root. If you cloned without submodules,
+run `git submodule update --init --recursive` first.
+
+The default Go server and the Rust server need a matching
+[MyScoutee Base](https://github.com/fssrepository/myscoutee-base) checkout
+in `../myscoutee-base`. Select `go`, `java` or `rust` with `SERVER_LANGUAGE`
+in `server/.env` or your shell. Java uses versioned Maven packages.
+
+Configure GitHub Packages access in your private `~/.npmrc`. For Java, set
+`gpr.user` and `gpr.key` in `~/.gradle/gradle.properties`. Keep runtime
+credentials in `server/secrets`.
+
+```sh
+npm ci --prefix config/packaging
+docker compose -f server/docker-compose-dev.yml up -d --build
+```
+
+The development stack imports the initial data and runs pending migrations
+on existing demo databases. To use a local packaging checkout, set
+`MYSCOUTEE_PACKAGING_SOURCE` to its absolute path before building.
+
+Stop the stack with `docker compose -f server/docker-compose-dev.yml down`
+before running another profile or an independent frontend build.
+
+## Development tools
+
 Shared development mechanisms live in their owning sibling projects. Run the
 commands below from the application root:
 

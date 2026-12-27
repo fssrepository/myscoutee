@@ -30,7 +30,7 @@ input.
 
 ## Current release
 
-The full installer is [1.5.0](v1.5.0.md). The [1.5.1 image update](https://github.com/fssrepository/myscoutee-backend/tree/v1.5.1) keeps that installed package version.
+The full installer is [1.5.0](v1.5.0.md). The [1.5.1 image update](https://github.com/fssrepository/myscoutee/tree/v1.5.1) keeps that installed package version.
 The managed images, frontend Pages build and corrected signed Debian package are
 published. The owner's uploaded DEB, matching metadata, signatures and canonical
 Java update discovery are verified. Netcup runs that exact 1.5.0 package, including
@@ -67,7 +67,7 @@ installed versions or successful update results.
 
 ## Standalone update discovery
 
-Operator Updates reads `fssrepository/myscoutee-backend` GitHub releases through Java,
+Operator Updates reads `fssrepository/myscoutee` GitHub releases through Java,
 without a Registry connection. The repository and inclusion of prereleases are
 configured by `MYSCOUTEE_UPDATE_GITHUB_REPOSITORY` and
 `MYSCOUTEE_UPDATE_INCLUDE_PRERELEASES` (default false).

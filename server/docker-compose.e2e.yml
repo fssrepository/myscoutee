@@ -226,7 +226,7 @@ services:
     extends:
       file: docker-compose.replicaset.yml
       service: server
-    image: ${MYSCOUTEE_E2E_IMAGE:-myscoutee-server:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-e2e}
+    image: ${MYSCOUTEE_E2E_IMAGE:-myscoutee-backend:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-e2e}
     build:
       network: host
       context: .

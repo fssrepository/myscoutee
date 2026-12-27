@@ -19,10 +19,10 @@ if pgrep -f "[q]emu-system.*guest=${guest}(,| |$)" >/dev/null; then
   exit 1
 fi
 cd "$root/server"
-export MYSCOUTEE_E2E_IMAGE="${MYSCOUTEE_E2E_IMAGE:-myscoutee-server:current-$(git rev-parse --short=12 HEAD)}"
+export MYSCOUTEE_E2E_IMAGE="${MYSCOUTEE_E2E_IMAGE:-myscoutee-backend:current-$(git rev-parse --short=12 HEAD)}"
 if [[ -n "$source_ref" ]]; then
   source_ref="$(git rev-parse --verify "${source_ref}^{commit}")"
-  export MYSCOUTEE_E2E_IMAGE="myscoutee-server:source-${source_ref:0:12}"
+  export MYSCOUTEE_E2E_IMAGE="myscoutee-backend:source-${source_ref:0:12}"
 fi
 export AUTH_MAX_ACTIVE_SESSIONS=2
 export MONGO_E2E_DATABASE=e2e_db E2E_DATABASE=e2e_db

@@ -219,7 +219,7 @@ Production:
 
 ```text
 myscoutee-nginx:1.0.0-prod
-myscoutee-server:1.0.0-prod
+myscoutee-backend:1.0.0-prod
 myscoutee-minio:1.0.0-prod
 myscoutee-registry:1.0.0-prod
 myscoutee-payment-simulator:1.0.0-prod
@@ -229,7 +229,7 @@ Development:
 
 ```text
 myscoutee-nginx:1.0.0-dev
-myscoutee-server:1.0.0-dev
+myscoutee-backend:1.0.0-dev
 ```
 
 Shared nginx base:

@@ -242,7 +242,7 @@ sudo bash install-temporary-image.sh rollback nginx
 ```
 
 For the backend use service `server` and image
-`ghcr.io/fssrepository/myscoutee-server@sha256:VERIFIED_DIGEST`; for the Registry use
+`ghcr.io/fssrepository/myscoutee-backend@sha256:VERIFIED_DIGEST`; for the Registry use
 service `registry` and `ghcr.io/fssrepository/myscoutee-registry@sha256:VERIFIED_DIGEST`.
 Those Packages are associated with the private `myscoutee-backend` and
 `myscoutee-registry` repositories respectively. The payment simulator Package

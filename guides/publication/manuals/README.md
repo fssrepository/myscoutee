@@ -5,11 +5,11 @@ downloadable PDF releases of the English manuals and integration guide.
 
 | Manual | Document ID | Document version | PDF |
 |---|---:|---:|---|
-| Operations Manual | MSC-OM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee-backend/master/guides/publication/manuals/MyScoutee_Operations_Manual_EN.pdf) |
-| Administrator Manual | MSC-AM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee-backend/master/guides/publication/manuals/MyScoutee_Administrator_Manual_EN.pdf) |
-| User Manual | MSC-UM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee-backend/master/guides/publication/manuals/MyScoutee_User_Manual_EN.pdf) |
-| Integration API Guide | MSC-API-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee-backend/master/guides/publication/manuals/MyScoutee_Integration_API_Guide_EN.pdf) |
-| MCP User Guide | MSC-MCP-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee-backend/master/guides/publication/manuals/MyScoutee_MCP_User_Guide_EN.pdf) |
+| Operations Manual | MSC-OM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee/master/guides/publication/manuals/MyScoutee_Operations_Manual_EN.pdf) |
+| Administrator Manual | MSC-AM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee/master/guides/publication/manuals/MyScoutee_Administrator_Manual_EN.pdf) |
+| User Manual | MSC-UM-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee/master/guides/publication/manuals/MyScoutee_User_Manual_EN.pdf) |
+| Integration API Guide | MSC-API-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee/master/guides/publication/manuals/MyScoutee_Integration_API_Guide_EN.pdf) |
+| MCP User Guide | MSC-MCP-001 | 1.4.1 | [Download PDF](https://raw.githubusercontent.com/fssrepository/myscoutee/master/guides/publication/manuals/MyScoutee_MCP_User_Guide_EN.pdf) |
 | Microservices Guide (implementation preview) | MSC-MS-001 | 1.4.1 | [Download PDF](MyScoutee_Microservices_Guide_EN.pdf) |
 
 | Laboratory Access Manual | MSC-LAB-001 | 1.0.0 | [Download PDF](MyScoutee_Laboratory_Access_Manual_EN.pdf) |
