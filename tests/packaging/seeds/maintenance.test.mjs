@@ -103,7 +103,12 @@ test('chat seed badges total active unread messages for each owner before openin
         { id: 'room', ownerUserId: 'alex', channelType: 'contact', unread: 5 },
         { id: 'room', ownerUserId: 'peer', channelType: 'contact', unread: 9, archivedAtIso: '2026-04-01' }
       ],
-      events: [], activityMembers: [], chatMessages: [],
+      chatAccess: [{ _id: 'direct' }], chatMessages: [],
+      events: [{ sourceId: 'evt', status: 'A', title: 'Dinner', creatorUserId: 'alex' }],
+      activityMembers: [
+        { ownerType: 'event', ownerId: 'evt', userId: 'guest', status: 'pending', requestKind: 'invite' },
+        { ownerType: 'event', ownerId: 'evt', userId: 'other', status: 'pending', requestKind: 'join' }
+      ],
       users: [
         { userId: 'alex', activities: { chats: 5, chat: { all: 5, event: 5, group: 4 }, contactRequestsPending: 2 } },
         { userId: 'peer', activities: { chats: 9, chat: { all: 9, contacts: 9 } } }
@@ -113,6 +118,9 @@ test('chat seed badges total active unread messages for each owner before openin
     assert.equal(run(root, 'normalize-chat-seed').status, 1);
     const result = run(root, 'normalize-chat-seed', '--write');
     assert.equal(result.status, 0, result.stderr);
+    const access = await read(root, 'fixtures/sample/chatAccess.json');
+    assert.deepEqual(access.map(row => row._id), ['direct', 'event:3:evtguest']);
+    assert.equal(access[1].message, 'Dinner');
     const users = await read(root, 'fixtures/sample/users.json');
     assert.deepEqual(users[0].activities, { chats: 8, chat: { all: 8, event: 3, contacts: 5, group: 0 }, contactRequestsPending: 2 });
     assert.deepEqual(users[1].activities, { chats: 0, chat: { all: 0, contacts: 0 } });

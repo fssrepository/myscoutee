@@ -2,46 +2,6 @@
 
 **MSC-148** · [Chat invitations, blocking, Game and Home cards](reference/completed-tasks.md#chat-and-game-follow-up) · [Remaining non-demo and VM checks](TODO-live.md#148057--contacts-blocking-and-leaving-a-chat)
 
-## MSC-150
-
-After MSC-148 is complete, start a new `MSC-150` branch before MSC-149.
-
-### Public pages, search and advertising
-
-- [ ] **150.01 Angular routes** — Map `/{lang}/{mode}` and
-  `/{lang}/{mode}/articles/{slug}` to the existing entry page for Dating,
-  Work and Community in English, Hungarian, German and Spanish. Keep the
-  current file layout, root URL, `?mode=` links and invitation redirects.
-- [ ] **150.02 Article links** — Give cards real links. Reuse the article popup
-  for direct visits and in-app clicks. Keep the URL, language and selection
-  in sync on reload, Back, Forward, close and article changes (148.07).
-  Check links to About, Partners, Privacy and Terms from the landing page.
-- [ ] **150.03 Go public content** — Extend `Landing` and `IdeaPosts` to serve readable
-  HTML before Angular starts. Resolve articles by workspace, language and
-  stable slug, and group translations by `contentKey`. Reuse published records
-  and covers. Return 404 for missing, unpublished or trashed articles.
-- [ ] **150.04 Search and sharing** — Supply page-specific titles, descriptions,
-  canonical URLs, Open Graph images and article JSON-LD. Link available
-  translations with `hreflang`. Extend Base's `DeploymentConfigurationService`
-  so branding updates preserve page metadata. Verify both products.
-- [ ] **150.05 nginx and indexing** — Include the public routes and `/sitemap.xml`
-  in the generated route inventory. Link the sitemap from `robots.txt`.
-  Exclude private and token-bearing URLs from indexing. Verify direct requests
-  and publication changes on the monolith and KVM, then check Google Search
-  Console, ChatGPT Search crawler access and Facebook link previews.
-- [ ] **150.06 Campaign measurement** — Extend the nginx traffic report to separate
-  organic and paid sources by channel and campaign. Track the path through
-  external browser handoff, registration, profile completion and first activity.
-  Separate demo and returning logins from new accounts. Review consent and
-  keep personal data out of campaign parameters.
-- [ ] **150.07 Advertising eligibility** — Check Google Search Ads certification and
-  Facebook/Instagram approval for dating services. Review the 18+ audience,
-  demo disclosures and destinations. Recheck [OpenAI ad eligibility](https://openai.com/policies/ad-policies/)
-  before considering paid ChatGPT campaigns.
-- [ ] **150.08 Google Play** — After [publication](TODO-live.md#google-play-publication),
-  review localized store listings, test campaign-specific listings and compare
-  Google App Campaigns with Meta by cost per activated user.
-
 ## MSC-149
 
 ### Release checks for a later run

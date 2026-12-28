@@ -133,7 +133,7 @@ async function verifyOrganizerVisibility(ctx, request, eventId) {
       headers: actorHeaders(request.headers, viewer), params: { userId: viewer, eventId }, expectedStatus: expected
     });
   };
-  const block = async (target, action) => http.request('PUT', `/api/navigator/contacts/${target}/chat-access`, {
+  const block = async (target, action) => http.request('PUT', `/api/navigator/chat-access/${target}`, {
     headers: request.headers, json: { action }, expectedStatus: 200
   });
   const check = async visible => {
@@ -182,11 +182,14 @@ async function verifyEventChatMembership(ctx, request) {
     headers, json: { ...request.body, id, syncKey: id, approvalRequired: true }, expectedStatus: 200
   });
   const owner = { ownerType: 'event', ownerId: assertEvent(published.data, 'approval event').id };
-  const checkChat = async (userId, joined) => {
+  const checkChat = async (userId, joined, invited = false) => {
     const actor = actorHeaders(headers, userId);
-    const access = await http.get('/api/navigator/contacts/chat-access', { headers: actor, expectedStatus: 200 });
-    assert(access.data.pendingCount === 0 && access.data.records.length === 0,
+    const access = await http.get('/api/navigator/chat-access', { headers: actor, expectedStatus: 200 });
+    assert(access.data.pendingCount === 0 && access.data.records.every(row => row.eventId),
       'Event participation should not create a direct chat request', access.data.records);
+    const eventRequests = access.data.records.filter(row => row.eventId === owner.ownerId);
+    assert(eventRequests.length === Number(invited) && eventRequests.every(row => row.status === 'pending' && row.message),
+      'Only outstanding invitations appear in Requests', eventRequests);
     const page = await http.get('/api/activities/chats/page', {
       headers: actor, params: { userId, contextFilter: 'all', limit: 12 }, expectedStatus: 200
     });
@@ -200,6 +203,11 @@ async function verifyEventChatMembership(ctx, request) {
   };
 
   const { decliningGuest } = ctx.vars;
+  const requestStatus = async (rightUserId, expected) => {
+    const filter = JSON.stringify({ eventId: owner.ownerId, rightUserId });
+    const rows = await queryE2eMongo(ctx, `db.chatAccess.find(${filter},{status:1}).toArray()`);
+    assert(rows.length === 1 && rows[0].status === expected, 'Expected one stored request with status ' + expected, rows);
+  };
   const invitationCount = userId => queryE2eMongo(ctx,
     `db.users.findOne(${JSON.stringify({userId})},{activities:1}).activities.invitations || 0`);
   const invite = () => http.post('/api/activities/events/members/invite', {
@@ -212,21 +220,24 @@ async function verifyEventChatMembership(ctx, request) {
     const roster = await queryE2eMongo(ctx, `db.activityMembers.countDocuments(${JSON.stringify({
       ...owner, userId, status: 'pending', requestKind: 'invite'
     })})`);
+    await requestStatus(userId, 'pending');
     assert(roster === 1 && await invitationCount(userId) === 1, 'Expected one invitation and one badge per recipient');
   }
   await http.post('/api/activities/events/trash', {
     headers: actorHeaders(headers, decliningGuest),
     json: { userId: decliningGuest, sourceId: owner.ownerId, removeMembershipOnly: true }, expectedStatus: 200
   });
+  await requestStatus(decliningGuest, 'rejected');
   await checkChat(decliningGuest, false);
   assert(await invitationCount(decliningGuest) === 0, 'Declining must clear the event invitation count');
   assert(invitation.data.invitedUserIds.includes(invitee), 'The host should invite the guest', invitation.data.rejections);
   const pending = await joinEvent(ctx, request, owner.ownerId, applicant);
   assert(pending.data.membershipStatus === 'pending', 'An applicant should wait for approval', pending.data);
-  await checkChat(invitee, false);
+  await checkChat(invitee, false, true);
   await checkChat(applicant, false);
   const accepted = await joinEvent(ctx, request, owner.ownerId, invitee);
   assert(accepted.data.membershipStatus === 'accepted', 'The host invitation should permit joining', accepted.data);
+  await requestStatus(invitee, 'approved');
   await checkChat(invitee, true);
   assert(await invitationCount(invitee) === 0, 'Joining must clear the event invitation count');
   await checkChat(applicant, false);
@@ -365,7 +376,7 @@ async function verifyEventChatMembership(ctx, request) {
     `db.activityMembers.find(${JSON.stringify(owner)}).sort({_id:1}).toArray()`);
   const originalRoster = await eventRoster();
   for (const action of ['block', 'unblock']) {
-    await http.request('PUT', `/api/navigator/contacts/${invitee}/chat-access`, {
+    await http.request('PUT', `/api/navigator/chat-access/${invitee}`, {
       headers: actorHeaders(headers, applicant), json: { action }, expectedStatus: 200
     });
     assert(JSON.stringify(await eventRoster()) === JSON.stringify(originalRoster),

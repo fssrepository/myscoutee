@@ -8,13 +8,8 @@ import {
 } from '@fssrepository/myscoutee-e2e/functional/ui/lib/ui-contracts.mjs';
 
 const MENU_COUNTER_SELECTORS = {
-  rates: 'button[aria-label="Open rates"]',
-  chat: 'button[aria-label="Open chat"]',
-  invitations: 'button[aria-label="Open invitations"]',
   events: 'button[aria-label="Open events"]',
-  cars: 'button[aria-label="Transport"]',
-  accommodation: 'button[aria-label="Accommodation"]',
-  supplies: 'button[aria-label="Supplies"]',
+  assets: 'button[aria-label="Assets"]',
   tickets: 'button[aria-label="Ticket"]',
   feedback: 'button[aria-label="Open feedback"]'
 };
@@ -29,39 +24,29 @@ export async function assertUi({ page }) {
     initialMenu,
     expected
   });
-  assertBadgeMatches(initialMenu.invitations, expected.activities.invitations, 'Menu should show invitation counter on login', {
-    initialMenu,
-    expected
-  });
-  assertBadgeMatches(initialMenu.cars, expected.activities.asset.cars, 'Menu should show car asset counter on login', {
-    initialMenu,
-    expected
-  });
-  assertBadgeMatches(initialMenu.accommodation, expected.activities.asset.accommodation, 'Menu should show accommodation asset counter on login', {
-    initialMenu,
-    expected
-  });
-  assertBadgeMatches(initialMenu.supplies, expected.activities.asset.supplies, 'Menu should show supplies asset counter on login', {
-    initialMenu,
-    expected
-  });
+  const asset = expected.activities.asset;
+  const total = normalizeCounter(asset.cars) + normalizeCounter(asset.accommodation) + normalizeCounter(asset.supplies);
+  assert(normalizeCounter(asset.all) === total, 'Profile asset total must exclude tickets', { asset, total });
+  assertBadgeMatches(initialMenu.assets, total, 'Menu should show the three asset categories together', { initialMenu, asset });
   assertBadgeMatches(initialMenu.tickets, expected.activities.asset.tickets, 'Menu should show ticket counter on login', {
     initialMenu,
     expected
   });
-  assertBadgeMatches(initialMenu.feedback, expected.activities.feedbackCounts.pending, 'Menu feedback counter should show pending feedback on login', {
+  const feedback = expected.activities.feedbackCounts;
+  const attention = normalizeCounter(feedback.pending) + normalizeCounter(feedback.ownEvents);
+  assertBadgeMatches(initialMenu.feedback, attention, 'Menu feedback counter should include pending feedback and own events', {
     initialMenu,
     expected
   });
   assert(
-    normalizeCounter(expected.activities.feedback) === normalizeCounter(expected.activities.feedbackCounts.pending),
-    'Top-level feedback counter should be the pending feedback counter',
+    normalizeCounter(expected.activities.feedback) === attention,
+    'Top-level Dating feedback counter should include pending feedback and own events',
     { expected }
   );
 
   await openEventsPopupFromMenu(page);
   const eventCounters = await readEventPopupCounters(page);
-  assertBadgeMatches(eventCounters.primaryTrigger, expected.activities.events, 'Event popup Events trigger badge should match the active event counter', {
+  assertBadgeMatches(eventCounters.primaryTrigger, expected.activities.event.all, 'Events trigger should match the consolidated event count', {
     initialMenu,
     eventCounters,
     expected
@@ -79,7 +64,7 @@ export async function assertUi({ page }) {
     initialMenu,
     eventCounters
   });
-  assertBadgeTextEquals(eventCounters.scope.invitations, initialMenu.invitations, 'Event popup Invitations badge should match menu Invitations badge', {
+  assertBadgeMatches(eventCounters.scope.invitations, expected.activities.invitations, 'Event popup Invitations badge should match the invitation count', {
     initialMenu,
     eventCounters
   });
@@ -97,28 +82,16 @@ export async function assertUi({ page }) {
 
   await openAssetsPopupFromMenu(page);
   const assetCounters = await readAssetPopupCounters(page);
-  assertBadgeTextEquals(assetCounters.car, initialMenu.cars, 'Asset popup Car badge should match menu Car badge', { initialMenu, assetCounters });
-  assertBadgeTextEquals(assetCounters.property, initialMenu.accommodation, 'Asset popup Property badge should match menu Property badge', {
-    initialMenu,
-    assetCounters
-  });
-  assertBadgeTextEquals(assetCounters.supplies, initialMenu.supplies, 'Asset popup Supplies badge should match menu Supplies badge', {
-    initialMenu,
-    assetCounters
-  });
-  assertBadgeTextEquals(assetCounters.ticket, initialMenu.tickets, 'Asset popup Ticket badge should match menu Ticket badge', {
-    initialMenu,
-    assetCounters
-  });
+  for (const key of ['cars', 'accommodation', 'supplies']) {
+    assertBadgeMatches(assetCounters[key], asset[key], 'Asset category count should match the profile', { key, assetCounters, asset });
+  }
   await closePopup(page, '.asset-popup-content');
   await assertMenuCountersUnchanged(page, initialMenu, 'opening the assets popup');
 
   await openFeedbackPopupFromMenu(page);
   const feedbackCounters = await readFeedbackPopupCounters(page);
-  assertBadgeTextEquals(feedbackCounters.pending, initialMenu.feedback, 'Event feedback Pending badge should match menu Feedback badge', {
-    initialMenu,
-    feedbackCounters
-  });
+  assertBadgeMatches(feedbackCounters.pending, feedback.pending, 'Pending feedback should match the profile', { feedbackCounters, feedback });
+  assertBadgeMatches(feedbackCounters.ownEvents, feedback.ownEvents, 'Own Events feedback should match the profile', { feedbackCounters, feedback });
   await closePopup(page, '.feedback-list-popup');
   await assertMenuCountersUnchanged(page, initialMenu, 'opening the feedback popup');
 
@@ -135,7 +108,7 @@ async function openEventsPopupFromMenu(page) {
 
 async function openAssetsPopupFromMenu(page) {
   await openNavigatorMenu(page);
-  await page.clickVisible('.user-menu-panel.open button[aria-label="Transport"]');
+  await page.clickVisible('.user-menu-panel.open button[aria-label="Assets"]');
   await page.waitForSelector('.asset-popup-content', { timeoutMs: 30000 });
   await closeExplanationPopupEventually(page, 10000);
   await waitForBackendUiWindow(page, '.asset-popup-content', 30000);
@@ -200,10 +173,9 @@ async function readAssetPopupCounters(page) {
   const optionSelector = 'app-asset-popup .app-menu__panel button';
   await page.waitForSelector(optionSelector, { timeoutMs: 10000 });
   const counters = await readOptionCountersByLabel(page, optionSelector, {
-    car: 'Transport',
-    property: 'Accommodation',
-    supplies: 'Supplies',
-    ticket: 'Ticket'
+    cars: 'Transport',
+    accommodation: 'Accommodation',
+    supplies: 'Supplies'
   });
   await closeMatOverlay(page);
   return counters;

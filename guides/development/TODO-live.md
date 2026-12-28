@@ -30,6 +30,48 @@ opens and the previous session stays closed.
   Either participant can exclude a third meeting without affecting other
   pairs or the separate weekly round.
 
+## MSC-150 · Public pages and acquisition
+
+- [ ] **Workspace availability** On Netcup verify Dating alone in the
+  installed and demo databases. Use the
+  [operator script](../../server/docker/scripts/set_interface_mode_switch.sh)
+  with `workspaces dating` if needed. Check the landing page, demo selector,
+  signed-in group types and sitemap after reloading.
+- [ ] **150.05** On the released host, check the domain in Search Console,
+  submit `/sitemap.xml` and inspect a localized landing page and article.
+  Confirm the actual [OAI-SearchBot](https://developers.openai.com/api/docs/bots)
+  can fetch both through the public firewall. Check the image, title, language
+  and final URL in Facebook Sharing Debugger. Verify a token URL returns
+  [noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing)
+  without disclosing a real token. Local user-agent tests cannot prove indexing.
+- [ ] **KVM** Review the two volume replacements proposed by the local
+  Terraform plan after the checkout path changed. Preserve existing volumes
+  and inspect their paths before any infrastructure change.
+- [ ] **150.06** Review consent, disclosure, log retention and access before
+  enabling campaign outcomes. Test on a private staging account with an
+  approved campaign code. Confirm the [traffic summary](https://github.com/fssrepository/myscoutee-nginx/tree/3607f96f22aaf9f4dbe061611a7b17ec005f61c8/tools/traffic)
+  separates new, demo and returning visits and records activation once.
+- [ ] **150.07** Verify the Google Ads account and domain have
+  [dating certification](https://support.google.com/adspolicy/answer/15328393)
+  and the target country is allowed. Check current
+  [Meta dating rules](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating/)
+  and obtain written account approval for Facebook and Instagram. Keep paid
+  traffic off pending confirmation. Limit audiences to adults, verify age
+  gates and label demo profiles explicitly in each creative and destination.
+  Test the localized Dating URL in the embedded and external browser.
+- [ ] **150.08** After [publication](#google-play-publication), verify the
+  [minor access restriction](https://support.google.com/googleplay/android-developer/answer/16302250)
+  and check English, Hungarian, German and Spanish listings on devices.
+  Test the correct [custom listing](https://support.google.com/googleplay/android-developer/answer/9867158)
+  for each supported link or ad group, including the default fallback.
+  Compare [Google App campaigns](https://support.google.com/google-ads/answer/12073727)
+  and Meta only with approved budgets and comparable attribution. Match
+  country, language, dates, currency and conversion window. Divide spend
+  by distinct new accounts that completed onboarding and then rated or
+  requested to join a group or event. Exclude demo and returning accounts.
+  Report zero activations separately. Access-log sessions alone cannot
+  deduplicate users across browsers or attribute Play installs.
+
 ## Google Play publication
 
 ### Play Console configuration

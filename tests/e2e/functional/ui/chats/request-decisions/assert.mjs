@@ -24,8 +24,7 @@ async function setAdvanced(page, advanced) {
 
 async function openChats(page) {
   await closeExplanationPopupEventually(page, 3000);
-  await openNavigatorMenu(page);
-  await page.click('.user-menu-panel.open [data-guide-item="chat"]');
+  await page.clickVisible('app-home-header [data-guide-item="home-chat"]');
   await page.waitForSelector(requests);
   await closeExplanationPopupEventually(page, 3000);
 }
@@ -90,6 +89,8 @@ async function checkDecisions({ page, ctx, request, newIsolatedRecordedPage, acc
   assert(session.userId === account.userId && session.sessionId !== account.sessionId, 'Expected two sessions for one recipient');
   await openChats(other);
   const before = await listState(page);
+  const initial = await page.evaluate(selector =>
+    Number(document.querySelector(selector)?.querySelector('.ui-popup__action-counter')?.textContent ?? 0), requests);
   assert(before.top > 0 && before.filters.length === 2, 'Expected a scrolled Event list', before);
 
   const sender = createHttpClient({ baseUrl: ctx.baseUrl, defaultHeaders: {
@@ -102,16 +103,19 @@ async function checkDecisions({ page, ctx, request, newIsolatedRecordedPage, acc
         userIds: [account.userId, 'b29df68956f3fe15e04558de'], message },
       expectedStatus: 200
     });
-    await Promise.all([waitForCount(page, 1), waitForCount(other, 1)]);
+    await Promise.all([waitForCount(page, initial + 1), waitForCount(other, initial + 1)]);
     for (const browser of [page, other]) {
       const reads = channelReads(browser);
       await browser.click(requests);
       await browser.waitForSelector(rows);
       assert(channelReads(browser) === reads, 'Opening Requests should not read the channel list');
       const texts = await browser.evaluate(selector => Array.from(document.querySelectorAll(selector), el => el.innerText), rows);
-      assert(texts.length === 1 && texts[0].includes(message), 'Expected only the new request', texts);
+      assert(texts.filter(text => text.includes(message)).length === 1, 'Expected one new request', texts);
     }
-    await other.click(rows + ' .ui-single-row__menu-trigger');
+    const rowIndex = await other.evaluate(({ rows, message }) =>
+      Array.from(document.querySelectorAll(rows)).findIndex(row => row.innerText.includes(message)), { rows, message });
+    await other.evaluate(({ rows, rowIndex }) =>
+      document.querySelectorAll(rows)[rowIndex].querySelector('.ui-single-row__menu-trigger').click(), { rows, rowIndex });
     const menu = '.app-menu-outlet--open button[data-guide-item]';
     await other.waitForSelector(menu);
     const actions = await other.evaluate(selector => Array.from(document.querySelectorAll(selector), el => el.dataset.guideItem), menu);
@@ -119,9 +123,10 @@ async function checkDecisions({ page, ctx, request, newIsolatedRecordedPage, acc
     await other.click(menu + '[data-guide-item="' + action + '"]');
     await other.click('.dialog-actions-menu [data-guide-item="confirm"]');
     for (const browser of [other, page]) {
-      await browser.waitForSelectorHidden(rows, { timeoutMs: 45000 });
+      await browser.waitFor('request resolved', () => browser.evaluate(({ rows, message }) =>
+        !Array.from(document.querySelectorAll(rows)).some(row => row.innerText.includes(message)), { rows, message }), 45000);
       await browser.click(popup + ' [data-guide-control="close"]');
-      await waitForCount(browser, 0);
+      await waitForCount(browser, initial);
     }
     const after = await listState(page);
     assert(after.top === before.top && after.filters.join() === before.filters.join(),

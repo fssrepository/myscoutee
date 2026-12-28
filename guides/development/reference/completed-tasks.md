@@ -1,5 +1,182 @@
 # Completed development tasks
 
+## MSC-150
+
+- **150.01 · Angular routes** The existing entry page accepts
+  `/{lang}/{mode}` and `/{lang}/{mode}/articles/{slug}` in English,
+  Hungarian, German and Spanish for Dating, Work and Community.
+  Startup uses the requested language and mode for the first content
+  request. Root, query mode links and invitation redirects remain supported.
+  MyScoutee declares its routes in Angular and nginx. Template uses the
+  shared default entry without MyScoutee workspaces.
+  Verified 24 route variants in Angular, the generated nginx inventory,
+  and five direct mobile Chrome visits with one content request each.
+- **150.02 · Article links** Cards link to the localized article by content key.
+  The existing popup follows Back, Forward, close, reload and slide changes.
+  The Angular popup leaves history to the router only for linked views.
+  Verified mobile Chrome navigation and footer links, 33 Angular entry and
+  content tests, 36 shared navigation and popup tests, and a Go query test
+  with a mocked database.
+- **150.03 · Go public content** Go renders the deployed Angular shell with
+  localized text and published article links. It looks up translations by
+  workspace and content key, sanitizes article HTML and uses the existing
+  public media endpoint. The nginx internal listener serves the raw shell
+  only to the renderer. The public response retains runtime and consent SSI.
+  Tested mocked Mongo reads, four languages, matching and mismatched
+  workspaces, missing articles, media and mobile Chrome navigation.
+- **150.04 · Search and sharing** Localized pages provide a canonical URL,
+  Open Graph metadata and alternate languages. Article pages also include
+  JSON-LD. Base preserves server metadata through branding updates and
+  clears article-specific details on route changes. Template retains its
+  default branding. Verified Go escaping, Angular and Template unit tests
+  and mobile Chrome navigation including a direct article reload.
+- **150.05 · nginx and indexing** The published sitemap is linked from robots.txt.
+  Private and token-bearing pages return noindex. Both deployment paths
+  serve public HTML directly. The KVM smoke check covers the sitemap,
+  canonical links, token exclusion and missing articles. The upgrade also
+  exposed the old friendship index names and a mongosh string check.
+  Tests cover both index names without renaming or dropping stored indexes.
+  The identity assembly now follows the monolith's shared chat observer
+  (Backend 42273ad, Template ef94d65). The lab builds each Angular product
+  through its own production script (frontend 351d65062, Template 7ad31ab). Verified 64 distinct public
+  URLs on each target, including canonical tags, article JSON-LD,
+  noindex and 404 responses. On both, a temporary article was absent
+  while in draft, appeared on publication and disappeared on withdrawal
+  and trash. The KVM public smoke suite passed all 29 checks.
+- **150.06 · Campaign measurement** The nginx report groups landing visits
+  by channel, medium and approved campaign code. It separates possible
+  browser handoffs and tracks registration, onboarding and the first
+  saved rating or successful join request. Opt-in Go outcomes exclude
+  empty rating syncs and distinguish demo and returning logins.
+  Four mocked Go tests and 29 report tests passed. Keep outcomes disabled
+  pending the [deployment review](../TODO-live.md#msc-150--public-pages-and-acquisition).
+- **150.07 · Advertising review** The seeded terms require adults and the
+  profile picker identifies demo profiles. “Start exploring” alone does
+  not explain the demo. Disclose it prominently before using paid traffic.
+  [Google](https://support.google.com/adspolicy/answer/15328393) requires
+  dating certification. Meta approval remains unverified. Its public
+  policy page was inaccessible during review. A [secondary source](https://mobipium.com/blogs/news-blog/dating-ads-facebook-instagram-meta-policy)
+  reports a written permission requirement. [OpenAI advertising policy](https://openai.com/policies/ad-policies/)
+  excludes dating apps. Organic search access is a separate check.
+- **150.08 · Google Play preparation** Recorded the post-publication listing
+  checks and the comparison of acquisition costs in
+  [live tasks](../TODO-live.md#msc-150--public-pages-and-acquisition).
+  No store experiment or paid campaign was run.
+
+### Landing articles and Game settings
+
+- Desktop titles link directly to the full article. Mobile cards use the
+  right-aligned gold book action. Shared SmartList keeps both arrows within
+  the mobile gutter. The shared full-height article popup anchors them to the
+  frame when a new excerpt changes the header height. Template uses the same
+  package with its default cards and no product landing page.
+  Checked 32 shared tests, 21 Angular landing tests, 5 Template tests and
+  360 px Chrome hover, press and paging in both views.
+- Game settings explain weekly matching and the “Only met once” condition
+  in four languages. The two related switches use distinct shades.
+  Checked translations, seed data, Home tests and mobile Chrome at 320 px.
+
+### Workspace availability and mobile controls
+
+- **Workspaces** MongoDB stores `enabledWorkspaceTypes` on the existing
+  deployment configuration. Dating is the initial choice when available.
+  A single workspace opens directly without the landing selector. The
+  [operator script](../../../server/docker/scripts/set_interface_mode_switch.sh)
+  sets the complete list and rejects an empty selection. Installed seeds
+  and the 1.6.2 upgrade default to Dating. The upgrade preserves explicit
+  selections. After a fresh dev database import, enable all three with
+  `MONGO_CONTAINER=myscoutee-dev-mongodb server/docker/scripts/set_interface_mode_switch.sh workspaces dating work community`.
+  Reload open tabs to refresh the selectors.
+- The demo selector, signed-in workspace list, group actions, public links
+  and sitemap respect the selection. Disabled groups remain stored. Go
+  watches configuration changes and rejects disabled group operations.
+  Verified mocked Go and Angular local tests, Community alone and Dating
+  alone in dev MongoDB and Chrome, then all 64 public URLs with all three
+  enabled. Each single-workspace visit made one configuration request and
+  one landing content request.
+- **Offline and logout** Switching modes offline changes the current view
+  without sending an account update. Verified access to Tickets from Lite
+  offline in Chrome. Product and Template use the localized logout error
+  without including the failed request URL.
+- **Card menus** The shared Angular outlet uses the visible height even for a
+  short list. Menu triggers keep their size when their label changes to
+  Close. In Chrome the Riverside announcement and poll showed four and
+  five actions respectively, with a 32 px trigger before and after opening.
+- **Mobile Home** AppMenu shares spare space between the four buttons and
+  their inner margins. Below 19.75 rem only buttons with a visible label
+  omit their icon. Checked all four languages at 320, 360, 375, 390, 410 and
+  430 px in Chrome. All labels fit on one row.
+- **Compact buttons** Labelled buttons share the same horizontal padding
+  in compact menus. Sub Events showed 9 px on each side at desktop width
+  and at 375 and 320 px. Verified the Events card trigger stayed at 28 px
+  when opened. Checked AppMenu, Sub Events, Home and Template tests.
+- **Home shortcuts** Dating, Work and service discovery show Ratings and
+  Chats. Community groups show Voting and Chats between the status selector
+  and the create action when those controls are available. The member
+  Activities row contains Events, Feedback and Payments. Friends only
+  profiles can open Ratings and Chats in both Lite and Advanced. Game
+  and Filters keep their existing visibility rules. Blocked accounts can
+  reach their support conversation from Home. Template hides the Home
+  controls and has no corresponding member shortcuts.
+- **Impressions** The avatar badge opens the existing popup in Lite and
+  Advanced. It replaces the two-column section and has no unread count.
+  Go and Angular local mode store two points per completed event hosted
+  or attended, one for submitting feedback and up to three for the rounded
+  average rating received per event. The profile returns the saved score.
+  Bronze starts at 5, Silver at 20, Gold at 50 and Platinum at 100.
+  Chrome checks at 320, 375 and 1140 px confirmed the badge and edit
+  button extend equally beyond the avatar. The shared HeaderCard supports
+  both actions. Template has no Impressions feature.
+- **Live Mingle tables** The member header shows the existing table action
+  in Dating, Work and Community, including Lite. It keeps its place when
+  the workspace selector is absent. Below 375 px the action keeps the
+  table icon and accessible name in the top row. The red dot belongs
+  to the table action. Checked assigned, waiting and ended states with
+  simulated Mingle responses in Chrome and ran the menu and store tests.
+- **Chat access and invitations** The side menu opens Events. Invitations
+  stays in Activities and each pending event invitation also appears in
+  Chats → Requests. Go and Angular local mode write a separate request per
+  event and recipient. Automatic invitations carry the event end time so
+  expired requests drop out of the list. Responding in either list uses
+  the event action.
+  A private chat with the same person keeps its own permission.
+  The shared request popup in Base (previously c51b90a) delegates event
+  replies to MyScoutee. Template (ef94d65) uses the same private chat flow
+  without an event controller.
+- **Chats header and dates** Contacts, Requests and Blocked use compact
+  controls on mobile. Contacts opens the existing address book. Chat and
+  request rows show the localized timestamp at bottom right. Requests
+  groups entries by the day they were sent. Verified in Chrome at 320 px
+  and desktop width with five matching requests and one access read.
+  Opening an invitation reuses its pricing and basket response.
+- **1.6.2 data** Fresh installs initialize `chatAccess`. The update
+  renames `contactChatAccess` and creates missing requests for existing
+  invitations. Both Go apps use `/api/navigator/chat-access`.
+  Verified the two projects against their own demo and E2E seeds,
+  including a second migration run. Focused Go tests use offline driver
+  replies. Angular tests cover local decisions, counters, menus and dates.
+
+- **Assets and Ticket** Activities now lists Assets after Events. The
+  profile supplies the total for Transport, Accommodation and Supplies.
+  Ticket opens separately and stays available offline. The side menu
+  groups Events, Assets, Ticket, Feedback and Payments in one row.
+  New members start in Lite. The switch is enabled by default and the
+  upgrade keeps explicit deployment settings and saved choices.
+- **Side menu counters** The Advanced count excludes shortcuts moved to
+  Home and Chats. In the refreshed demo, Alex Turner had 20 Events,
+  8 Groups and 1 Feedback item. Advanced showed 29. The closed workspace
+  selector showed 34 including two Work events, two applications to
+  groups he manages and one invitation. Checked the menu in mobile Chrome
+  and verified separate Assets (2) and Ticket (8) counts on Nagy Eszter.
+  Run `node frontend/angular/scripts/sync-work-seeds.js --menu-counters-only --check`
+  to check the demo and E2E asset and feedback counts.
+- **Notification counters** Replacing just the users or inbox fixture
+  during development could leave the other collection out of sync.
+  MyScoutee and Template share the same import path from MSC-138.
+  Both now recount visible unread notifications after either file changes.
+  Verified both imports with isolated MongoDB tests and checked the bell
+  before opening the inbox in Chrome.
+
 ## MSC-148
 
 ### Chat and Game follow-up

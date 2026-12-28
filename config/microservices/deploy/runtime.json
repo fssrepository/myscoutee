@@ -54,6 +54,8 @@
     "replicaSet": "backend"
   },
   "environment": {
+    "MYSCOUTEE_LANDING_SHELL_URL": "http://landing-shell:9081/index.html",
+    "MYSCOUTEE_PUBLIC_API_BASE_URL": "@PUBLIC_BASE_URL@/api",
     "SPRING_PROFILES_ACTIVE": "prod",
     "MONGODB_HOST": "mongodb",
     "MONGODB_PORT": "27017",
@@ -145,7 +147,7 @@
       "service": "network"
     },
     {
-      "pattern": "~^/api/(?:admin|admin-client/v1|auth|deployment/configuration|game-cards|integrations|mcp/oauth|navigator/contacts|operator)(?:/|$)",
+      "pattern": "~^/api/(?:admin|admin-client/v1|auth|deployment/configuration|game-cards|integrations|mcp/oauth|navigator/chat-access|navigator/contacts|operator)(?:/|$)",
       "service": "identity"
     }
   ],

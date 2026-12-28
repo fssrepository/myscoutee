@@ -44,7 +44,7 @@ if(action==='inspect') {
  if(d.notificationOutbox.countDocuments(outbox))throw Error('A worker claimed fixture work; retry cleanup');
  d.userNotifications.deleteMany({recipientUserId:{$in:ids}});
  d.contactAccessOperations.deleteMany(operations);
- d.contactChatAccess.deleteMany({leftUserId:{$in:ids},rightUserId:{$in:ids}});
+ d.chatAccess.deleteMany({leftUserId:{$in:ids},rightUserId:{$in:ids}});
  for(const collection of ['navigatorContacts','userSessionStates','userSessionActions'])
   d.getCollection(collection).deleteMany({userId:{$in:ids}});
  d.users.deleteMany({userId:{$in:ids},labContactCheck:run});

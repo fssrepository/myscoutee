@@ -9,6 +9,7 @@ import (
 	accountservice "github.com/fssrepository/myscoutee-base/server/go/domain/accounts/service"
 	contracts "github.com/fssrepository/myscoutee-base/server/go/domain/accounts/transport"
 	devices "github.com/fssrepository/myscoutee-base/server/go/domain/chat/controller"
+	chats "github.com/fssrepository/myscoutee-base/server/go/domain/chat/service"
 	integrations "github.com/fssrepository/myscoutee-base/server/go/domain/integrations/controller"
 	localization "github.com/fssrepository/myscoutee-base/server/go/domain/localization/transport"
 	storage "github.com/fssrepository/myscoutee-base/server/go/domain/media/service"
@@ -25,6 +26,7 @@ import (
 	affinity "github.com/fssrepository/myscoutee-backend/go/domain/affinity/service"
 	chatconfig "github.com/fssrepository/myscoutee-backend/go/domain/chat/config"
 	chataccess "github.com/fssrepository/myscoutee-backend/go/domain/chat/service"
+	groupTypes "github.com/fssrepository/myscoutee-backend/go/domain/groups/api"
 	community "github.com/fssrepository/myscoutee-backend/go/domain/groups/service"
 	helpconfig "github.com/fssrepository/myscoutee-backend/go/domain/help/config"
 	integrationController "github.com/fssrepository/myscoutee-backend/go/domain/integrations/controller"
@@ -39,6 +41,9 @@ const defaultAPK = "1"
 
 func (a *assembly) register(ctx context.Context, mux *http.ServeMux, db bootstrap.Databases) error {
 	if err := db.Across(func(database *mongo.Database) error {
+		if err := groupTypes.WatchWorkspaceTypes(ctx, database, db.Changes[database]); err != nil {
+			return err
+		}
 		if err := contacts.EnsureContactIndexes(ctx, database); err != nil {
 			return err
 		}
@@ -100,7 +105,7 @@ func (a *assembly) register(ctx context.Context, mux *http.ServeMux, db bootstra
 		outbox := jobs.Outbox{DB: registry.DB, Demo: registry.Demo, Firebase: auth.FirebaseEnabled(), Routing: auth.Notifications}
 		integrationService.WatchResourceChanges(ctx, db.Changes[registry.DB], registry.DB)
 		integrationService.WatchEncounters(db.Changes[registry.DB], registry, outbox.Routing)
-		profile.WatchContactAccess(db.Changes[registry.DB], outbox)
+		chats.WatchContactAccess(db.Changes[registry.DB], outbox)
 	}
 	retries, err := delivery.NewWorker(ctx)
 	if err != nil {

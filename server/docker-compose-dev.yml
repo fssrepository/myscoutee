@@ -244,6 +244,9 @@ services:
       MYSCOUTEE_RUNTIME_STATUS_ENABLED: "true"
       MYSCOUTEE_VERSION: "${MYSCOUTEE_VERSION:-1.6.0}"
       MYSCOUTEE_RUNTIME_STATUS_URL: http://nginx:9081/internal/runtime-status
+      MYSCOUTEE_LANDING_SHELL_URL: http://nginx:9081/index.html
+      MYSCOUTEE_CAMPAIGN_MEASUREMENT: "${MYSCOUTEE_CAMPAIGN_MEASUREMENT:-false}"
+      MYSCOUTEE_PUBLIC_API_BASE_URL: ${MYSCOUTEE_PUBLIC_API_BASE_URL:-https://localhost/api}
       MYSCOUTEE_RUNTIME_STATUS_TOKEN_FILE: /run/myscoutee-runtime-status/token
       HOME: /workspace
       # Do not share Gradle locks with host-side IDE/CLI daemons. The repository

@@ -233,6 +233,9 @@ services:
     environment:
       MYSCOUTEE_RUNTIME_STATUS_ENABLED: "true"
       MYSCOUTEE_RUNTIME_STATUS_URL: http://nginx:9081/internal/runtime-status
+      MYSCOUTEE_LANDING_SHELL_URL: http://nginx:9081/index.html
+      MYSCOUTEE_CAMPAIGN_MEASUREMENT: "${MYSCOUTEE_CAMPAIGN_MEASUREMENT:-false}"
+      MYSCOUTEE_PUBLIC_API_BASE_URL: https://${DOMAIN:-localhost}/api
       MYSCOUTEE_RUNTIME_STATUS_TOKEN_FILE: /run/myscoutee-runtime-status/token
       CHAT_CALL_STUN_URLS: "${CHAT_CALL_STUN_URLS:-}"
       CHAT_CALL_STUN_PORT: "${CHAT_CALL_STUN_PORT:-3478}"

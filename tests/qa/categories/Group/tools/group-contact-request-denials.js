@@ -10,7 +10,7 @@
   const headers = { 'Content-Type': 'application/json', 'X-App-Session-Kind': 'demo',
     'X-Demo-User-Id': actor, 'X-App-Session-Id': session.sessionId };
   const read = async () => {
-    const r = await fetch('/api/navigator/contacts/chat-access', { headers });
+    const r = await fetch('/api/navigator/chat-access', { headers });
     if (!r.ok) throw Error(`Consent read failed: ${r.status}`);
     return r.json();
   };
@@ -27,7 +27,7 @@
        ['stale-reject', peer, 'reject', record.version - 1, 409]];
   const results = [];
   for (const [name, target, action, version, expected] of cases) {
-    const r = await fetch(`/api/navigator/contacts/${encodeURIComponent(target)}/chat-access`, {
+    const r = await fetch(`/api/navigator/chat-access/${encodeURIComponent(target)}`, {
       method: 'PUT', headers, body: JSON.stringify({ action, version })
     });
     results.push({ name, status: r.status });

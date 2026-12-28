@@ -49,7 +49,7 @@ def request_counts():
                      'http://' + pod['status']['podIP'] + ':8081/metrics').stdout  # NOSONAR - python:S5332: read-only metrics inside the owned lab VM.
         count = sum(float(line.rsplit(' ', 1)[1]) for line in raw.splitlines()
                     if line.startswith('http_server_requests_seconds_count{')
-                    and '/navigator/contacts/' in line and 'chat-access' in line
+                    and '/navigator/chat-access/' in line
                     and 'method="PUT"' in line and 'status="200"' in line)
         result[pod['metadata']['name']] = {'writes': count,
             'restarts': sum(c['restartCount'] for c in pod['status'].get('containerStatuses', []))}
@@ -125,8 +125,8 @@ def main():
             saved = call('/api/navigator/contacts', a, {'userId': alice, 'contacts': [contact]}, 'PUT')
             if len(saved) != 1 or saved[0]['userId'] != bob:
                 raise RuntimeError('Contact save did not round trip')
-            route_a = '/api/navigator/contacts/' + bob + '/chat-access'
-            route_b = '/api/navigator/contacts/' + alice + '/chat-access'
+            route_a = '/api/navigator/chat-access/' + bob
+            route_b = '/api/navigator/chat-access/' + alice
             if args.worker_recovery:
                 contact_fault.install(run_id, namespace_uid)
                 # Flush old pooled connections to the original Service endpoint.
@@ -166,7 +166,7 @@ def main():
             # A live competing lease may return 503; the accepted command must still finish.
             deadline = time.monotonic() + 75
             while True:
-                snapshot = call('/api/navigator/contacts/chat-access', b)
+                snapshot = call('/api/navigator/chat-access', b)
                 records = snapshot.get('records', [])
                 if snapshot.get('pendingCount') == 1 and len(records) == 1:
                     break
@@ -181,7 +181,7 @@ def main():
             write_started = time.monotonic()
             for _ in range(args.write_cycles):
                 call(route_a, a, {'action': 'request'}, 'PUT')
-                pending = call('/api/navigator/contacts/chat-access', b)
+                pending = call('/api/navigator/chat-access', b)
                 if pending['pendingCount'] != 1:
                     raise RuntimeError('Repeated request counter is not one')
                 rejected = call(route_b, b, {'action': 'reject', 'version': pending['records'][0]['version']}, 'PUT')
@@ -189,7 +189,7 @@ def main():
                     raise RuntimeError('Repeated rejection counter is not zero')
             report['writeCycles'] = {'count': args.write_cycles, 'seconds': round(time.monotonic() - write_started, 3)}
             call(route_a, a, {'action': 'request'}, 'PUT')
-            pending = call('/api/navigator/contacts/chat-access', b)
+            pending = call('/api/navigator/chat-access', b)
             version = pending['records'][0]['version']
             approved = call(route_b, b, {'action': 'approve', 'version': version}, 'PUT')
             # Replays must preserve version, counter, contact and outbox cardinalities.

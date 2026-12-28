@@ -752,11 +752,12 @@ async function scrollSmartListOnce(page, rootSelector) {
 
 async function openAssetsPopup(page) {
   await openNavigatorMenu(page);
-  await page.click('button[aria-label="Supplies"]');
+  await page.click('button[aria-label="Assets"]');
   await closeExplanationPopupEventually(page, 10000);
   await page.waitForSelector('.asset-popup-content');
   await page.waitForNetwork('/api/assets', { timeoutMs: 25000 });
   await waitForPopupAssetsListReady(page);
+  await selectSupplies(page);
 }
 
 async function closeAssetsPopup(page) {
@@ -982,6 +983,12 @@ async function exerciseAssetFilter(page) {
   await waitForPopupAssetsListReady(page);
   await closeExplanationPopupEventually(page, 10000);
 
+  await selectSupplies(page);
+}
+
+async function selectSupplies(page) {
+  const trigger = '.asset-popup button[aria-label="Open asset filter"]';
+  const panel = '.asset-popup .ui-popup__toolbar .app-menu__panel';
   await page.clickVisible(trigger);
   await page.waitForSelector(panel);
   const restored = await page.evaluate(() => {

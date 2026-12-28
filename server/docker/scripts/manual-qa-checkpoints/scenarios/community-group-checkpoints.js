@@ -389,7 +389,7 @@
     const retained = Q.snapshotSpecs([
       {collection: "users", selector: {userId: {$in: participantIds}}},
       {collection: "navigatorContacts", selector: {userId: {$in: participantIds}}},
-      {collection: "contactChatAccess", selector: {leftUserId: {$in: participantIds}, rightUserId: {$in: participantIds}}},
+      {collection: "chatAccess", selector: {leftUserId: {$in: participantIds}, rightUserId: {$in: participantIds}}},
       {collection: "privacyConsents", selector: {userId: {$in: participantIds}}},
       {collection: "chats", selector: {id: chatId}},
       {collection: "chatMessages", selector: {chatId}},
@@ -430,7 +430,7 @@
       {collection: "users", selector: {userId: {$in: ids}}},
       {collection: "navigatorContacts", selector: {userId: {$in: ids}}},
       {collection: "privacyConsents", selector: {userId: {$in: ids}}},
-      {collection: "contactChatAccess", selector: {$or: [{leftUserId: {$in: ids}}, {rightUserId: {$in: ids}}]}},
+      {collection: "chatAccess", selector: {$or: [{leftUserId: {$in: ids}}, {rightUserId: {$in: ids}}]}},
       {collection: "userNotifications", selector: {recipientUserId: {$in: ids}, kind: {$regex: "^contact-chat-"}}},
       {collection: "notificationOutbox", selector: {recipientUserId: {$in: ids}, kind: {$regex: "^contact-chat-"}}}
     ]);
@@ -445,7 +445,7 @@
         || !(state.savepoints || []).some(point => point.name === "after-contacts"))
       Q.fail("Block12 contact snapshot and closed block11 boundary required, once only.");
     const recipient = actors[0];
-    const existing = new Set(Q.collection("contactChatAccess")
+    const existing = new Set(Q.collection("chatAccess")
       .find({$or: [{leftUserId: recipient}, {rightUserId: recipient}]}).toArray()
       .flatMap(record => [record.leftUserId, record.rightUserId]));
     const candidates = Q.collection("users").find({workspaceGroupId: null, deletedAtIso: null,
@@ -459,7 +459,7 @@
     const retained = Q.snapshotSpecs([
       {collection: "users", selector: {userId: {$in: ids}}},
       {collection: "navigatorContacts", selector: {userId: {$in: ids}}},
-      {collection: "contactChatAccess", selector: {_id: {$in: pairs}}},
+      {collection: "chatAccess", selector: {_id: {$in: pairs}}},
       {collection: "userNotifications", selector: {sourceId: {$in: pairs}}},
       {collection: "notificationOutbox", selector: {sourceId: {$in: pairs}}}
     ]);
@@ -480,7 +480,7 @@
       Q.collection("navigatorContacts").updateOne({userId: user.userId}, {$set: {contacts}}, {upsert: true});
       Q.collection("users").updateOne({userId: user.userId}, {$set: {contacts: contacts.length}});
       const [leftUserId, rightUserId] = [user.userId, recipient].sort();
-      Q.collection("contactChatAccess").insertOne({_id: pairs[index], leftUserId, rightUserId,
+      Q.collection("chatAccess").insertOne({_id: pairs[index], leftUserId, rightUserId,
         requestedBy: user.userId, status: "pending", requestedAtIso, decidedAtIso: null, version: NumberLong("0")});
     });
     Q.collection("users").updateOne({userId: recipient}, {$inc: {contactRequestsPending: ids.length}});

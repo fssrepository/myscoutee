@@ -32,12 +32,20 @@
     "order": 3
   },
   {
+    "_id": "activities.rates--primary:assets",
+    "id": "primary:assets",
+    "screenKey": "activities.rates",
+    "group": "menus",
+    "i18nKey": "guide.navigation.menu.assets",
+    "order": 4
+  },
+  {
     "_id": "activities.rates--rate:trigger",
     "id": "rate:trigger",
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.trigger",
-    "order": 4
+    "order": 5
   },
   {
     "_id": "activities.rates--rate-social",
@@ -45,7 +53,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.social",
-    "order": 5
+    "order": 6
   },
   {
     "_id": "activities.rates--rate:individual-given",
@@ -53,7 +61,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.individual.given",
-    "order": 6
+    "order": 7
   },
   {
     "_id": "activities.rates--rate:individual-received",
@@ -61,7 +69,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.individual.received",
-    "order": 7
+    "order": 8
   },
   {
     "_id": "activities.rates--rate:individual-mutual",
@@ -69,7 +77,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.individual.mutual",
-    "order": 8
+    "order": 9
   },
   {
     "_id": "activities.rates--rate:individual-met",
@@ -77,7 +85,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.individual.met",
-    "order": 9
+    "order": 10
   },
   {
     "_id": "activities.rates--rate:pair-given",
@@ -85,7 +93,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.pair.given",
-    "order": 10
+    "order": 11
   },
   {
     "_id": "activities.rates--rate:pair-received",
@@ -93,7 +101,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rate.pair.received",
-    "order": 11
+    "order": 12
   },
   {
     "_id": "activities.rates--secondary:trigger",
@@ -101,7 +109,7 @@
     "screenKey": "activities.rates",
     "group": "order",
     "i18nKey": "guide.activities.rates.secondary.trigger",
-    "order": 12
+    "order": 13
   },
   {
     "_id": "activities.rates--secondary:recent",
@@ -109,7 +117,7 @@
     "screenKey": "activities.rates",
     "group": "order",
     "i18nKey": "guide.activities.rates.secondary.recent",
-    "order": 13
+    "order": 14
   },
   {
     "_id": "activities.rates--secondary:relevant",
@@ -117,7 +125,7 @@
     "screenKey": "activities.rates",
     "group": "order",
     "i18nKey": "guide.activities.rates.secondary.relevant",
-    "order": 14
+    "order": 15
   },
   {
     "_id": "activities.rates--secondary:past",
@@ -125,7 +133,7 @@
     "screenKey": "activities.rates",
     "group": "order",
     "i18nKey": "guide.activities.rates.secondary.past",
-    "order": 15
+    "order": 16
   },
   {
     "_id": "activities.rates--view:trigger",
@@ -133,7 +141,7 @@
     "screenKey": "activities.rates",
     "group": "view",
     "i18nKey": "guide.activities.rates.view.trigger",
-    "order": 16
+    "order": 17
   },
   {
     "_id": "activities.rates--view:month",
@@ -141,7 +149,7 @@
     "screenKey": "activities.rates",
     "group": "view",
     "i18nKey": "guide.activities.rates.view.month",
-    "order": 17
+    "order": 18
   },
   {
     "_id": "activities.rates--view:week",
@@ -149,7 +157,7 @@
     "screenKey": "activities.rates",
     "group": "view",
     "i18nKey": "guide.activities.rates.view.week",
-    "order": 18
+    "order": 19
   },
   {
     "_id": "activities.rates--view:day",
@@ -157,7 +165,7 @@
     "screenKey": "activities.rates",
     "group": "view",
     "i18nKey": "guide.activities.rates.view.day",
-    "order": 19
+    "order": 20
   },
   {
     "_id": "activities.rates--view:distance",
@@ -165,7 +173,7 @@
     "screenKey": "activities.rates",
     "group": "view",
     "i18nKey": "guide.activities.rates.view.distance",
-    "order": 20
+    "order": 21
   },
   {
     "_id": "activities.rates--fullscreen",
@@ -173,7 +181,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.fullscreen",
-    "order": 21
+    "order": 22
   },
   {
     "_id": "activities.rates--score",
@@ -181,7 +189,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.score",
-    "order": 22
+    "order": 23
   },
   {
     "_id": "activities.rates--pagination-prev",
@@ -189,7 +197,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.pagination.prev",
-    "order": 23
+    "order": 24
   },
   {
     "_id": "activities.rates--pagination-next",
@@ -197,7 +205,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.pagination.next",
-    "order": 24
+    "order": 25
   },
   {
     "_id": "activities.rates--pair-resize",
@@ -205,7 +213,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.pair.resize",
-    "order": 25
+    "order": 26
   },
   {
     "_id": "activities.rates--related-profile",
@@ -213,7 +221,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.related.profile",
-    "order": 26
+    "order": 27
   },
   {
     "_id": "activities.rates--image-switch",
@@ -221,7 +229,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.image.switch",
-    "order": 27
+    "order": 28
   },
   {
     "_id": "activities.rates--profile",
@@ -229,7 +237,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.profile",
-    "order": 28
+    "order": 29
   },
   {
     "_id": "activities.rates--rating-input",
@@ -237,7 +245,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rating-input",
-    "order": 29
+    "order": 30
   },
   {
     "_id": "activities.rates--rating-details",
@@ -245,7 +253,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rating-details",
-    "order": 30
+    "order": 31
   },
   {
     "_id": "activities.rates--rating-save",
@@ -253,7 +261,7 @@
     "screenKey": "activities.rates",
     "group": "ratings",
     "i18nKey": "guide.activities.rates.rating-save",
-    "order": 31
+    "order": 32
   },
   {
     "_id": "activities.rates--card-badge-start",
@@ -261,7 +269,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.card-badge-start",
-    "order": 32
+    "order": 33
   },
   {
     "_id": "activities.rates--card-badge-end",
@@ -269,7 +277,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.card-badge-end",
-    "order": 33
+    "order": 34
   },
   {
     "_id": "activities.rates--card-actions",
@@ -277,7 +285,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.activities.rates.card-actions",
-    "order": 34
+    "order": 35
   },
   {
     "_id": "activities.rates--close",
@@ -285,7 +293,7 @@
     "screenKey": "activities.rates",
     "group": "popup",
     "i18nKey": "guide.activities.rates.close",
-    "order": 35
+    "order": 36
   },
   {
     "_id": "activities.rates--pair-score-received",
@@ -293,7 +301,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.common.pair-score-received",
-    "order": 36
+    "order": 37
   },
   {
     "_id": "activities.rates--pair-images",
@@ -301,7 +309,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.common.pair-images",
-    "order": 37
+    "order": 38
   },
   {
     "_id": "activities.rates--pair-profiles",
@@ -309,7 +317,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.common.pair-profiles",
-    "order": 38
+    "order": 39
   },
   {
     "_id": "activities.rates--pair-score-summary",
@@ -317,7 +325,7 @@
     "screenKey": "activities.rates",
     "group": "card",
     "i18nKey": "guide.common.pair-score-summary",
-    "order": 39
+    "order": 40
   },
   {
     "_id": "activities.rates--setup-launcher",
@@ -325,7 +333,7 @@
     "screenKey": "activities.rates",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 40
+    "order": 41
   },
   {
     "_id": "home.game--home-header",
@@ -1440,12 +1448,20 @@
     "order": 43
   },
   {
+    "_id": "assets.transport--primary:trigger",
+    "id": "primary:trigger",
+    "screenKey": "assets.transport",
+    "group": "menus",
+    "i18nKey": "guide.events.primary.trigger",
+    "order": 0
+  },
+  {
     "_id": "assets.transport--asset-filter:trigger",
     "id": "asset-filter:trigger",
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.assets.transport.asset.filter.trigger",
-    "order": 0
+    "order": 1
   },
   {
     "_id": "assets.transport--asset-pending-only",
@@ -1453,7 +1469,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.assets.transport.asset.pending",
-    "order": 1
+    "order": 2
   },
   {
     "_id": "assets.transport--asset-list",
@@ -1461,7 +1477,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.transport.asset.list",
-    "order": 2
+    "order": 3
   },
   {
     "_id": "assets.transport--card-badge-start",
@@ -1469,7 +1485,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-start",
-    "order": 3
+    "order": 4
   },
   {
     "_id": "assets.transport--card-badge-end",
@@ -1477,7 +1493,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-end",
-    "order": 4
+    "order": 5
   },
   {
     "_id": "assets.transport--card-actions",
@@ -1485,7 +1501,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.card-actions",
-    "order": 5
+    "order": 6
   },
   {
     "_id": "assets.transport--card-actions:editAsset",
@@ -1493,7 +1509,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.editAsset",
-    "order": 6
+    "order": 7
   },
   {
     "_id": "assets.transport--card-actions:viewAsset",
@@ -1501,7 +1517,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.viewAsset",
-    "order": 7
+    "order": 8
   },
   {
     "_id": "assets.transport--card-actions:borrowAsset",
@@ -1509,7 +1525,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.borrowAsset",
-    "order": 8
+    "order": 9
   },
   {
     "_id": "assets.transport--card-actions:assetAvailability",
@@ -1517,7 +1533,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.assetAvailability",
-    "order": 9
+    "order": 10
   },
   {
     "_id": "assets.transport--card-actions:capacity",
@@ -1525,7 +1541,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.capacity",
-    "order": 10
+    "order": 11
   },
   {
     "_id": "assets.transport--card-actions:route",
@@ -1533,7 +1549,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.route",
-    "order": 11
+    "order": 12
   },
   {
     "_id": "assets.transport--card-actions:contactOwner",
@@ -1541,7 +1557,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.contactOwner",
-    "order": 12
+    "order": 13
   },
   {
     "_id": "assets.transport--card-actions:shareAsset",
@@ -1549,7 +1565,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.shareAsset",
-    "order": 13
+    "order": 14
   },
   {
     "_id": "assets.transport--card-actions:reportOwner",
@@ -1557,7 +1573,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.reportOwner",
-    "order": 14
+    "order": 15
   },
   {
     "_id": "assets.transport--card-actions:publish",
@@ -1565,7 +1581,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.publish",
-    "order": 15
+    "order": 16
   },
   {
     "_id": "assets.transport--card-actions:unpublish",
@@ -1573,7 +1589,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.unpublish",
-    "order": 16
+    "order": 17
   },
   {
     "_id": "assets.transport--card-actions:delete",
@@ -1581,7 +1597,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.card.action.delete",
-    "order": 17
+    "order": 18
   },
   {
     "_id": "assets.transport--pagination-prev",
@@ -1589,7 +1605,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.common.pagination.prev",
-    "order": 18
+    "order": 19
   },
   {
     "_id": "assets.transport--pagination-next",
@@ -1597,7 +1613,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.common.pagination.next",
-    "order": 19
+    "order": 20
   },
   {
     "_id": "assets.transport--close",
@@ -1605,7 +1621,7 @@
     "screenKey": "assets.transport",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 20
+    "order": 21
   },
   {
     "_id": "assets.transport--card-actions:edit",
@@ -1613,7 +1629,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.assets.transport.card-actions.edit",
-    "order": 21
+    "order": 22
   },
   {
     "_id": "assets.transport--card-pending-count",
@@ -1621,7 +1637,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.transport.card-pending-count",
-    "order": 22
+    "order": 23
   },
   {
     "_id": "assets.transport--card-status",
@@ -1629,7 +1645,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.transport.card-status",
-    "order": 23
+    "order": 24
   },
   {
     "_id": "assets.transport--card-actions:externalInfo",
@@ -1637,7 +1653,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.assets.transport.card-actions.externalInfo",
-    "order": 24
+    "order": 25
   },
   {
     "_id": "assets.transport--card-actions:takeOver",
@@ -1645,7 +1661,7 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.assets.transport.card-actions.takeOver",
-    "order": 25
+    "order": 26
   },
   {
     "_id": "assets.transport--card-static-state",
@@ -1653,7 +1669,7 @@
     "screenKey": "assets.transport",
     "group": "card",
     "i18nKey": "guide.assets.transport.card-static-state",
-    "order": 26
+    "order": 27
   },
   {
     "_id": "assets.transport--setup-launcher",
@@ -1661,7 +1677,15 @@
     "screenKey": "assets.transport",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 27
+    "order": 28
+  },
+  {
+    "_id": "assets.accommodation--primary:trigger",
+    "id": "primary:trigger",
+    "screenKey": "assets.accommodation",
+    "group": "menus",
+    "i18nKey": "guide.events.primary.trigger",
+    "order": 0
   },
   {
     "_id": "assets.accommodation--asset-filter:trigger",
@@ -1669,7 +1693,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.assets.accommodation.asset.filter.trigger",
-    "order": 0
+    "order": 1
   },
   {
     "_id": "assets.accommodation--asset-pending-only",
@@ -1677,7 +1701,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.assets.accommodation.asset.pending",
-    "order": 1
+    "order": 2
   },
   {
     "_id": "assets.accommodation--asset-list",
@@ -1685,7 +1709,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.accommodation.asset.list",
-    "order": 2
+    "order": 3
   },
   {
     "_id": "assets.accommodation--card-badge-start",
@@ -1693,7 +1717,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-start",
-    "order": 3
+    "order": 4
   },
   {
     "_id": "assets.accommodation--card-badge-end",
@@ -1701,7 +1725,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-end",
-    "order": 4
+    "order": 5
   },
   {
     "_id": "assets.accommodation--card-actions",
@@ -1709,7 +1733,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.card-actions",
-    "order": 5
+    "order": 6
   },
   {
     "_id": "assets.accommodation--card-actions:editAsset",
@@ -1717,7 +1741,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.editAsset",
-    "order": 6
+    "order": 7
   },
   {
     "_id": "assets.accommodation--card-actions:viewAsset",
@@ -1725,7 +1749,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.viewAsset",
-    "order": 7
+    "order": 8
   },
   {
     "_id": "assets.accommodation--card-actions:borrowAsset",
@@ -1733,7 +1757,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.borrowAsset",
-    "order": 8
+    "order": 9
   },
   {
     "_id": "assets.accommodation--card-actions:assetAvailability",
@@ -1741,7 +1765,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.assetAvailability",
-    "order": 9
+    "order": 10
   },
   {
     "_id": "assets.accommodation--card-actions:capacity",
@@ -1749,7 +1773,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.capacity",
-    "order": 10
+    "order": 11
   },
   {
     "_id": "assets.accommodation--card-actions:route",
@@ -1757,7 +1781,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.route",
-    "order": 11
+    "order": 12
   },
   {
     "_id": "assets.accommodation--card-actions:contactOwner",
@@ -1765,7 +1789,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.contactOwner",
-    "order": 12
+    "order": 13
   },
   {
     "_id": "assets.accommodation--card-actions:shareAsset",
@@ -1773,7 +1797,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.shareAsset",
-    "order": 13
+    "order": 14
   },
   {
     "_id": "assets.accommodation--card-actions:reportOwner",
@@ -1781,7 +1805,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.reportOwner",
-    "order": 14
+    "order": 15
   },
   {
     "_id": "assets.accommodation--card-actions:publish",
@@ -1789,7 +1813,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.publish",
-    "order": 15
+    "order": 16
   },
   {
     "_id": "assets.accommodation--card-actions:unpublish",
@@ -1797,7 +1821,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.unpublish",
-    "order": 16
+    "order": 17
   },
   {
     "_id": "assets.accommodation--card-actions:delete",
@@ -1805,7 +1829,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.card.action.delete",
-    "order": 17
+    "order": 18
   },
   {
     "_id": "assets.accommodation--pagination-prev",
@@ -1813,7 +1837,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.common.pagination.prev",
-    "order": 18
+    "order": 19
   },
   {
     "_id": "assets.accommodation--pagination-next",
@@ -1821,7 +1845,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.common.pagination.next",
-    "order": 19
+    "order": 20
   },
   {
     "_id": "assets.accommodation--close",
@@ -1829,7 +1853,7 @@
     "screenKey": "assets.accommodation",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 20
+    "order": 21
   },
   {
     "_id": "assets.accommodation--card-actions:edit",
@@ -1837,7 +1861,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.assets.accommodation.card-actions.edit",
-    "order": 21
+    "order": 22
   },
   {
     "_id": "assets.accommodation--card-pending-count",
@@ -1845,7 +1869,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.accommodation.card-pending-count",
-    "order": 22
+    "order": 23
   },
   {
     "_id": "assets.accommodation--card-status",
@@ -1853,7 +1877,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.accommodation.card-status",
-    "order": 23
+    "order": 24
   },
   {
     "_id": "assets.accommodation--card-actions:externalInfo",
@@ -1861,7 +1885,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.assets.accommodation.card-actions.externalInfo",
-    "order": 24
+    "order": 25
   },
   {
     "_id": "assets.accommodation--card-actions:takeOver",
@@ -1869,7 +1893,7 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.assets.accommodation.card-actions.takeOver",
-    "order": 25
+    "order": 26
   },
   {
     "_id": "assets.accommodation--card-static-state",
@@ -1877,7 +1901,7 @@
     "screenKey": "assets.accommodation",
     "group": "card",
     "i18nKey": "guide.assets.accommodation.card-static-state",
-    "order": 26
+    "order": 27
   },
   {
     "_id": "assets.accommodation--setup-launcher",
@@ -1885,7 +1909,15 @@
     "screenKey": "assets.accommodation",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 27
+    "order": 28
+  },
+  {
+    "_id": "assets.supplies--primary:trigger",
+    "id": "primary:trigger",
+    "screenKey": "assets.supplies",
+    "group": "menus",
+    "i18nKey": "guide.events.primary.trigger",
+    "order": 0
   },
   {
     "_id": "assets.supplies--asset-filter:trigger",
@@ -1893,7 +1925,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.assets.supplies.asset.filter.trigger",
-    "order": 0
+    "order": 1
   },
   {
     "_id": "assets.supplies--asset-pending-only",
@@ -1901,7 +1933,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.assets.supplies.asset.pending",
-    "order": 1
+    "order": 2
   },
   {
     "_id": "assets.supplies--asset-list",
@@ -1909,7 +1941,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.supplies.asset.list",
-    "order": 2
+    "order": 3
   },
   {
     "_id": "assets.supplies--card-badge-start",
@@ -1917,7 +1949,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-start",
-    "order": 3
+    "order": 4
   },
   {
     "_id": "assets.supplies--card-badge-end",
@@ -1925,7 +1957,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-end",
-    "order": 4
+    "order": 5
   },
   {
     "_id": "assets.supplies--card-actions",
@@ -1933,7 +1965,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.card-actions",
-    "order": 5
+    "order": 6
   },
   {
     "_id": "assets.supplies--card-actions:editAsset",
@@ -1941,7 +1973,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.editAsset",
-    "order": 6
+    "order": 7
   },
   {
     "_id": "assets.supplies--card-actions:viewAsset",
@@ -1949,7 +1981,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.viewAsset",
-    "order": 7
+    "order": 8
   },
   {
     "_id": "assets.supplies--card-actions:borrowAsset",
@@ -1957,7 +1989,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.borrowAsset",
-    "order": 8
+    "order": 9
   },
   {
     "_id": "assets.supplies--card-actions:assetAvailability",
@@ -1965,7 +1997,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.assetAvailability",
-    "order": 9
+    "order": 10
   },
   {
     "_id": "assets.supplies--card-actions:capacity",
@@ -1973,7 +2005,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.capacity",
-    "order": 10
+    "order": 11
   },
   {
     "_id": "assets.supplies--card-actions:route",
@@ -1981,7 +2013,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.route",
-    "order": 11
+    "order": 12
   },
   {
     "_id": "assets.supplies--card-actions:contactOwner",
@@ -1989,7 +2021,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.contactOwner",
-    "order": 12
+    "order": 13
   },
   {
     "_id": "assets.supplies--card-actions:shareAsset",
@@ -1997,7 +2029,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.shareAsset",
-    "order": 13
+    "order": 14
   },
   {
     "_id": "assets.supplies--card-actions:reportOwner",
@@ -2005,7 +2037,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.reportOwner",
-    "order": 14
+    "order": 15
   },
   {
     "_id": "assets.supplies--card-actions:publish",
@@ -2013,7 +2045,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.publish",
-    "order": 15
+    "order": 16
   },
   {
     "_id": "assets.supplies--card-actions:unpublish",
@@ -2021,7 +2053,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.unpublish",
-    "order": 16
+    "order": 17
   },
   {
     "_id": "assets.supplies--card-actions:delete",
@@ -2029,7 +2061,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.card.action.delete",
-    "order": 17
+    "order": 18
   },
   {
     "_id": "assets.supplies--pagination-prev",
@@ -2037,7 +2069,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.common.pagination.prev",
-    "order": 18
+    "order": 19
   },
   {
     "_id": "assets.supplies--pagination-next",
@@ -2045,7 +2077,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.common.pagination.next",
-    "order": 19
+    "order": 20
   },
   {
     "_id": "assets.supplies--close",
@@ -2053,7 +2085,7 @@
     "screenKey": "assets.supplies",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 20
+    "order": 21
   },
   {
     "_id": "assets.supplies--card-actions:edit",
@@ -2061,7 +2093,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.assets.supplies.card-actions.edit",
-    "order": 21
+    "order": 22
   },
   {
     "_id": "assets.supplies--card-pending-count",
@@ -2069,7 +2101,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.supplies.card-pending-count",
-    "order": 22
+    "order": 23
   },
   {
     "_id": "assets.supplies--card-status",
@@ -2077,7 +2109,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.supplies.card-status",
-    "order": 23
+    "order": 24
   },
   {
     "_id": "assets.supplies--card-actions:externalInfo",
@@ -2085,7 +2117,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.assets.supplies.card-actions.externalInfo",
-    "order": 24
+    "order": 25
   },
   {
     "_id": "assets.supplies--card-actions:takeOver",
@@ -2093,7 +2125,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.assets.supplies.card-actions.takeOver",
-    "order": 25
+    "order": 26
   },
   {
     "_id": "assets.supplies--card-static-state",
@@ -2101,7 +2133,7 @@
     "screenKey": "assets.supplies",
     "group": "card",
     "i18nKey": "guide.assets.supplies.card-static-state",
-    "order": 26
+    "order": 27
   },
   {
     "_id": "assets.supplies--setup-launcher",
@@ -2109,15 +2141,7 @@
     "screenKey": "assets.supplies",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 27
-  },
-  {
-    "_id": "assets.tickets--asset-filter:trigger",
-    "id": "asset-filter:trigger",
-    "screenKey": "assets.tickets",
-    "group": "menus",
-    "i18nKey": "guide.assets.tickets.asset.filter.trigger",
-    "order": 0
+    "order": 28
   },
   {
     "_id": "assets.tickets--ticket-order:trigger",
@@ -2125,7 +2149,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.assets.tickets.ticket.order.trigger",
-    "order": 1
+    "order": 0
   },
   {
     "_id": "assets.tickets--ticket-list",
@@ -2133,7 +2157,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.tickets.ticket.list",
-    "order": 2
+    "order": 1
   },
   {
     "_id": "assets.tickets--card-badge-start",
@@ -2141,7 +2165,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-start",
-    "order": 3
+    "order": 2
   },
   {
     "_id": "assets.tickets--card-badge-end",
@@ -2149,7 +2173,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.card-badge-end",
-    "order": 4
+    "order": 3
   },
   {
     "_id": "assets.tickets--card-actions",
@@ -2157,7 +2181,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.card-actions",
-    "order": 5
+    "order": 4
   },
   {
     "_id": "assets.tickets--card-actions:editAsset",
@@ -2165,7 +2189,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.editAsset",
-    "order": 6
+    "order": 5
   },
   {
     "_id": "assets.tickets--card-actions:viewAsset",
@@ -2173,7 +2197,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.viewAsset",
-    "order": 7
+    "order": 6
   },
   {
     "_id": "assets.tickets--card-actions:borrowAsset",
@@ -2181,7 +2205,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.borrowAsset",
-    "order": 8
+    "order": 7
   },
   {
     "_id": "assets.tickets--card-actions:assetAvailability",
@@ -2189,7 +2213,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.assetAvailability",
-    "order": 9
+    "order": 8
   },
   {
     "_id": "assets.tickets--card-actions:capacity",
@@ -2197,7 +2221,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.capacity",
-    "order": 10
+    "order": 9
   },
   {
     "_id": "assets.tickets--card-actions:route",
@@ -2205,7 +2229,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.route",
-    "order": 11
+    "order": 10
   },
   {
     "_id": "assets.tickets--card-actions:contactOwner",
@@ -2213,7 +2237,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.contactOwner",
-    "order": 12
+    "order": 11
   },
   {
     "_id": "assets.tickets--card-actions:shareAsset",
@@ -2221,7 +2245,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.shareAsset",
-    "order": 13
+    "order": 12
   },
   {
     "_id": "assets.tickets--card-actions:reportOwner",
@@ -2229,7 +2253,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.reportOwner",
-    "order": 14
+    "order": 13
   },
   {
     "_id": "assets.tickets--card-actions:publish",
@@ -2237,7 +2261,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.publish",
-    "order": 15
+    "order": 14
   },
   {
     "_id": "assets.tickets--card-actions:unpublish",
@@ -2245,7 +2269,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.unpublish",
-    "order": 16
+    "order": 15
   },
   {
     "_id": "assets.tickets--card-actions:delete",
@@ -2253,7 +2277,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.card.action.delete",
-    "order": 17
+    "order": 16
   },
   {
     "_id": "assets.tickets--pagination-prev",
@@ -2261,7 +2285,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.common.pagination.prev",
-    "order": 18
+    "order": 17
   },
   {
     "_id": "assets.tickets--pagination-next",
@@ -2269,7 +2293,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.common.pagination.next",
-    "order": 19
+    "order": 18
   },
   {
     "_id": "assets.tickets--close",
@@ -2277,7 +2301,7 @@
     "screenKey": "assets.tickets",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 20
+    "order": 19
   },
   {
     "_id": "assets.tickets--card-actions:edit",
@@ -2285,7 +2309,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.assets.tickets.card-actions.edit",
-    "order": 21
+    "order": 20
   },
   {
     "_id": "assets.tickets--card-pending-count",
@@ -2293,7 +2317,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.tickets.card-pending-count",
-    "order": 22
+    "order": 21
   },
   {
     "_id": "assets.tickets--card-status",
@@ -2301,7 +2325,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.tickets.card-status",
-    "order": 23
+    "order": 22
   },
   {
     "_id": "assets.tickets--card-actions:externalInfo",
@@ -2309,7 +2333,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.assets.tickets.card-actions.externalInfo",
-    "order": 24
+    "order": 23
   },
   {
     "_id": "assets.tickets--card-actions:takeOver",
@@ -2317,7 +2341,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.assets.tickets.card-actions.takeOver",
-    "order": 25
+    "order": 24
   },
   {
     "_id": "assets.tickets--card-static-state",
@@ -2325,7 +2349,7 @@
     "screenKey": "assets.tickets",
     "group": "card",
     "i18nKey": "guide.assets.tickets.card-static-state",
-    "order": 26
+    "order": 25
   },
   {
     "_id": "assets.tickets--setup-launcher",
@@ -2333,7 +2357,7 @@
     "screenKey": "assets.tickets",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 27
+    "order": 26
   },
   {
     "_id": "events--primary:trigger",
@@ -7048,76 +7072,20 @@
     "order": 8
   },
   {
-    "_id": "navigation.menu--navigation-feedback",
-    "id": "navigation-feedback",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.feedback",
-    "order": 9
-  },
-  {
-    "_id": "navigation.menu--rates",
-    "id": "rates",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.rates",
-    "order": 10
-  },
-  {
-    "_id": "navigation.menu--chat",
-    "id": "chat",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.chat",
-    "order": 11
-  },
-  {
-    "_id": "navigation.menu--invitations",
-    "id": "invitations",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.invitations",
-    "order": 12
-  },
-  {
     "_id": "navigation.menu--events",
     "id": "events",
     "screenKey": "navigation.menu",
     "group": "fields",
     "i18nKey": "guide.navigation.menu.events",
-    "order": 13
+    "order": 9
   },
   {
-    "_id": "navigation.menu--payment-history",
-    "id": "payment-history",
+    "_id": "navigation.menu--assets",
+    "id": "assets",
     "screenKey": "navigation.menu",
     "group": "fields",
-    "i18nKey": "guide.navigation.menu.payment-history",
-    "order": 14
-  },
-  {
-    "_id": "navigation.menu--transport",
-    "id": "transport",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.transport",
-    "order": 15
-  },
-  {
-    "_id": "navigation.menu--accommodation",
-    "id": "accommodation",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.accommodation",
-    "order": 16
-  },
-  {
-    "_id": "navigation.menu--supplies",
-    "id": "supplies",
-    "screenKey": "navigation.menu",
-    "group": "fields",
-    "i18nKey": "guide.navigation.menu.supplies",
-    "order": 17
+    "i18nKey": "guide.navigation.menu.assets",
+    "order": 10
   },
   {
     "_id": "navigation.menu--tickets",
@@ -7125,15 +7093,23 @@
     "screenKey": "navigation.menu",
     "group": "fields",
     "i18nKey": "guide.navigation.menu.tickets",
-    "order": 18
+    "order": 11
   },
   {
-    "_id": "navigation.menu--contacts",
-    "id": "contacts",
+    "_id": "navigation.menu--navigation-feedback",
+    "id": "navigation-feedback",
     "screenKey": "navigation.menu",
     "group": "fields",
-    "i18nKey": "guide.navigation.menu.contacts",
-    "order": 19
+    "i18nKey": "guide.navigation.menu.feedback",
+    "order": 12
+  },
+  {
+    "_id": "navigation.menu--payment-history",
+    "id": "payment-history",
+    "screenKey": "navigation.menu",
+    "group": "fields",
+    "i18nKey": "guide.navigation.menu.payment-history",
+    "order": 13
   },
   {
     "_id": "navigation.menu--close",
@@ -7141,7 +7117,7 @@
     "screenKey": "navigation.menu",
     "group": "fields",
     "i18nKey": "guide.navigation.menu.close",
-    "order": 20
+    "order": 14
   },
   {
     "_id": "navigation.menu--settings:permissions",
@@ -7149,7 +7125,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.permissions",
-    "order": 21
+    "order": 15
   },
   {
     "_id": "navigation.menu--settings:share",
@@ -7157,7 +7133,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.share",
-    "order": 22
+    "order": 16
   },
   {
     "_id": "navigation.menu--settings:help",
@@ -7165,7 +7141,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.help",
-    "order": 23
+    "order": 17
   },
   {
     "_id": "navigation.menu--settings:feedback",
@@ -7173,7 +7149,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.feedback",
-    "order": 24
+    "order": 18
   },
   {
     "_id": "navigation.menu--settings:report-bugs",
@@ -7181,7 +7157,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.report-bugs",
-    "order": 25
+    "order": 19
   },
   {
     "_id": "navigation.menu--settings:privacy",
@@ -7189,7 +7165,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.privacy",
-    "order": 26
+    "order": 20
   },
   {
     "_id": "navigation.menu--settings:terms",
@@ -7197,7 +7173,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.terms",
-    "order": 27
+    "order": 21
   },
   {
     "_id": "navigation.menu--settings:delete-account",
@@ -7205,7 +7181,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.delete-account",
-    "order": 28
+    "order": 22
   },
   {
     "_id": "navigation.menu--settings:logout",
@@ -7213,7 +7189,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.navigation.menu.settings.logout",
-    "order": 29
+    "order": 23
   },
   {
     "_id": "navigation.menu--campaigns",
@@ -7221,7 +7197,7 @@
     "screenKey": "navigation.menu",
     "group": "overview",
     "i18nKey": "guide.navigation.menu.campaigns",
-    "order": 30
+    "order": 24
   },
   {
     "_id": "navigation.menu--cases",
@@ -7229,7 +7205,7 @@
     "screenKey": "navigation.menu",
     "group": "overview",
     "i18nKey": "guide.navigation.menu.cases",
-    "order": 31
+    "order": 25
   },
   {
     "_id": "navigation.menu--services",
@@ -7237,7 +7213,7 @@
     "screenKey": "navigation.menu",
     "group": "overview",
     "i18nKey": "guide.navigation.menu.services",
-    "order": 32
+    "order": 26
   },
   {
     "_id": "navigation.menu--votes",
@@ -7245,7 +7221,7 @@
     "screenKey": "navigation.menu",
     "group": "fields",
     "i18nKey": "guide.navigation.menu.votes",
-    "order": 10.1
+    "order": 27
   },
   {
     "_id": "navigation.menu--setup-launcher",
@@ -7253,7 +7229,7 @@
     "screenKey": "navigation.menu",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 33
+    "order": 28
   },
   {
     "_id": "members--members-list",

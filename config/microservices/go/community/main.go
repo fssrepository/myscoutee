@@ -28,6 +28,7 @@ import (
 	feedback "github.com/fssrepository/myscoutee-backend/go/domain/feedback/service"
 	feedbackprivacy "github.com/fssrepository/myscoutee-backend/go/domain/feedback/transport"
 	groupapi "github.com/fssrepository/myscoutee-backend/go/domain/groups/controller"
+	groupTypes "github.com/fssrepository/myscoutee-backend/go/domain/groups/api"
 	community "github.com/fssrepository/myscoutee-backend/go/domain/groups/service"
 	helpconfig "github.com/fssrepository/myscoutee-backend/go/domain/help/config"
 	payments "github.com/fssrepository/myscoutee-backend/go/domain/payments/service"
@@ -53,6 +54,9 @@ func (a *assembly) register(ctx context.Context, mux *http.ServeMux, db bootstra
 		return err
 	}
 	if err := db.Across(func(database *mongo.Database) error {
+		if err := groupTypes.WatchWorkspaceTypes(ctx, database, db.Changes[database]); err != nil {
+			return err
+		}
 		if err := communityconfig.EnsureIndexes(ctx, database); err != nil {
 			return err
 		}

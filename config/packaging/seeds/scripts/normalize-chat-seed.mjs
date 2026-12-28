@@ -34,7 +34,8 @@ if (!writeChanges && pendingChanges > 0) {
 }
 
 async function normalizeSeedDirectory(seedDirectory) {
-  const [chats, messages, activityMembers, events, users] = await Promise.all([
+  const [access, chats, messages, activityMembers, events, users] = await Promise.all([
+    readJson(path.join(seedDirectory, config.files.chatAccess)),
     readJson(path.join(seedDirectory, config.files.chats)),
     readJson(path.join(seedDirectory, config.files.chatMessages)),
     readJson(path.join(seedDirectory, config.files.activityMembers)),
@@ -67,8 +68,29 @@ async function normalizeSeedDirectory(seedDirectory) {
     acceptedMemberIdsByOwner
   );
 
+  const byEvent = new Map(events.filter(row => row.status === 'A' && !row.generated && !row.cancelledAtIso)
+    .map(row => [row.sourceId, row]));
+  const requests = new Map();
+  for (const member of activityMembers) {
+    if (member.ownerType !== 'event' || member.status !== 'pending'
+      || (member.pendingSource !== 'admin' && !['invite', 'waitlist-invite'].includes(member.requestKind))) continue;
+    const eventId = member.ownerId;
+    const event = byEvent.get(eventId);
+    if (!event) continue;
+    const actor = member.invitedByUserId || event.creatorUserId;
+    if (!actor || actor === member.userId) continue;
+    const _id = 'event:' + eventId.length + ':' + eventId + member.userId;
+    requests.set(_id, {
+      _id, eventId, leftUserId: actor, rightUserId: member.userId, requestedBy: actor,
+      requestedAtIso: member.actionAtIso, expiresAtIso: event.endAtIso, message: event.title,
+      status: 'pending', decidedAtIso: null, version: 1
+    });
+  }
+  const nextAccess = [...access.filter(row => !row.eventId), ...requests.values()];
+  const accessChanged = JSON.stringify(access) !== JSON.stringify(nextAccess);
   const repairedChatCounters = syncChatCounters(users, normalizedChats.items);
   if (writeChanges) {
+    if (accessChanged) await writeJson(path.join(seedDirectory, config.files.chatAccess), nextAccess);
     if (repairedChatCounters) await writeJson(path.join(seedDirectory, config.files.users), users);
     await Promise.all([
       writeJson(path.join(seedDirectory, config.files.chats), normalizedChats.items),
@@ -100,6 +122,7 @@ async function normalizeSeedDirectory(seedDirectory) {
       + membershipChanges.added
       + membershipChanges.promoted
       + repairedEventDocuments
+      + Number(accessChanged)
       + repairedChatCounters
   };
 }

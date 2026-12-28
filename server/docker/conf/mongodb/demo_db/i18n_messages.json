@@ -24687,7 +24687,7 @@
     "_id": "i18n-message-en-guide-assets-accommodation-asset-filter-trigger-description",
     "key": "guide.assets.accommodation.asset.filter.trigger.description",
     "lang": "en",
-    "value": "Switch between transport, accommodation, supplies, and tickets. The count helps you see what is available in each category before opening its list."
+    "value": "Choose transport, accommodation or supplies. The number beside each category shows its current count."
   },
   {
     "_id": "i18n-message-en-guide-assets-accommodation-asset-filter-trigger-label",
@@ -24759,7 +24759,7 @@
     "_id": "i18n-message-en-guide-assets-supplies-asset-filter-trigger-description",
     "key": "guide.assets.supplies.asset.filter.trigger.description",
     "lang": "en",
-    "value": "Switch between transport, accommodation, supplies, and tickets. The count helps you see what is available in each category before opening its list."
+    "value": "Choose transport, accommodation or supplies. The number beside each category shows its current count."
   },
   {
     "_id": "i18n-message-en-guide-assets-supplies-asset-filter-trigger-label",
@@ -24792,18 +24792,6 @@
     "value": "Pending requests"
   },
   {
-    "_id": "i18n-message-en-guide-assets-tickets-asset-filter-trigger-description",
-    "key": "guide.assets.tickets.asset.filter.trigger.description",
-    "lang": "en",
-    "value": "Switch between transport, accommodation, supplies, and tickets. The count helps you see what is available in each category before opening its list."
-  },
-  {
-    "_id": "i18n-message-en-guide-assets-tickets-asset-filter-trigger-label",
-    "key": "guide.assets.tickets.asset.filter.trigger.label",
-    "lang": "en",
-    "value": "Asset type"
-  },
-  {
     "_id": "i18n-message-en-guide-assets-tickets-ticket-list-description",
     "key": "guide.assets.tickets.ticket.list.description",
     "lang": "en",
@@ -24831,7 +24819,7 @@
     "_id": "i18n-message-en-guide-assets-transport-asset-filter-trigger-description",
     "key": "guide.assets.transport.asset.filter.trigger.description",
     "lang": "en",
-    "value": "Switch between transport, accommodation, supplies, and tickets. The count helps you see what is available in each category before opening its list."
+    "value": "Choose transport, accommodation or supplies. The number beside each category shows its current count."
   },
   {
     "_id": "i18n-message-en-guide-assets-transport-asset-filter-trigger-label",
@@ -25023,7 +25011,7 @@
     "_id": "i18n-message-en-guide-events-primary-trigger-description",
     "key": "guide.events.primary.trigger.description",
     "lang": "en",
-    "value": "Switch between ratings, conversations, and events. The badges show matching items, and choosing a section changes the list below."
+    "value": "Switch between the available activity lists. The badges show the counts for each list."
   },
   {
     "_id": "i18n-message-en-guide-events-primary-trigger-label",
@@ -31972,42 +31960,6 @@
     "key": "guide.navigation.menu.payment-history.description",
     "lang": "en",
     "value": "Review payment records and refund states. A pending refund is still in progress; opening this list does not start a payment or refund."
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-transport-label",
-    "key": "guide.navigation.menu.transport.label",
-    "lang": "en",
-    "value": "Vehicles and rides"
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-transport-description",
-    "key": "guide.navigation.menu.transport.description",
-    "lang": "en",
-    "value": "Manage transport assets and inspect their availability. Owning a vehicle and joining a place on an event’s assigned vehicle are different actions."
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-accommodation-label",
-    "key": "guide.navigation.menu.accommodation.label",
-    "lang": "en",
-    "value": "Places to stay"
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-accommodation-description",
-    "key": "guide.navigation.menu.accommodation.description",
-    "lang": "en",
-    "value": "Manage accommodation assets, capacity and availability. Booking or joining an assigned stay has its own review and confirmation flow."
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-supplies-label",
-    "key": "guide.navigation.menu.supplies.label",
-    "lang": "en",
-    "value": "Equipment and contributions"
-  },
-  {
-    "_id": "i18n-message-en-guide-navigation-menu-supplies-description",
-    "key": "guide.navigation.menu.supplies.description",
-    "lang": "en",
-    "value": "Manage supply assets and quantities. Event assignments and contributions determine how those supplies are used by a particular activity."
   },
   {
     "_id": "i18n-message-en-guide-navigation-menu-tickets-label",
@@ -61311,7 +61263,7 @@
     "_id": "i18n-message-hu-guide-assets-accommodation-asset-filter-trigger-description",
     "key": "guide.assets.accommodation.asset.filter.trigger.description",
     "lang": "hu",
-    "value": "Válts járművek, szállások, kellékek és jegyek között. A jelvények megmutatják, mi érhető el az egyes kategóriákban, mielőtt megnyitod a listát."
+    "value": "Válassz a járművek, a szállások és a felszerelések közül. Minden kategória mellett a hozzá tartozó darabszám látható."
   },
   {
     "_id": "i18n-message-hu-guide-assets-accommodation-asset-filter-trigger-label",
@@ -61383,7 +61335,7 @@
     "_id": "i18n-message-hu-guide-assets-supplies-asset-filter-trigger-description",
     "key": "guide.assets.supplies.asset.filter.trigger.description",
     "lang": "hu",
-    "value": "Válts járművek, szállások, kellékek és jegyek között. A jelvények megmutatják, mi érhető el az egyes kategóriákban, mielőtt megnyitod a listát."
+    "value": "Válassz a járművek, a szállások és a felszerelések közül. Minden kategória mellett a hozzá tartozó darabszám látható."
   },
   {
     "_id": "i18n-message-hu-guide-assets-supplies-asset-filter-trigger-label",
@@ -61416,18 +61368,6 @@
     "value": "Függő kérések"
   },
   {
-    "_id": "i18n-message-hu-guide-assets-tickets-asset-filter-trigger-description",
-    "key": "guide.assets.tickets.asset.filter.trigger.description",
-    "lang": "hu",
-    "value": "Válts járművek, szállások, kellékek és jegyek között. A jelvények megmutatják, mi érhető el az egyes kategóriákban, mielőtt megnyitod a listát."
-  },
-  {
-    "_id": "i18n-message-hu-guide-assets-tickets-asset-filter-trigger-label",
-    "key": "guide.assets.tickets.asset.filter.trigger.label",
-    "lang": "hu",
-    "value": "Eszköztípus"
-  },
-  {
     "_id": "i18n-message-hu-guide-assets-tickets-ticket-list-description",
     "key": "guide.assets.tickets.ticket.list.description",
     "lang": "hu",
@@ -61455,7 +61395,7 @@
     "_id": "i18n-message-hu-guide-assets-transport-asset-filter-trigger-description",
     "key": "guide.assets.transport.asset.filter.trigger.description",
     "lang": "hu",
-    "value": "Válts járművek, szállások, kellékek és jegyek között. A jelvények megmutatják, mi érhető el az egyes kategóriákban, mielőtt megnyitod a listát."
+    "value": "Válassz a járművek, a szállások és a felszerelések közül. Minden kategória mellett a hozzá tartozó darabszám látható."
   },
   {
     "_id": "i18n-message-hu-guide-assets-transport-asset-filter-trigger-label",
@@ -61647,7 +61587,7 @@
     "_id": "i18n-message-hu-guide-events-primary-trigger-description",
     "key": "guide.events.primary.trigger.description",
     "lang": "hu",
-    "value": "Válts az értékelések, beszélgetések és események között. A jelvények az elemek számát mutatják, a választás pedig módosítja az alábbi listát."
+    "value": "Itt válthatsz az elérhető listák között. A jelvények az egyes listákhoz tartozó számokat mutatják."
   },
   {
     "_id": "i18n-message-hu-guide-events-primary-trigger-label",
@@ -68596,42 +68536,6 @@
     "key": "guide.navigation.menu.payment-history.description",
     "lang": "hu",
     "value": "Fizetési bizonylatokat és visszatérítési állapotokat látsz. A függő visszatérítés még folyamatban van; a lista megnyitása nem indít pénzmozgást."
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-transport-label",
-    "key": "guide.navigation.menu.transport.label",
-    "lang": "hu",
-    "value": "Járművek és fuvarok"
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-transport-description",
-    "key": "guide.navigation.menu.transport.description",
-    "lang": "hu",
-    "value": "Közlekedési eszközeidet és elérhetőségüket kezeled. Saját jármű kezelése és egy esemény járművére helyet kérni külön művelet."
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-accommodation-label",
-    "key": "guide.navigation.menu.accommodation.label",
-    "lang": "hu",
-    "value": "Szálláshelyek"
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-accommodation-description",
-    "key": "guide.navigation.menu.accommodation.description",
-    "lang": "hu",
-    "value": "Szálláshelyeket, kapacitást és elérhetőséget kezelsz. Foglalás vagy eseményhez rendelt szálláshoz csatlakozás külön ellenőrzést és megerősítést igényel."
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-supplies-label",
-    "key": "guide.navigation.menu.supplies.label",
-    "lang": "hu",
-    "value": "Felszerelések és hozzájárulások"
-  },
-  {
-    "_id": "i18n-message-hu-guide-navigation-menu-supplies-description",
-    "key": "guide.navigation.menu.supplies.description",
-    "lang": "hu",
-    "value": "Felszereléseket és mennyiségeket kezelsz. Az eseményhez rendelés és hozzájárulás szabja meg, hogyan használja őket az adott programrész."
   },
   {
     "_id": "i18n-message-hu-guide-navigation-menu-tickets-label",
@@ -105699,7 +105603,7 @@
     "_id": "i18n-message-de-guide-assets-accommodation-asset-filter-trigger-description",
     "key": "guide.assets.accommodation.asset.filter.trigger.description",
     "lang": "de",
-    "value": "Wechseln Sie zwischen Transport, Unterkunft, Versorgung und Tickets. Anhand der Anzahl können Sie sehen, was in den einzelnen Kategorien verfügbar ist, bevor Sie deren Liste öffnen."
+    "value": "Wähle Transport, Unterkunft oder Ausrüstung. Die Zahl neben der Kategorie zeigt den jeweiligen Stand."
   },
   {
     "_id": "i18n-message-de-guide-assets-accommodation-asset-filter-trigger-label",
@@ -106875,7 +106779,7 @@
     "_id": "i18n-message-de-guide-assets-supplies-asset-filter-trigger-description",
     "key": "guide.assets.supplies.asset.filter.trigger.description",
     "lang": "de",
-    "value": "Wechseln Sie zwischen Transport, Unterkunft, Versorgung und Tickets. Anhand der Anzahl können Sie sehen, was in den einzelnen Kategorien verfügbar ist, bevor Sie deren Liste öffnen."
+    "value": "Wähle Transport, Unterkunft oder Ausrüstung. Die Zahl neben der Kategorie zeigt den jeweiligen Stand."
   },
   {
     "_id": "i18n-message-de-guide-assets-supplies-asset-filter-trigger-label",
@@ -106978,18 +106882,6 @@
     "key": "guide.assets.supplies.card-status.label",
     "lang": "de",
     "value": "Was dieser Status bedeutet"
-  },
-  {
-    "_id": "i18n-message-de-guide-assets-tickets-asset-filter-trigger-description",
-    "key": "guide.assets.tickets.asset.filter.trigger.description",
-    "lang": "de",
-    "value": "Wechseln Sie zwischen Transport, Unterkunft, Versorgung und Tickets. Anhand der Anzahl können Sie sehen, was in den einzelnen Kategorien verfügbar ist, bevor Sie deren Liste öffnen."
-  },
-  {
-    "_id": "i18n-message-de-guide-assets-tickets-asset-filter-trigger-label",
-    "key": "guide.assets.tickets.asset.filter.trigger.label",
-    "lang": "de",
-    "value": "Vermögenswerttyp"
   },
   {
     "_id": "i18n-message-de-guide-assets-tickets-card-actions-edit-description",
@@ -107103,7 +106995,7 @@
     "_id": "i18n-message-de-guide-assets-transport-asset-filter-trigger-description",
     "key": "guide.assets.transport.asset.filter.trigger.description",
     "lang": "de",
-    "value": "Wechseln Sie zwischen Transport, Unterkunft, Versorgung und Tickets. Anhand der Anzahl können Sie sehen, was in den einzelnen Kategorien verfügbar ist, bevor Sie deren Liste öffnen."
+    "value": "Wähle Transport, Unterkunft oder Ausrüstung. Die Zahl neben der Kategorie zeigt den jeweiligen Stand."
   },
   {
     "_id": "i18n-message-de-guide-assets-transport-asset-filter-trigger-label",
@@ -116607,7 +116499,7 @@
     "_id": "i18n-message-de-guide-events-primary-trigger-description",
     "key": "guide.events.primary.trigger.description",
     "lang": "de",
-    "value": "Wechseln Sie zwischen Bewertungen, Gesprächen und Ereignissen. Die Abzeichen zeigen übereinstimmende Elemente an, und wenn Sie einen Abschnitt auswählen, ändert sich die Liste unten."
+    "value": "Wechsle zwischen den verfügbaren Listen. Die Zahlen beziehen sich jeweils auf die angezeigte Kategorie."
   },
   {
     "_id": "i18n-message-de-guide-events-primary-trigger-label",
@@ -118194,18 +118086,6 @@
     "value": "Wählen Sie Personen aus"
   },
   {
-    "_id": "i18n-message-de-guide-navigation-menu-accommodation-description",
-    "key": "guide.navigation.menu.accommodation.description",
-    "lang": "de",
-    "value": "Unterkunftsvermögen, -kapazität und -verfügbarkeit verwalten. Für die Buchung oder den Beitritt zu einem zugewiesenen Aufenthalt gibt es einen eigenen Überprüfungs- und Bestätigungsablauf."
-  },
-  {
-    "_id": "i18n-message-de-guide-navigation-menu-accommodation-label",
-    "key": "guide.navigation.menu.accommodation.label",
-    "lang": "de",
-    "value": "Übernachtungsmöglichkeiten"
-  },
-  {
     "_id": "i18n-message-de-guide-navigation-menu-campaigns-description",
     "key": "guide.navigation.menu.campaigns.description",
     "lang": "de",
@@ -118554,18 +118434,6 @@
     "value": "Nutzungsbedingungen prüfen"
   },
   {
-    "_id": "i18n-message-de-guide-navigation-menu-supplies-description",
-    "key": "guide.navigation.menu.supplies.description",
-    "lang": "de",
-    "value": "Versorgungsressourcen und -mengen verwalten. Ereigniszuweisungen und Beiträge bestimmen, wie diese Vorräte von einer bestimmten Aktivität verwendet werden."
-  },
-  {
-    "_id": "i18n-message-de-guide-navigation-menu-supplies-label",
-    "key": "guide.navigation.menu.supplies.label",
-    "lang": "de",
-    "value": "Ausrüstung und Beiträge"
-  },
-  {
     "_id": "i18n-message-de-guide-navigation-menu-tickets-description",
     "key": "guide.navigation.menu.tickets.description",
     "lang": "de",
@@ -118576,18 +118444,6 @@
     "key": "guide.navigation.menu.tickets.label",
     "lang": "de",
     "value": "Eintrittskarten"
-  },
-  {
-    "_id": "i18n-message-de-guide-navigation-menu-transport-description",
-    "key": "guide.navigation.menu.transport.description",
-    "lang": "de",
-    "value": "Transportressourcen verwalten und deren Verfügbarkeit prüfen. Der Besitz eines Fahrzeugs und die Teilnahme an einem Platz mit dem einer Veranstaltung zugewiesenen Fahrzeug sind unterschiedliche Aktionen."
-  },
-  {
-    "_id": "i18n-message-de-guide-navigation-menu-transport-label",
-    "key": "guide.navigation.menu.transport.label",
-    "lang": "de",
-    "value": "Fahrzeuge und Fahrgeschäfte"
   },
   {
     "_id": "i18n-message-de-guide-navigation-menu-votes-description",
@@ -126609,7 +126465,7 @@
     "_id": "i18n-message-de-open-impressions",
     "key": "open.impressions",
     "lang": "de",
-    "value": "Offene Abdrücke"
+    "value": "Eindrücke öffnen"
   },
   {
     "_id": "i18n-message-de-open-interests-selector",
@@ -159987,7 +159843,7 @@
     "_id": "i18n-message-es-guide-assets-accommodation-asset-filter-trigger-description",
     "key": "guide.assets.accommodation.asset.filter.trigger.description",
     "lang": "es",
-    "value": "Cambiar entre transporte, alojamiento, suministros y billetes. El recuento te ayuda a ver lo que está disponible en cada categoría antes de abrir su lista."
+    "value": "Elige transporte, alojamiento o suministros. Cada categoría muestra su propio contador."
   },
   {
     "_id": "i18n-message-es-guide-assets-accommodation-asset-filter-trigger-label",
@@ -161163,7 +161019,7 @@
     "_id": "i18n-message-es-guide-assets-supplies-asset-filter-trigger-description",
     "key": "guide.assets.supplies.asset.filter.trigger.description",
     "lang": "es",
-    "value": "Cambiar entre transporte, alojamiento, suministros y billetes. El recuento te ayuda a ver lo que está disponible en cada categoría antes de abrir su lista."
+    "value": "Elige transporte, alojamiento o suministros. Cada categoría muestra su propio contador."
   },
   {
     "_id": "i18n-message-es-guide-assets-supplies-asset-filter-trigger-label",
@@ -161266,18 +161122,6 @@
     "key": "guide.assets.supplies.card-status.label",
     "lang": "es",
     "value": "Qué significa este estado"
-  },
-  {
-    "_id": "i18n-message-es-guide-assets-tickets-asset-filter-trigger-description",
-    "key": "guide.assets.tickets.asset.filter.trigger.description",
-    "lang": "es",
-    "value": "Cambiar entre transporte, alojamiento, suministros y billetes. El recuento te ayuda a ver lo que está disponible en cada categoría antes de abrir su lista."
-  },
-  {
-    "_id": "i18n-message-es-guide-assets-tickets-asset-filter-trigger-label",
-    "key": "guide.assets.tickets.asset.filter.trigger.label",
-    "lang": "es",
-    "value": "tipo de activo"
   },
   {
     "_id": "i18n-message-es-guide-assets-tickets-card-actions-edit-description",
@@ -161391,7 +161235,7 @@
     "_id": "i18n-message-es-guide-assets-transport-asset-filter-trigger-description",
     "key": "guide.assets.transport.asset.filter.trigger.description",
     "lang": "es",
-    "value": "Cambiar entre transporte, alojamiento, suministros y billetes. El recuento te ayuda a ver lo que está disponible en cada categoría antes de abrir su lista."
+    "value": "Elige transporte, alojamiento o suministros. Cada categoría muestra su propio contador."
   },
   {
     "_id": "i18n-message-es-guide-assets-transport-asset-filter-trigger-label",
@@ -170895,7 +170739,7 @@
     "_id": "i18n-message-es-guide-events-primary-trigger-description",
     "key": "guide.events.primary.trigger.description",
     "lang": "es",
-    "value": "alternar entre calificaciones, conversaciones y eventos. Las insignias muestran elementos coincidentes y al elegir una sección se cambia la lista a continuación."
+    "value": "Cambia entre las listas disponibles. Los indicadores muestran el recuento de cada lista."
   },
   {
     "_id": "i18n-message-es-guide-events-primary-trigger-label",
@@ -172482,18 +172326,6 @@
     "value": "Elige personas"
   },
   {
-    "_id": "i18n-message-es-guide-navigation-menu-accommodation-description",
-    "key": "guide.navigation.menu.accommodation.description",
-    "lang": "es",
-    "value": "Gestionar activos, capacidad y disponibilidad de alojamiento. Reservar o unirse a una estadía asignada tiene su propio flujo de revisión y confirmación."
-  },
-  {
-    "_id": "i18n-message-es-guide-navigation-menu-accommodation-label",
-    "key": "guide.navigation.menu.accommodation.label",
-    "lang": "es",
-    "value": "Lugares para quedarse"
-  },
-  {
     "_id": "i18n-message-es-guide-navigation-menu-campaigns-description",
     "key": "guide.navigation.menu.campaigns.description",
     "lang": "es",
@@ -172842,18 +172674,6 @@
     "value": "Revisar condiciones de uso"
   },
   {
-    "_id": "i18n-message-es-guide-navigation-menu-supplies-description",
-    "key": "guide.navigation.menu.supplies.description",
-    "lang": "es",
-    "value": "Gestionar activos y cantidades de suministro. Las asignaciones y contribuciones de eventos determinan cómo se utilizan esos suministros en una actividad en particular."
-  },
-  {
-    "_id": "i18n-message-es-guide-navigation-menu-supplies-label",
-    "key": "guide.navigation.menu.supplies.label",
-    "lang": "es",
-    "value": "Equipos y aportes"
-  },
-  {
     "_id": "i18n-message-es-guide-navigation-menu-tickets-description",
     "key": "guide.navigation.menu.tickets.description",
     "lang": "es",
@@ -172864,18 +172684,6 @@
     "key": "guide.navigation.menu.tickets.label",
     "lang": "es",
     "value": "Entradas"
-  },
-  {
-    "_id": "i18n-message-es-guide-navigation-menu-transport-description",
-    "key": "guide.navigation.menu.transport.description",
-    "lang": "es",
-    "value": "Gestionar activos de transporte e inspeccionar su disponibilidad. Ser propietario de un vehículo y unirse a un lugar en el vehículo asignado a un evento son acciones diferentes."
-  },
-  {
-    "_id": "i18n-message-es-guide-navigation-menu-transport-label",
-    "key": "guide.navigation.menu.transport.label",
-    "lang": "es",
-    "value": "Vehículos y atracciones"
   },
   {
     "_id": "i18n-message-es-guide-navigation-menu-votes-description",
@@ -180897,7 +180705,7 @@
     "_id": "i18n-message-es-open-impressions",
     "key": "open.impressions",
     "lang": "es",
-    "value": "Impresiones abiertas"
+    "value": "Abrir impresiones"
   },
   {
     "_id": "i18n-message-es-open-interests-selector",
@@ -219915,7 +219723,7 @@
     "_id": "i18n-message-de-profile-blocked-support-description",
     "key": "profile.blocked.support.description",
     "lang": "de",
-    "value": "Öffnen Sie Chats aus dem Menü, um den MyScoutee-Support zu kontaktieren. Sie können die Sperre überprüfen und Ihnen mitteilen, welche Informationen benötigt werden."
+    "value": "Über die App-Unterstützung oben erreichen Sie das MyScoutee-Team. Es kann die Sperre überprüfen und Ihnen sagen, welche Informationen benötigt werden."
   },
   {
     "_id": "i18n-message-de-profile-blocked-title",
@@ -219987,7 +219795,7 @@
     "_id": "i18n-message-en-profile-blocked-support-description",
     "key": "profile.blocked.support.description",
     "lang": "en",
-    "value": "Open Chats from the menu to contact MyScoutee support. They can review the block and tell you what information is needed."
+    "value": "Use App support above to contact MyScoutee. The team can review the block and tell you what information is needed."
   },
   {
     "_id": "i18n-message-en-profile-blocked-title",
@@ -220059,7 +219867,7 @@
     "_id": "i18n-message-es-profile-blocked-support-description",
     "key": "profile.blocked.support.description",
     "lang": "es",
-    "value": "Abra Chats desde el menú para comunicarse con el soporte de MyScoutee. Pueden revisar el bloqueo y decirle qué información se necesita."
+    "value": "Usa el botón de soporte de aplicaciones de arriba para contactar con MyScoutee. El equipo puede revisar el bloqueo y decirte qué información necesita."
   },
   {
     "_id": "i18n-message-es-profile-blocked-title",
@@ -220131,7 +219939,7 @@
     "_id": "i18n-message-hu-profile-blocked-support-description",
     "key": "profile.blocked.support.description",
     "lang": "hu",
-    "value": "Nyisd meg a Csevegéseket a menüből, hogy kapcsolatba lépj a MyScoutee támogatással. Át tudják nézni a tiltást, és megmondják, milyen információra van szükség."
+    "value": "Az Alkalmazástámogatás gombbal írhatsz a MyScoutee csapatának. Át tudják nézni a tiltást, és megmondják, milyen információra van szükség."
   },
   {
     "_id": "i18n-message-hu-profile-blocked-title",
@@ -221638,5 +221446,245 @@
     "key": "game.settings.metOnlyDescription",
     "lang": "hu",
     "value": "Az „Új emberekkel” opció ki van kapcsolva, ezért nem látsz új kártyákat. Akikkel már találkoztál, azokkal továbbra is heti egy szobába kerülhetsz. Az új kártyákhoz és a második heti szobához kapcsold be az „Új emberekkel” opciót a Játék beállításaiban."
+  },
+  {
+    "_id": "i18n-message-de-game-settings-intro",
+    "key": "game.settings.intro",
+    "lang": "de",
+    "value": "Wähle, wen du in deinen wöchentlichen Gruppen treffen möchtest. Mit „Nur ein Wiedersehen“ triffst du nur Menschen wieder, die du bisher genau einmal getroffen hast."
+  },
+  {
+    "_id": "i18n-message-en-game-settings-intro",
+    "key": "game.settings.intro",
+    "lang": "en",
+    "value": "Choose who you’d like to meet in your weekly groups. “Only met once” limits repeat matches to people you’ve met exactly once."
+  },
+  {
+    "_id": "i18n-message-es-game-settings-intro",
+    "key": "game.settings.intro",
+    "lang": "es",
+    "value": "Elige a quién conocer en tus grupos semanales. Con «Solo tras un encuentro» solo volverás a ver a personas que hayas visto una vez."
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-intro",
+    "key": "game.settings.intro",
+    "lang": "hu",
+    "value": "Válaszd ki, kikkel kerülnél egy csoportba hetente. A „Legfeljebb kétszer” beállítással csak azokkal találkozhatsz újra, akikkel eddig egyszer találkoztál."
+  },
+  {
+    "_id": "i18n-message-de-impressions-level-bronze",
+    "key": "impressions.level.bronze",
+    "lang": "de",
+    "value": "Bronze"
+  },
+  {
+    "_id": "i18n-message-de-impressions-level-gold",
+    "key": "impressions.level.gold",
+    "lang": "de",
+    "value": "Gold"
+  },
+  {
+    "_id": "i18n-message-de-impressions-level-platinum",
+    "key": "impressions.level.platinum",
+    "lang": "de",
+    "value": "Platin"
+  },
+  {
+    "_id": "i18n-message-de-impressions-level-silver",
+    "key": "impressions.level.silver",
+    "lang": "de",
+    "value": "Silber"
+  },
+  {
+    "_id": "i18n-message-de-impressions-level-starter",
+    "key": "impressions.level.starter",
+    "lang": "de",
+    "value": "Einstieg"
+  },
+  {
+    "_id": "i18n-message-en-impressions-level-bronze",
+    "key": "impressions.level.bronze",
+    "lang": "en",
+    "value": "Bronze"
+  },
+  {
+    "_id": "i18n-message-en-impressions-level-gold",
+    "key": "impressions.level.gold",
+    "lang": "en",
+    "value": "Gold"
+  },
+  {
+    "_id": "i18n-message-en-impressions-level-platinum",
+    "key": "impressions.level.platinum",
+    "lang": "en",
+    "value": "Platinum"
+  },
+  {
+    "_id": "i18n-message-en-impressions-level-silver",
+    "key": "impressions.level.silver",
+    "lang": "en",
+    "value": "Silver"
+  },
+  {
+    "_id": "i18n-message-en-impressions-level-starter",
+    "key": "impressions.level.starter",
+    "lang": "en",
+    "value": "Starter"
+  },
+  {
+    "_id": "i18n-message-es-impressions-level-bronze",
+    "key": "impressions.level.bronze",
+    "lang": "es",
+    "value": "Bronce"
+  },
+  {
+    "_id": "i18n-message-es-impressions-level-gold",
+    "key": "impressions.level.gold",
+    "lang": "es",
+    "value": "Oro"
+  },
+  {
+    "_id": "i18n-message-es-impressions-level-platinum",
+    "key": "impressions.level.platinum",
+    "lang": "es",
+    "value": "Platino"
+  },
+  {
+    "_id": "i18n-message-es-impressions-level-silver",
+    "key": "impressions.level.silver",
+    "lang": "es",
+    "value": "Plata"
+  },
+  {
+    "_id": "i18n-message-es-impressions-level-starter",
+    "key": "impressions.level.starter",
+    "lang": "es",
+    "value": "Inicial"
+  },
+  {
+    "_id": "i18n-message-hu-impressions-level-bronze",
+    "key": "impressions.level.bronze",
+    "lang": "hu",
+    "value": "Bronz"
+  },
+  {
+    "_id": "i18n-message-hu-impressions-level-gold",
+    "key": "impressions.level.gold",
+    "lang": "hu",
+    "value": "Arany"
+  },
+  {
+    "_id": "i18n-message-hu-impressions-level-platinum",
+    "key": "impressions.level.platinum",
+    "lang": "hu",
+    "value": "Platina"
+  },
+  {
+    "_id": "i18n-message-hu-impressions-level-silver",
+    "key": "impressions.level.silver",
+    "lang": "hu",
+    "value": "Ezüst"
+  },
+  {
+    "_id": "i18n-message-hu-impressions-level-starter",
+    "key": "impressions.level.starter",
+    "lang": "hu",
+    "value": "Kezdő"
+  },
+  {
+    "_id": "i18n-message-de-guide-navigation-menu-assets-description",
+    "key": "guide.navigation.menu.assets.description",
+    "lang": "de",
+    "value": "Verwalte Transport, Unterkünfte und Ausrüstung. Die Zahl fasst alle drei Kategorien zusammen. Für den Einlass und den Check-in öffne Ticket."
+  },
+  {
+    "_id": "i18n-message-de-guide-navigation-menu-assets-label",
+    "key": "guide.navigation.menu.assets.label",
+    "lang": "de",
+    "value": "Ressourcen"
+  },
+  {
+    "_id": "i18n-message-en-guide-navigation-menu-assets-description",
+    "key": "guide.navigation.menu.assets.description",
+    "lang": "en",
+    "value": "Manage transport, accommodation and supplies. The badge adds up the three categories. Open Ticket separately for entry and check-in."
+  },
+  {
+    "_id": "i18n-message-en-guide-navigation-menu-assets-label",
+    "key": "guide.navigation.menu.assets.label",
+    "lang": "en",
+    "value": "Assets"
+  },
+  {
+    "_id": "i18n-message-es-guide-navigation-menu-assets-description",
+    "key": "guide.navigation.menu.assets.description",
+    "lang": "es",
+    "value": "Gestiona el transporte, el alojamiento y los suministros. El contador suma las tres categorías. Para el acceso y el registro de entrada, abre la entrada por separado."
+  },
+  {
+    "_id": "i18n-message-es-guide-navigation-menu-assets-label",
+    "key": "guide.navigation.menu.assets.label",
+    "lang": "es",
+    "value": "Recursos"
+  },
+  {
+    "_id": "i18n-message-hu-guide-navigation-menu-assets-description",
+    "key": "guide.navigation.menu.assets.description",
+    "lang": "hu",
+    "value": "Itt kezelheted a járműveket, a szállásokat és a felszereléseket. A jelzés a három kategória összege. A belépéshez és a jegyellenőrzéshez nyisd meg a Jegy menüt."
+  },
+  {
+    "_id": "i18n-message-hu-guide-navigation-menu-assets-label",
+    "key": "guide.navigation.menu.assets.label",
+    "lang": "hu",
+    "value": "Eszközök"
+  },
+  {
+    "_id": "i18n-message-de-asset-ticket-events-many",
+    "key": "asset.ticket.events.many",
+    "lang": "de",
+    "value": "{count} Veranstaltungen"
+  },
+  {
+    "_id": "i18n-message-de-asset-ticket-events-one",
+    "key": "asset.ticket.events.one",
+    "lang": "de",
+    "value": "{count} Veranstaltung"
+  },
+  {
+    "_id": "i18n-message-en-asset-ticket-events-many",
+    "key": "asset.ticket.events.many",
+    "lang": "en",
+    "value": "{count} events"
+  },
+  {
+    "_id": "i18n-message-en-asset-ticket-events-one",
+    "key": "asset.ticket.events.one",
+    "lang": "en",
+    "value": "{count} event"
+  },
+  {
+    "_id": "i18n-message-es-asset-ticket-events-many",
+    "key": "asset.ticket.events.many",
+    "lang": "es",
+    "value": "{count} eventos"
+  },
+  {
+    "_id": "i18n-message-es-asset-ticket-events-one",
+    "key": "asset.ticket.events.one",
+    "lang": "es",
+    "value": "{count} evento"
+  },
+  {
+    "_id": "i18n-message-hu-asset-ticket-events-many",
+    "key": "asset.ticket.events.many",
+    "lang": "hu",
+    "value": "{count} esemény"
+  },
+  {
+    "_id": "i18n-message-hu-asset-ticket-events-one",
+    "key": "asset.ticket.events.one",
+    "lang": "hu",
+    "value": "{count} esemény"
   }
 ]

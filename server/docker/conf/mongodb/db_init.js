@@ -13,6 +13,7 @@ const requiredCollections = [
   'qualifiedMauReportOutbox',
   'accessPolicyDefinitions',
   'accessGrants',
+  'chatAccess',
   'chats',
   'chatMessages',
   'events',
@@ -544,6 +545,12 @@ Array.from(new Set(configuredDatabases)).forEach(databaseName => {
     { name: 'event_qmau_host_window' }
   );
 
+  portalDb.chatAccess.createIndex({ leftUserId: 1 });
+  portalDb.chatAccess.createIndex({ rightUserId: 1 });
+  portalDb.chatAccess.createIndex(
+    { eventId: 1, status: 1 },
+    { name: 'chat_event_status', partialFilterExpression: { eventId: { $exists: true } } }
+  );
   portalDb.chats.createIndex(
     { ownerUserId: 1, id: 1 },
     { name: 'chat_owner_public_id', unique: true }

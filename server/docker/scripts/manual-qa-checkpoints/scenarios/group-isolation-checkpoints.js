@@ -38,7 +38,7 @@
     ]};
     const collections = ['users', 'communityGroups', 'activityMembers', 'activityEvents', 'chats', 'chatMessages',
       'userRates', 'userFilterPreferences', 'userPageFilterPreferences', 'photoFeedPosts', 'photoFeedViews',
-      'userNotifications', 'notificationOutbox', 'userContacts', 'contactChatAccess', 'userSessionStates',
+      'userNotifications', 'notificationOutbox', 'userContacts', 'chatAccess', 'userSessionStates',
       'userSessionActions', 'contentModerationItems', 'contentModerationState', 'privacyConsents',
       'userLoginAudits', 'navigatorContacts', 'userFriendships', 'userAffinityEdges', 'userExperienceProfiles',
       'events', 'eventTickets', 'eventWatchSubscriptions', 'groupAttention', 'groupInvitations',
@@ -155,7 +155,7 @@
     Q.collection('users').updateOne({userId:id(1)},{$set:{contacts:contacts.length}});
     for (const target of targets) {
       const pair=[id(1),target].sort();
-      Q.collection('contactChatAccess').insertOne({_id:`${pair[0].length}:${pair.join('')}`,
+      Q.collection('chatAccess').insertOne({_id:`${pair[0].length}:${pair.join('')}`,
         leftUserId:pair[0],rightUserId:pair[1],requestedBy:pair[0],status:'approved',
         requestedAtIso:now,decidedAtIso:now,version:NumberLong('0')});
     }

@@ -30,6 +30,7 @@
   },
   "files": {
     "chats": "chats.json",
+    "chatAccess": "chatAccess.json",
     "chatMessages": "chatMessages.json",
     "activityMembers": "activityMembers.json",
     "events": "events.json",

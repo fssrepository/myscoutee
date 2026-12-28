@@ -1,4 +1,48 @@
 {
+const names = db.getCollectionNames();
+if (names.includes('contactChatAccess')) {
+    if (names.includes('chatAccess') && db.chatAccess.findOne()) {
+        if (db.contactChatAccess.findOne()) throw new Error('Both chat access collections contain data. Check the upgrade before continuing.');
+        db.contactChatAccess.drop();
+    } else {
+        db.contactChatAccess.renameCollection('chatAccess', names.includes('chatAccess'));
+    }
+}
+db.chatAccess.createIndex({leftUserId: 1});
+db.chatAccess.createIndex({rightUserId: 1});
+db.chatAccess.createIndex({eventId: 1, status: 1}, {name: 'chat_event_status', partialFilterExpression: {eventId: {$exists: true}}});
+const invites = db.activityMembers.find({
+    ownerType: 'event', status: 'pending',
+    $or: [{pendingSource: 'admin'}, {requestKind: {$in: ['invite', 'waitlist-invite']}}]
+}, {ownerId: 1, userId: 1, invitedByUserId: 1, actionAtIso: 1});
+for (const member of invites) {
+    const eventId = member.ownerId;
+    const event = db.events.findOne({sourceId: eventId, status: 'A', generated: {$ne: true}, cancelledAtIso: {$in: [null, '']}},
+        {creatorUserId: 1, title: 1, endAtIso: 1});
+    if (!event || !eventId || !member.userId) continue;
+    const actor = member.invitedByUserId || event.creatorUserId;
+    if (!actor || actor === member.userId) continue;
+    db.chatAccess.updateOne({_id: 'event:' + eventId.length + ':' + eventId + member.userId}, {$setOnInsert: {
+        eventId, leftUserId: actor, rightUserId: member.userId, requestedBy: actor,
+        requestedAtIso: member.actionAtIso, expiresAtIso: event.endAtIso, message: event.title,
+        status: 'pending', decidedAtIso: null, version: 1
+    }}, {upsert: true});
+}
+}
+
+// Enable the mode switch without changing saved profiles or an operator's explicit choice.
+db.deploymentConfigurations.updateOne(
+    {_id: 'deployment-configuration', interfaceModeSwitchEnabled: {$exists: false}},
+    {$set: {interfaceModeSwitchEnabled: true}}
+);
+
+// Existing installations start with Dating only. Preserve an operator's selection.
+db.deploymentConfigurations.updateOne(
+    {_id: 'deployment-configuration', enabledWorkspaceTypes: {$exists: false}},
+    {$set: {enabledWorkspaceTypes: ['dating']}}
+);
+
+{
 // Keep the original policy and consent IDs. Clear only the repeated lead in
 // active, system-owned terms where the full introduction is also in the body.
 const ids = ['', 'work:', 'community:'].flatMap(prefix =>
@@ -10,7 +54,7 @@ const filter = {
 for (const row of db.helpCenterRevisions.find(filter, {sections: 1}).toArray()) {
     const index = row.sections.findIndex(section => section.id === 'child-safety');
     const section = row.sections[index];
-    if (!section?.blurb || !section.contentHtml?.startsWith('<p>' + section.blurb + '</p>')) continue;
+    if (!section?.blurb || typeof section.contentHtml !== 'string' || !section.contentHtml.startsWith('<p>' + section.blurb + '</p>')) continue;
     const updated = db.helpCenterRevisions.updateOne(
         {...filter, _id: row._id, sections: row.sections},
         {$set: {['sections.' + index + '.blurb']: ''}}

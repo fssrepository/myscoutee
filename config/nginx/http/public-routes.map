@@ -196,6 +196,7 @@
 "/api/media/images/import" 1;
 "/api/media/private" 1;
 "/api/media/public" 1;
+"/api/navigator/chat-access" 1;
 "/api/navigator/contacts" 1;
 "/api/navigator/contacts/blocked" 1;
 "/api/navigator/contacts/chat-access" 1;
@@ -272,10 +273,12 @@
 "/privacy-policy" 1;
 "/robots.txt" 1;
 "/safety-worker.js" 1;
+"/sitemap.xml" 1;
 "/terms" 1;
 "/worker-basic.min.js" 1;
 "~^/(?:assets|media)/[^\\x00]*$" 1;
 "~^/(?:configuration-access|authorization-access|configuration-session|authorization-session|register|payment-method-registration-auth|public/payment-method-registrations|public/payment-authorizations|payment-wait|checkout|bank-auth|barion|test)(?:/|$)" 1;
+"~^/(?:en|hu|de|es)/(?:dating|work|community)(?:/articles/[^/]+)?/?$" 1;
 "~^/(?:index\\.html|app-sw\\.js|ngsw-worker\\.js|safety-worker\\.js|worker-basic\\.min\\.js|ngsw\\.json|manifest\\.webmanifest|app-version\\.json|favicon\\.ico|robots\\.txt)$" 1;
 "~^/(?:nginx-health|__landing-debug|api/runtime-status|api/runtime-status/events|api/health)$" 1;
 "~^/[A-Za-z0-9_.-]+\\.(?:js|css|map|wasm)$" 1;
@@ -359,6 +362,7 @@
 "~^/api/integrations/v1/scheduled\\-tasks/[^/]+/action$" 1;
 "~^/api/integrations/v1/services/[^/]+$" 1;
 "~^/api/integrations/v1/services/[^/]+/action$" 1;
+"~^/api/navigator/chat\\-access/[^/]+$" 1;
 "~^/api/navigator/contacts/[^/]+$" 1;
 "~^/api/navigator/contacts/[^/]+/chat\\-access$" 1;
 "~^/api/navigator/contacts/[^/]+/profile$" 1;

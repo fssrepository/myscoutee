@@ -19,10 +19,10 @@ export async function assertResponse({ ctx, request, result }) {
   assert(login.data.accepted, 'Caller session should be active');
   const other = demo(vars.other);
   const decliner = demo(vars.decliner);
-  const access = '/api/navigator/contacts/chat-access';
+  const access = '/api/navigator/chat-access';
   const chats = '/api/activities/chats';
   const change = async (headers, peer, json, expectedStatus = 200) => (await http.request('PUT',
-    `/api/navigator/contacts/${peer}/chat-access`, { headers, json, expectedStatus })).data;
+    `/api/navigator/chat-access/${peer}`, { headers, json, expectedStatus })).data;
   const inviteGroup = async (userIds, message) => {
     const { data } = await http.post('/api/activities/events/members/invite', {
       headers: sender, expectedStatus: 200,
@@ -49,7 +49,7 @@ export async function assertResponse({ ctx, request, result }) {
     assert(counters.contactRequestsPending === count, 'Realtime pending count should match', counters);
     const { data } = await http.get(access, { headers, expectedStatus: 200 });
     assert(data.contacts.length === 0, 'Chat requests must leave the address book empty');
-    const rows = data.records.filter(row => row.status === 'pending' && row.requestedBy === from);
+    const rows = data.records.filter(row => !row.eventId && row.status === 'pending' && row.requestedBy === from);
     assert(data.pendingCount === count && rows.length === count, 'Pending list should match its badge', data);
     return rows[0];
   };
