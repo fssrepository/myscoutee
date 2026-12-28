@@ -10,6 +10,13 @@ if (names.includes('contactChatAccess')) {
 }
 db.chatAccess.createIndex({leftUserId: 1});
 db.chatAccess.createIndex({rightUserId: 1});
+// Match the active chat list, including rooms created before archivedAtIso existed.
+db.chats.createIndex({ownerUserId: 1, dateIso: -1, id: 1},
+    {name: 'chat_active_owner_date_id', partialFilterExpression: {archivedAtIso: null}});
+// The full owner/date/id index already covers the shorter owner/date prefix.
+if (db.chats.getIndexes().some(index => index.name === 'chat_owner_date')) {
+    db.chats.dropIndex('chat_owner_date');
+}
 db.chatAccess.createIndex({eventId: 1, status: 1}, {name: 'chat_event_status', partialFilterExpression: {eventId: {$exists: true}}});
 const invites = db.activityMembers.find({
     ownerType: 'event', status: 'pending',
@@ -110,7 +117,22 @@ const counters = {
     groupSupport: 'groupSupport', campaign: 'campaign', case: 'cases'
 };
 const keys = new Set(Object.values(counters));
-const syncChatCounters = users => {
+const assetKeys = {Transport: 'cars', Accommodation: 'accommodation', Supplies: 'supplies'};
+const excluded = new Set(['UR', 'B', 'D', 'I', 'T', 'TRASHED', 'TRASH', 'UNDER-REVIEW', 'UNDER REVIEW', 'BLOCKED', 'DELETED', 'INACTIVE']);
+const syncMenuCounters = users => {
+    const accounts = users.filter(user => !user.accountUserId && user.activities);
+    const assets = new Map();
+    const owners = {ownerUserId: {$in: accounts.map(user => user.userId)}};
+    for (const asset of db.assets.find(owners, {_id: 0, ownerUserId: 1, type: 1, status: 1, 'requests.status': 1, 'requests.requestKind': 1})) {
+        const key = assetKeys[asset.type];
+        if (!key || excluded.has((asset.status ?? '').trim().toUpperCase())) continue;
+        const counts = assets.get(asset.ownerUserId) ?? {};
+        counts[key] = (counts[key] ?? 0) + 1;
+        const pending = (asset.requests ?? []).filter(r =>
+            (r.status ?? '').trim().toLowerCase() === 'pending' && (r.requestKind ?? '').trim().toLowerCase() !== 'manual');
+        counts[key + 'Pending'] = (counts[key + 'Pending'] ?? 0) + pending.length;
+        assets.set(asset.ownerUserId, counts);
+    }
     const totals = new Map();
     const filter = {ownerUserId: {$in: users.map(user => user.userId)}, archivedAtIso: null, unread: {$gt: 0}};
     for (const row of db.chats.find(filter, {_id: 0, ownerUserId: 1, unread: 1, channelType: 1})) {
@@ -127,22 +149,43 @@ const syncChatCounters = users => {
         for (const key of keys) {
             if (key in previous) counts[key] ??= 0;
         }
-        if ((user.activities?.chats ?? 0) === counts.all &&
-            Object.entries(counts).every(([key, value]) => (previous[key] ?? 0) === value)) continue;
-        updates.push({updateOne: {filter: {_id: user._id}, update: {$set: {
-            'activities.chats': counts.all, 'activities.chat': {...previous, ...counts}
-        }}}});
+        const fields = {};
+        if ((user.activities?.chats ?? 0) !== counts.all ||
+            Object.entries(counts).some(([key, value]) => (previous[key] ?? 0) !== value)) {
+            fields['activities.chats'] = counts.all;
+            fields['activities.chat'] = {...previous, ...counts};
+        }
+        const a = user.activities;
+        const owned = assets.get(user.userId);
+        if (!user.accountUserId && (owned || a?.asset)) {
+            for (const key of Object.values(assetKeys)) {
+                const total = owned?.[key] ?? 0;
+                const pending = owned?.[key + 'Pending'] ?? 0;
+                if (a[key] !== total) fields['activities.' + key] = total;
+                if (a.asset?.[key] !== total) fields['activities.asset.' + key] = total;
+                if (a.asset?.[key + 'Pending'] !== pending) fields['activities.asset.' + key + 'Pending'] = pending;
+            }
+        }
+        if (!user.accountUserId && a?.feedbackCounts) {
+            const feedback = (a.feedbackCounts.pending ?? 0) + (a.feedbackCounts.ownEvents ?? 0) + (user.menuCounters?.feedback ?? 0);
+            if (a.feedback !== feedback) fields['activities.feedback'] = feedback;
+        }
+        if (Object.keys(fields).length) updates.push({updateOne: {filter: {_id: user._id}, update: {$set: fields}}});
     }
     if (updates.length && db.users.bulkWrite(updates).matchedCount !== updates.length) {
-        throw new Error('Chat counters changed during migration.');
+        throw new Error('Menu counters changed during migration.');
     }
 };
 const batch = [];
-for (const user of db.users.find({userId: {$type: 'string'}}, {userId: 1, 'activities.chat': 1, 'activities.chats': 1})) {
+for (const user of db.users.find({userId: {$type: 'string'}}, {
+    userId: 1, accountUserId: 1, 'activities.chat': 1, 'activities.chats': 1, 'menuCounters.feedback': 1,
+    'activities.feedback': 1, 'activities.feedbackCounts': 1, 'activities.asset': 1,
+    'activities.cars': 1, 'activities.accommodation': 1, 'activities.supplies': 1
+})) {
     batch.push(user);
-    if (batch.length === 500) syncChatCounters(batch.splice(0));
+    if (batch.length === 500) syncMenuCounters(batch.splice(0));
 }
-if (batch.length) syncChatCounters(batch);
+if (batch.length) syncMenuCounters(batch);
 }
 
 {

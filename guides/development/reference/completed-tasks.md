@@ -1,5 +1,172 @@
 # Completed development tasks
 
+## MSC-151
+
+**151.20 · Pagination and query costs** The Go handlers interpret cursors
+differently. Keep each client contract when optimizing the corresponding query.
+
+| Area | Behavior at the start of MSC-151 |
+| --- | --- |
+| Chat rooms, messages and members | Numeric offsets. A selected message also requires counting newer messages. Room lists use an exact count on full pages. |
+| Community cases, scheduled tasks and announcements | Page number multiplied by page size. Preserve the separate calendar range. |
+| Invite candidates and feedback | Offsets span two result sets. Account for entries already supplied by the first set. |
+| Ratings and events | Go locates a matching ID in memory after building the list. Ratings also sort in memory. |
+| Asset search | A MongoDB facet sorts and skips rows while computing the total. |
+| Articles | A cursor continues from submission time and ID. Numbered requests still use offsets. |
+
+MyScoutee and Template use the same Base room query. A partial index on
+owner, descending date and ID covers active rooms with a missing or null
+archive date. The full owner/date/ID index also covers the former shorter
+prefix. The upgrade creates the partial index before retiring that prefix.
+
+Measured on isolated MongoDB 8.0.4 against master `51ff49f9a` with 20,000
+rooms for one owner, 4,000 archived, tied dates, 20 results and one client.
+Each sample included the page and exact count. Five warmups preceded 30
+measurements. The same IDs were returned before and after the index change.
+
+| Date order | Keys examined for page | Documents examined for page | Median / p95 in ms |
+| --- | --- | --- | --- |
+| First page | 24 → 20 | 24 → 20 | 12 / 13 → 4 / 6 |
+| Offset 14,000 | 17,524 → 14,020 | 17,524 → 20 | 24 / 56 → 7 / 37 |
+
+The separate count examined 16,000 keys and zero documents, down from
+20,000 of each. Relevance still examined 17,524 documents on the deep
+page. These are database timings. HTTP latency was outside this measurement.
+The two products' upgrade tests check missing and null archive dates,
+the final page and a repeated migration. The existing 1.6.2 counter batch
+also reconciles member assets and feedback with fresh MyScoutee data.
+
+**151.21 · Chat pages** Both Go consumers continue by date and ID,
+with unread count first for relevance. Pending and accepted members continue
+by user ID against the current membership. Existing numeric cursors still
+work. The admin support list still selects one copy per room before paging.
+
+On MongoDB 8.0.4 the same 20 IDs came back at offset 14,000 and on the
+first page. These are medians of 11 page reads after four warmups, excluding
+counts. Continuations read one extra row to detect the end after inserts.
+
+| Order | First keys / docs, unchanged | First ms | Deep keys | Deep docs | Deep ms |
+| --- | --- | --- | --- | --- | --- |
+| Date | 20 / 20 | 1 → 2 | 14,020 → 21 | 20 → 21 | 6 → 2 |
+| Relevance | 25 / 25 | 2 → 2 | 17,524 → 26 | 17,524 → 52 | 25 → 1 |
+| Messages | 20 / 20 | 1 → 1 | 14,020 → 21 | 20 → 21 | 7 → 2 |
+| Roster of 20,000 | 20 / 20 | 30 → 30 | 14,020 → 21 | 20 → 21 | 36 → 31 |
+
+The roster still uses the room's member IDs. A selected message with
+14,008 newer messages needed nine keys and zero documents for its boundary
+after counting newer messages. The page stayed stable across an insert.
+Mocked Go tests cover changed limits, ties, missing members and archive cutoffs.
+
+**151.22 · Community and invite lists** Scheduled tasks reuse one
+roster and one group query for names, membership and admin access. With
+400 memberships, the same IDs and names at offsets 0 and 340 required
+two reads instead of five. MongoDB examined 800 keys and 800 documents
+instead of 1,413 / 1,320 on the first page and 1,412 / 1,320 on the deep
+page. Median times for those reads went from 14 to 13 ms and 14 to 11 ms.
+Group lists skip distance calculation when sorting by update time.
+
+Numbered cases, announcements, votes and candidate pickers keep their page
+numbers and existing sorts. The calendar retains its separate overlap query.
+Targeted tests cover managed and joined groups, changed group order, payment
+scope, blocked contacts and the pending-to-parent boundary. Template has no
+corresponding community, event or payment picker.
+
+**151.23 · Ratings and feedback** Go sorts references to visible
+ratings. MongoDB returns only the fields used for ratings and campaign
+summaries. The first page still checks all buckets for the badge counts.
+Subsequent pages look up peers after choosing the latest revision and
+matching the requested bucket. Final ordering stays in Go because it uses
+both collections, visibility and viewer-specific scores.
+
+For 10,000 tied items the median of three Go benchmark runs went from
+8.01 to 3.44 ms for the first page and 7.99 to 2.97 ms after item 9,000.
+Allocations dropped from 9.05 to 0.57 MB and 8.89 to 0.41 MB respectively.
+With one in four peers in the requested bucket, the MongoDB visibility read
+went from 10,000 keys and documents to 5,000 keys and 2,500 documents
+(80 to 35 ms median across 11 samples). The first lookup remains unchanged.
+Tests verify equal timestamps, distance groups, relevance, blocked profiles,
+summary replacement, changed directions and feedback crossing from events
+to evaluations. These domains are specific to MyScoutee.
+
+**151.24 · Availability, tickets and events** The occupancy calendar
+accumulates only booking days in the requested window. The capacity source
+still includes matching records outside the window. Ticket and availability
+reads return just the fields the list and its counters use. Event ordering
+parses each timestamp once. Hosting and invitations keep their existing order
+without sorting a second time.
+
+Go benchmarks with 5,000 bookings and pages of 60 days took 2.27–2.33 ms
+on the first page and 2.20–2.36 ms at offset 300, down from 9.34–11.14 ms
+and 8.75–8.79 ms. Allocations fell from 6.88 MB to 0.34 MB. Sorting 5,000
+events took 1.12–1.20 ms instead of 8.00–8.03 ms with 164 KB more temporary
+storage. Tests cover overlap boundaries, reverse dates, pending quantities,
+checkout reservations, day totals, event ties and ticket ownership. Service
+discovery retains rounded distance and language checks. Asset search still
+filters quantity before its count and price or policy sort. Template has
+no corresponding domain.
+
+**151.25 · Other list reads** Supply contributions select only the
+requested asset with a literal field name after the original access check.
+For 60 assets with 400 entries each on MongoDB 8.0.4, both queries examined
+two keys and two documents and returned the same ordered entries on every
+page. The JSON payload went from 1,807,682 to 29,797 bytes, and the median
+read from 34 to 4 ms.
+
+Article and photo continuations already use ordered keys. Admin forests read
+one page of component IDs. Game cards count all eligible matches and retain
+only the ranked prefix. Campaign pages fetch full records by selected ID.
+Saved cards keep account-level status and registration checks. Revenue
+reports stream selected fields and active-user charts read the current stats
+snapshot. Integration events share the event list optimized in 151.24.
+Tests cover contributions, articles, photo visibility, game ranking and
+saved cards. Template has no event supply contributions.
+
+**151.26 · Counter refresh and dashboards** Event refresh loads profile
+ownership and watch subscriptions once per affected set. Watchlists still
+deduplicate event IDs per user and each ticket lookup uses only that
+account's holders. A mock checks isolation for a profile and its account.
+Admin monitoring and statistics already read one keyed snapshot each.
+
+With 30 accounts, two profiles and three watched events per account, both
+versions returned identical mappings. On MongoDB 8.0.4 with the watch
+index and 400 profiles, those 60 reads became two. Keys examined went
+from 90 to 91, documents from 12,090 to 400 and median time from 34 to
+2 ms. With an account index the corresponding figures were 150 to 152
+keys, 150 to 60 documents and 48 to 3 ms. For one account, both versions
+made two reads and medians were 1 and 2 ms. No HTTP changes.
+
+**151.27 · Local Angular storage** MyScoutee and Template keep their
+existing IndexedDB keys. Each full load uses one read transaction and each
+checkpoint uses one write transaction. Single entries, including media,
+still use targeted reads and writes. The demo bootstrap and offline queues
+keep their existing storage layout. Filters continue to read in-memory
+tables. Chat history selects the requested IDs from the end of the array
+and reverses only that page. It keeps the original upward order.
+
+Offline headless Chrome 159, 3,000 synthetic messages, one warmup and nine
+alternating samples per build. Times are medians for the storage operation
+alone, excluding application startup and rendering.
+
+| Consumer | Transactions per load or save | Save (ms) | Load (ms) |
+| --- | --- | --- | --- |
+| MyScoutee | 32 → 1 | 10.9 → 7.6 | 6.6 → 6.0 |
+| Template | 6 → 1 | 9.5 → 7.6 | 6.1 → 5.7 |
+
+Both consumers restored the last saved state after 15 pairs of overlapping
+checkpoints and retained the previous IndexedDB data after a forced
+write failure. A full reset cleared the stored history. The old and new
+ID selections matched for 1,502 offsets across 30,000 IDs, including
+the two empty pages. A 20-message page now copies 20 IDs instead of
+reversing all 30,000. Targeted Angular tests passed in Base (64),
+MyScoutee (58) and Template (9).
+
+**Repository branches · 28 December 2026** Checked 32 MyScoutee GitHub
+repositories, including the current and retired submodules. The two
+archived Template repositories retain `feature/msc-139-frontend-base`.
+The frontend tip matches its master at `6dbc52d`. The server tip `4d47675`
+was imported intact into Template at `4105523` before consolidation in
+`f4737b1`. Removed the duplicate local frontend branch.
+
 ## MSC-150
 
 - **150.01 · Angular routes** The existing entry page accepts

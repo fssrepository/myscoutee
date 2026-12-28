@@ -1,7 +1,5 @@
 # MyScoutee tasks
 
-**MSC-148** · [Chat invitations, blocking, Game and Home cards](reference/completed-tasks.md#chat-and-game-follow-up) · [Remaining non-demo and VM checks](TODO-live.md#148057--contacts-blocking-and-leaving-a-chat)
-
 ## MSC-149
 
 ### Release checks for a later run
@@ -53,47 +51,5 @@ where no Java test exists.
   reason they do not apply. Keep unit and component tests independent of
   running services. Count database integration tests and browser E2E separately.
   Verify shared Base changes in Server and Template.
-
-## MSC-151
-
-### Performance
-
-#### Pagination and data loading
-
-- [ ] **151.20** Trace the client and server pagination contracts. Pass
-  `nextCursor` back unchanged. Identify callers that still calculate page
-  numbers or offsets. For deep pages, continue from the last sort values
-  and a unique ID using a matching compound index. Check how many documents
-  MongoDB reads with `skip`, full counts and in-memory slicing. Decide which
-  views need exact totals and when they need them.
-- [ ] **151.21** Check chat lists, history around a selected message and
-  member lists in both products. Include membership changes and resource
-  chats. Compare page IDs over HTTP and in local mode with tied timestamps,
-  concurrent inserts, a larger first page, changed page sizes and a short
-  final page.
-- [ ] **151.22** Review community cases, scheduled tasks, announcements,
-  votes and groups. Preserve each sort order and the separate calendar range
-  query. Check the boundary between selected invitees and parent members,
-  plus contact, event member and payment candidate pickers.
-- [ ] **151.23** Move the remaining filtering, sorting and cursor handling
-  for `/activities/rates/page` into MongoDB. Preserve visibility, campaign
-  summaries and filter counts. Compare Go, Java, Rust and local results.
-  Check feedback where the event list ends and evaluations begin.
-- [ ] **151.24** Review asset and service searches, availability and checkout
-  slots, event lists and tickets. Preserve rounded distances, languages,
-  price and policy ordering, booking overlaps, daily totals and the distinction
-  between pending requests and confirmed bookings.
-- [ ] **151.25** Check remaining full reads and deep pages in articles,
-  admin affinity trees, active user and revenue reports, campaigns, photos,
-  game cards, saved payment methods, contributions and integration events.
-  Distinguish small snapshots from unbounded queries before changing them.
-- [ ] **151.26** Identify slow list and dashboard responses. Load large
-  sections separately where the screen can wait for them. Preserve counts
-  across lists and refresh behavior.
-- [ ] **151.27** Compare the current in-memory store with per-record
-  IndexedDB storage. Loading once makes subsequent local reads cheap.
-  Measure startup, reads, writes, memory and responsiveness
-  before deciding. Include chat `idsByChatKey`, context and status filters,
-  offline writes, demo data and reset.
 
 [Why earlier approaches were set aside](reference/archived-proposals.md#december-decisions)

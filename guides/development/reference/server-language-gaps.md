@@ -8,6 +8,7 @@ Record known differences and leave untested alternatives marked `Unverified`.
 
 | Server behavior | Go test | Java | Rust |
 | --- | --- | --- | --- |
+| Continue chat pages from the last sort values and seek selected messages | [Go chat pagination tests](https://github.com/fssrepository/myscoutee-base/blob/e81edd95b2309d8a8f3be89f826238b01fb2780e/server/go/domain/chat/service/chat_page_test.go), [Go message tests](https://github.com/fssrepository/myscoutee-base/blob/e81edd95b2309d8a8f3be89f826238b01fb2780e/server/go/domain/chat/service/message_lifecycle_test.go) | Unverified | Unverified |
 | Count Assets and Ticket separately and exclude Home shortcuts from the menu | [Go menu tests](https://github.com/fssrepository/myscoutee-backend/blob/7def4d8a74f83103d3dd9d3a7d490360e5ccdaa2/go/domain/accounts/service/dating_lite_test.go), [Go workspace tests](https://github.com/fssrepository/myscoutee-backend/blob/7def4d8a74f83103d3dd9d3a7d490360e5ccdaa2/go/domain/accounts/mapper/community_group_profile_mapper_test.go) | Unverified | Unverified |
 | Start new members in Lite and retain saved choices | [Go registration test](https://github.com/fssrepository/myscoutee-backend/blob/7def4d8a74f83103d3dd9d3a7d490360e5ccdaa2/go/domain/accounts/service/profile_update_test.go) | Unverified | Unverified |
 | Store activity and feedback points for the Impressions badge | [Go score tests](https://github.com/fssrepository/myscoutee-backend/blob/7def4d8a74f83103d3dd9d3a7d490360e5ccdaa2/go/domain/feedback/service/impression_score_test.go) | Unverified | Unverified |
