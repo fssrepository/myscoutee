@@ -1,0 +1,4 @@
+{
+  "status": 200,
+  "body": { "type": "object", "required": ["accepted"] }
+}

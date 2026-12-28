@@ -7,6 +7,7 @@
 "/api/activities/chats" 1;
 "/api/activities/chats/contact" 1;
 "/api/activities/chats/devices" 1;
+"/api/activities/chats/invite-candidates" 1;
 "/api/activities/chats/page" 1;
 "/api/activities/chats/service" 1;
 "/api/activities/chats/ws" 1;
@@ -196,6 +197,7 @@
 "/api/media/private" 1;
 "/api/media/public" 1;
 "/api/navigator/contacts" 1;
+"/api/navigator/contacts/blocked" 1;
 "/api/navigator/contacts/chat-access" 1;
 "/api/notifications" 1;
 "/api/notifications/preferences" 1;
@@ -282,6 +284,7 @@
 "~^/admin/help/[^/]+$" 1;
 "~^/api/(?:activities/chats/ws|admin/notifications/ws)$" 1;
 "~^/api/activities/chats/[^/]+/header\\-sync$" 1;
+"~^/api/activities/chats/[^/]+/leave$" 1;
 "~^/api/activities/chats/[^/]+/members$" 1;
 "~^/api/activities/chats/[^/]+/members/page$" 1;
 "~^/api/activities/chats/[^/]+/messages$" 1;

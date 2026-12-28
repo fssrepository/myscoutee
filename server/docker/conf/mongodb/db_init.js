@@ -504,6 +504,10 @@ Array.from(new Set(configuredDatabases)).forEach(databaseName => {
     { name: 'event_pending_request_member_start' }
   );
   portalDb.events.createIndex(
+    { parentEventId: 1, eventType: 1, sourceId: 1 },
+    { name: 'event_generated_by_parent', partialFilterExpression: { generated: true } }
+  );
+  portalDb.events.createIndex(
     { sourceId: 1, type: 1 },
     { name: 'event_source_lookup' }
   );
@@ -579,6 +583,10 @@ Array.from(new Set(configuredDatabases)).forEach(databaseName => {
   portalDb.chats.createIndex(
     { channelType: 1, dateIso: -1 },
     { name: 'chat_channel_date' }
+  );
+  portalDb.chats.createIndex(
+    { ownerId: 1, channelType: 1 },
+    { name: 'chat_resource_channel' }
   );
   portalDb.chatMessages.createIndex(
     { chatId: 1, id: 1 },

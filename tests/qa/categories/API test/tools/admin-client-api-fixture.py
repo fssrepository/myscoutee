@@ -43,6 +43,6 @@ print(JSON.stringify({reset:true,statsRefresh:'ordinary worker',auditMessagesRet
 }[command]
 if command == 'reset':
     subprocess.run(['bash','server/docker/scripts/manual-qa-checkpoints/manual-qa-checkpoints-docker.sh','restore','browser-sessions',KEY], check=True)
-print(subprocess.check_output(['docker','exec','mongodb','sh','-c',
+print(subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c',
     'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
     'admin-client-api-fixture',base+code],text=True).strip())

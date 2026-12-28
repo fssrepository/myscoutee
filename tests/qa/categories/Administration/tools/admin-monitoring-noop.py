@@ -11,7 +11,7 @@ assert manifest['checkpointId'] == checkpoint
 actor = next(s for s in manifest['sessions'] if s['actor'] == 'Ava')
 
 def mongo(script):
-    return json.loads(subprocess.check_output(['docker', 'exec', 'mongodb', 'sh', '-c',
+    return json.loads(subprocess.check_output(['docker', 'exec', 'myscoutee-dev-mongodb', 'sh', '-c',
         'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
         'admin-monitoring-noop', script], text=True))
 

@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 
 def mongo(script):
-    return json.loads(subprocess.check_output(['docker','exec','mongodb','sh','-c',
+    return json.loads(subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c',
         'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
         'job-messages-oracle',script],text=True))
 
@@ -33,7 +33,7 @@ if state['phase']!='armed':
     raise SystemExit('Arm the observed baseline first')
 events={}
 for attempt in range(45 if '--wait' in sys.argv else 1):
-    records=json.loads(subprocess.check_output(['docker','exec','redis','redis-cli','--json','XRANGE','admin:telemetry','-','+'],text=True))
+    records=json.loads(subprocess.check_output(['docker','exec','myscoutee-dev-redis','redis-cli','--json','XRANGE','admin:telemetry','-','+'],text=True))
     for record_id,fields in records:
         data=dict(zip(fields[::2],fields[1::2]))
         try: event=json.loads(data.get('payload','{}'))

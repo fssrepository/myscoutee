@@ -8,6 +8,7 @@
   "reconcile_sub_event_counters.cjs",
   "reconcile_tournament_group_counters.cjs",
   "reconcile_user_event_counters.cjs",
+  "set_interface_mode_switch.sh",
   "start_minio_with_seed.sh",
   "start_release_simulator.sh",
   "sync_frontend_assets.sh",

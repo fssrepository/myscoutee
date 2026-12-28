@@ -33,7 +33,7 @@ done < <(find "${SEED_DIR}" -maxdepth 1 -type f -name '*.json' | sort)
 
 mkdir -p "${DATA_DIR}" "$(dirname "${SEED_HASH_FILE}")"
 
-if docker ps --format '{{.Names}}' | grep -qx 'mongodb'; then
+if docker ps --format '{{.Names}}' | grep -Eqx '(myscoutee-dev-)?mongodb'; then
   echo "mongodb container is running. Stop the compose stack before bootstrapping the ${BOOTSTRAP_DB_NAME} seed." >&2
   exit 1
 fi

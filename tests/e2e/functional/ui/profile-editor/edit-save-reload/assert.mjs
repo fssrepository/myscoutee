@@ -50,7 +50,7 @@ export async function assertUi({ page }) {
       name: visibleValue('.profile-editor-popup-content [data-control-id="full-name"] input'),
       city: visibleValue('.profile-editor-popup-content [data-control-id="city"] input'),
       height: visibleValue('.profile-editor-popup-content [data-control-id="height"] input'),
-      status: document.querySelector('app-profile-editor button[aria-label="Open profile status selector"]')?.textContent ?? '',
+      status: document.querySelector('app-profile-editor [data-guide-field="profile-visibility"]')?.getAttribute('data-visibility') ?? '',
       about: visibleValue('.profile-editor-popup-content [data-control-id="about"] textarea')
     };
   });
@@ -89,7 +89,7 @@ async function waitForProfileStatus(page, label) {
   const needle = `${label}`.trim().toLowerCase();
   await page.waitFor(`profile status ${label} visible`, async () => {
     const status = await page.evaluate(() => {
-      return document.querySelector('app-profile-editor button[aria-label="Open profile status selector"]')?.textContent ?? '';
+      return document.querySelector('app-profile-editor [data-guide-field="profile-visibility"]')?.getAttribute('data-visibility') ?? '';
     });
     return status.toLowerCase().includes(needle);
   }, 20000);
@@ -104,31 +104,9 @@ async function openProfileEditor(page) {
 }
 
 async function setProfileStatus(page, label) {
-  await page.clickVisible('app-profile-editor button[aria-label="Open profile status selector"]');
-  await page.waitForSelector('app-profile-editor .ui-popup__header-controls .app-menu__panel');
-  const clicked = await page.evaluate(({ selector, label }) => {
-    const needle = `${label}`.trim().toLowerCase();
-    const visible = element => {
-      const rect = element.getBoundingClientRect();
-      const style = window.getComputedStyle(element);
-      return rect.width > 0
-        && rect.height > 0
-        && style.visibility !== 'hidden'
-        && style.display !== 'none';
-    };
-    const option = Array.from(document.querySelectorAll(selector))
-      .find(element => visible(element) && (element.textContent ?? '').toLowerCase().includes(needle));
-    if (!option) {
-      return false;
-    }
-    option.scrollIntoView({ block: 'center', inline: 'center' });
-    option.click();
-    return true;
-  }, {
-    selector: 'app-profile-editor .ui-popup__header-controls .app-menu__panel button',
-    label
-  });
-  assert(clicked, 'Profile status picker should expose the requested option', { label });
+  await page.clickVisible('app-profile-editor [data-guide-field="profile-visibility"] button');
+  await page.clickVisible(`[data-guide-item="profile-status-${label}"]`);
+  await waitForProfileStatus(page, label);
 }
 
 async function readVisibleProfileValues(page) {

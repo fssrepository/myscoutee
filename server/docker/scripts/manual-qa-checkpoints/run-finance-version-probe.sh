@@ -2,7 +2,7 @@
 set -euo pipefail
 # Uses the running dev application's already compiled classpath. Never starts
 # Gradle, rebuilds the application, or starts another Spring server.
-docker exec myscoutee sh -c '
+docker exec myscoutee-dev-server sh -c '
   for qa_process in /proc/[0-9]*/cmdline; do
     if tr "\000" "\n" < "$qa_process" 2>/dev/null | grep -Fxq "com.raxim.myscoutee.Main"; then
       qa_classpath=$(tr "\000" "\n" < "$qa_process" | sed -n "/^-cp$/{n;p;}")

@@ -5,7 +5,7 @@ KEY=sys.argv[2] if len(sys.argv)>2 else 'EVENT-FOLLOWING-001'
 if KEY not in ('EVENT-FOLLOWING-001','EVENT-FOLLOWING-002'): raise ValueError('Unknown following checkpoint')
 IDS=['6af011000000000000000001','6af011000000000000000002','6af011000000000000000003']
 def mongo(code):
- return subprocess.check_output(['docker','exec','mongodb','sh','-c',
+ return subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c',
   'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','following-fixture',code],text=True)
 command=sys.argv[1] if len(sys.argv)>1 else 'status'
 base='const key='+json.dumps(KEY)+',ids='+json.dumps(IDS)+'; '

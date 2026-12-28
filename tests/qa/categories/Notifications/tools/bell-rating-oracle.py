@@ -35,7 +35,7 @@ print(JSON.stringify({at:new Date().toISOString(),stagedAt:s.stagedAtIso,actor:a
  oldLayoutsUnchanged:(s.bellBaseline.timelines||[]).every(row=>JSON.stringify(row)===JSON.stringify(db.adminAffinityGraphLayouts.findOne({_id:row._id})))
 }));
 '''
-raw = subprocess.check_output(['docker', 'exec', 'mongodb', 'sh', '-c',
+raw = subprocess.check_output(['docker', 'exec', 'myscoutee-dev-mongodb', 'sh', '-c',
     'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
     'bell-rating-oracle', script], text=True)
 state = json.loads(raw)

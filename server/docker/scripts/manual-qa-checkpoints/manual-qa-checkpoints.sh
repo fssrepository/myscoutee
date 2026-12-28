@@ -332,7 +332,7 @@ temporarily changes the persisted real scheduler timing.
 Environment:
   MANUAL_QA_DB                 demo_db (default) or e2e_db
   MANUAL_QA_MONGO_MODE         auto (default), container, or local
-  MANUAL_QA_MONGO_CONTAINER    mongodb by default
+  MANUAL_QA_MONGO_CONTAINER    myscoutee-dev-mongodb by default
   MANUAL_QA_MONGO_USERNAME     guest by default
   MANUAL_QA_MONGO_PASSWORD     guest by default
   MANUAL_QA_MONGO_HOST         127.0.0.1 by default
@@ -523,7 +523,7 @@ run_scenario() {
   local source_checkpoint_id="${5:-}"
   local target_db="${MANUAL_QA_DB:-demo_db}"
   local mongo_mode="${MANUAL_QA_MONGO_MODE:-auto}"
-  local mongo_container="${MANUAL_QA_MONGO_CONTAINER:-mongodb}"
+  local mongo_container="${MANUAL_QA_MONGO_CONTAINER:-myscoutee-dev-mongodb}"
   local mongo_username="${MANUAL_QA_MONGO_USERNAME:-${MONGO_APP_USERNAME:-guest}}"
   local mongo_password="${MANUAL_QA_MONGO_PASSWORD:-${MONGO_APP_PASSWORD:-guest}}"
   local mongo_host="${MANUAL_QA_MONGO_HOST:-127.0.0.1}"
@@ -855,7 +855,7 @@ PY
         [ -n "${api_media_owner}" ] || continue
         [[ "${api_media_owner}" =~ ^demo-profile-[a-f0-9-]{36}$ ]] || fail "Invalid Group API media owner."
         # Same exact-owner cleanup as community-group:restore-sharing.
-        docker exec minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/public/demo/images/$1/"' group-api-media-reset "${api_media_owner}" >/dev/null
+        docker exec myscoutee-dev-minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/public/demo/images/$1/"' group-api-media-reset "${api_media_owner}" >/dev/null
       done <<<"${api_media_owners}"
     fi
     run_scenario "${command}" "${scenario}" 30 "$3"
@@ -876,7 +876,7 @@ PY
       announcement_prefixes=$(python3 -c 'import json,re,sys; rows=json.load(sys.stdin)["prefixes"]; assert all(re.fullmatch(r"private/documents/group-[A-Za-z0-9_-]+-[0-9a-f]{24}/[0-9a-f-]{36}/", p) for p in rows); print("\n".join(rows))' <<< "${announcement_media}")
       while IFS= read -r prefix; do
         [[ -n "${prefix}" ]] || continue
-        docker exec minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/$1"' msc115-announcement-media-reset "${prefix}" >/dev/null
+        docker exec myscoutee-dev-minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/$1"' msc115-announcement-media-reset "${prefix}" >/dev/null
       done <<< "${announcement_prefixes}"
     fi
     run_scenario "${command}" "${scenario}" 30 "$3"
@@ -1060,7 +1060,7 @@ PY
       [[ "${sharing_media_owner}" =~ ^demo-profile-[a-f0-9-]{36}$ ]] || fail "Invalid tracked media owner."
       # Same exact-owner media cleanup as the Affiliate registration fixture.
       # Keep the database snapshot if media cleanup fails, so retry is safe.
-      docker exec minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/public/demo/images/$1/"' group-sharing-media-reset "${sharing_media_owner}" >/dev/null
+      docker exec myscoutee-dev-minio sh -c 'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/public/demo/images/$1/"' group-sharing-media-reset "${sharing_media_owner}" >/dev/null
     done <<<"${sharing_media_owners}"
     run_scenario "${command}" "${scenario}" 30 "$3"
     ;;

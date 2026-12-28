@@ -344,6 +344,14 @@
     "order": 1
   },
   {
+    "_id": "home.game--home-game",
+    "id": "home-game",
+    "screenKey": "home.game",
+    "group": "menus",
+    "i18nKey": "guide.home.game.home-game",
+    "order": 1.5
+  },
+  {
     "_id": "home.game--home-mode",
     "id": "home-mode",
     "screenKey": "home.game",
@@ -488,12 +496,36 @@
     "order": 1
   },
   {
+    "_id": "chats--chat-requests",
+    "id": "chat-requests",
+    "screenKey": "chats",
+    "group": "controls",
+    "i18nKey": "guide.chats.requests",
+    "order": 2
+  },
+  {
+    "_id": "chats--chat-requests-list",
+    "id": "chat-requests-list",
+    "screenKey": "chats",
+    "group": "card",
+    "i18nKey": "guide.chats.request.actions",
+    "order": 3
+  },
+  {
+    "_id": "chats--chat-blocked",
+    "id": "chat-blocked",
+    "screenKey": "chats",
+    "group": "controls",
+    "i18nKey": "guide.chats.blocked",
+    "order": 4
+  },
+  {
     "_id": "chats--activity-list",
     "id": "activity-list",
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.chats.activity.list",
-    "order": 2
+    "order": 5
   },
   {
     "_id": "chats--chat-list",
@@ -501,7 +533,7 @@
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.chats.chat-list",
-    "order": 3
+    "order": 6
   },
   {
     "_id": "chats--chat-compose",
@@ -509,7 +541,7 @@
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.chats.chat-compose",
-    "order": 4
+    "order": 7
   },
   {
     "_id": "chats--chat-send",
@@ -517,7 +549,7 @@
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.chats.chat-send",
-    "order": 5
+    "order": 8
   },
   {
     "_id": "chats--chat-actions",
@@ -525,7 +557,7 @@
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.chats.chat-actions",
-    "order": 6
+    "order": 9
   },
   {
     "_id": "chats--chat-attachments",
@@ -533,7 +565,7 @@
     "screenKey": "chats",
     "group": "card",
     "i18nKey": "guide.event.chat.chat-attachments",
-    "order": 7
+    "order": 10
   },
   {
     "_id": "chats--chat-call",
@@ -541,7 +573,7 @@
     "screenKey": "chats",
     "group": "menus",
     "i18nKey": "guide.chats.chat-call",
-    "order": 8
+    "order": 11
   },
   {
     "_id": "chats--close",
@@ -549,7 +581,7 @@
     "screenKey": "chats",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 9
+    "order": 12
   },
   {
     "_id": "chats--setup-launcher",
@@ -557,7 +589,7 @@
     "screenKey": "chats",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 10
+    "order": 13
   },
   {
     "_id": "profile.editor--profile-photo",
@@ -768,10 +800,10 @@
     "order": 25
   },
   {
-    "_id": "profile.editor--profile-status:trigger",
-    "id": "profile-status:trigger",
+    "_id": "profile.editor--profile-visibility",
+    "id": "profile-visibility",
     "screenKey": "profile.editor",
-    "group": "menus",
+    "group": "controls",
     "i18nKey": "guide.profile.editor.profile-status.trigger",
     "order": 26
   },
@@ -888,12 +920,20 @@
     "order": 40
   },
   {
+    "_id": "profile.view--report-user",
+    "id": "report-user",
+    "screenKey": "profile.view",
+    "group": "controls",
+    "i18nKey": "guide.profile.view.report",
+    "order": 0
+  },
+  {
     "_id": "profile.view--profile-card",
     "id": "profile-card",
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.profile.card",
-    "order": 0
+    "order": 1
   },
   {
     "_id": "profile.view--profile-details",
@@ -901,7 +941,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.profile.details",
-    "order": 1
+    "order": 2
   },
   {
     "_id": "profile.view--profile-experience",
@@ -909,7 +949,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.profile.experience",
-    "order": 2
+    "order": 3
   },
   {
     "_id": "profile.view--profile-photo-switch",
@@ -917,7 +957,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.profile-photo-switch",
-    "order": 3
+    "order": 4
   },
   {
     "_id": "profile.view--profile-about",
@@ -925,7 +965,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.about",
-    "order": 4
+    "order": 5
   },
   {
     "_id": "profile.view--profile-detail-groups",
@@ -933,7 +973,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.profile.view.detail-groups",
-    "order": 5
+    "order": 6
   },
   {
     "_id": "profile.view--close",
@@ -941,7 +981,7 @@
     "screenKey": "profile.view",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 6
+    "order": 7
   },
   {
     "_id": "profile.view--image-view",
@@ -949,7 +989,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.common.image-view",
-    "order": 7
+    "order": 8
   },
   {
     "_id": "profile.view--image-pages",
@@ -957,7 +997,7 @@
     "screenKey": "profile.view",
     "group": "card",
     "i18nKey": "guide.event.editor.image-pages",
-    "order": 8
+    "order": 9
   },
   {
     "_id": "profile.view--setup-launcher",
@@ -965,7 +1005,7 @@
     "screenKey": "profile.view",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 9
+    "order": 10
   },
   {
     "_id": "contacts--contact-search",
@@ -976,20 +1016,12 @@
     "order": 0
   },
   {
-    "_id": "contacts--contacts-buckets:trigger",
-    "id": "contacts-buckets:trigger",
-    "screenKey": "contacts",
-    "group": "menus",
-    "i18nKey": "guide.contacts.contacts.buckets.trigger",
-    "order": 1
-  },
-  {
     "_id": "contacts--contacts-list",
     "id": "contacts-list",
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.contacts.contacts.list",
-    "order": 2
+    "order": 1
   },
   {
     "_id": "contacts--contact-add",
@@ -997,7 +1029,7 @@
     "screenKey": "contacts",
     "group": "menus",
     "i18nKey": "guide.contacts.contact-add",
-    "order": 3
+    "order": 2
   },
   {
     "_id": "contacts--contact-card-start",
@@ -1005,7 +1037,7 @@
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.contacts.contact-card-start",
-    "order": 4
+    "order": 3
   },
   {
     "_id": "contacts--contact-card-actions",
@@ -1013,7 +1045,7 @@
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.contacts.contact-card-actions",
-    "order": 5
+    "order": 4
   },
   {
     "_id": "contacts--contact-list",
@@ -1021,7 +1053,7 @@
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.contacts.contact-list",
-    "order": 6
+    "order": 5
   },
   {
     "_id": "contacts--pagination-prev",
@@ -1029,7 +1061,7 @@
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.common.pagination.prev",
-    "order": 7
+    "order": 6
   },
   {
     "_id": "contacts--pagination-next",
@@ -1037,7 +1069,7 @@
     "screenKey": "contacts",
     "group": "card",
     "i18nKey": "guide.common.pagination.next",
-    "order": 8
+    "order": 7
   },
   {
     "_id": "contacts--close",
@@ -1045,7 +1077,7 @@
     "screenKey": "contacts",
     "group": "popup",
     "i18nKey": "guide.common.close",
-    "order": 9
+    "order": 8
   },
   {
     "_id": "contacts--setup-launcher",
@@ -1053,7 +1085,7 @@
     "screenKey": "contacts",
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
-    "order": 10
+    "order": 9
   },
   {
     "_id": "assets--imageUrls",

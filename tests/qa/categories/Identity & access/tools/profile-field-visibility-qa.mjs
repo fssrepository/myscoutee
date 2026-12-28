@@ -12,7 +12,7 @@ const [viewer, owner] = sessions;
 const pair = [viewer.userId, owner.userId].sort();
 const pairId = pair[0].length + ':' + pair.join('');
 function mongo(code) {
-  return JSON.parse(execFileSync('docker', ['exec', 'mongodb', 'sh', '-c',
+  return JSON.parse(execFileSync('docker', ['exec', 'myscoutee-dev-mongodb', 'sh', '-c',
     'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
     'profile-visibility-qa', code], {encoding:'utf8'}).trim());
 }

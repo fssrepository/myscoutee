@@ -24,7 +24,7 @@ print(JSON.stringify({at:new Date().toISOString(),context:c,
  counters:ids.map(userId=>({userId,stored:Number(db.users.findOne({userId})?.activities?.notifications||0),actual:db.userNotifications.countDocuments({recipientUserId:userId,readAtIso:null})}))
 }));
 """
-raw=subprocess.check_output(['docker','exec','mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','bell-feedback-oracle',script],text=True)
+raw=subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','bell-feedback-oracle',script],text=True)
 s=json.loads(raw)
 folder=Path('/tmp/myscoutee-qa-browser-sessions/evidence/bell-rating-cdp'); folder.mkdir(parents=True,exist_ok=True)
 p=folder/(label+'-oracle.json'); p.write_text(json.dumps(s,indent=2));p.chmod(0o600)

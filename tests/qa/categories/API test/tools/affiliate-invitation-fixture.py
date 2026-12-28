@@ -23,11 +23,11 @@ def mongo(code):
             raise SystemExit('Configured QA admin credential is incomplete')
         # Credentials go through stdin, never process arguments or evidence output.
         auth = 'if(!db.getSiblingDB("admin").auth(' + json.dumps(user) + ',' + json.dumps(password) + ').ok)throw Error("QA admin authentication failed");db=db.getSiblingDB("demo_db");'
-        return subprocess.check_output(['docker', 'exec', '-i', 'mongodb', 'mongosh', '--quiet', '--file', '/dev/stdin'],
+        return subprocess.check_output(['docker', 'exec', '-i', 'myscoutee-dev-mongodb', 'mongosh', '--quiet', '--file', '/dev/stdin'],
                                        input=auth + code, text=True)
     shell = ('exec mongosh --quiet --username "$MONGO_INITDB_ROOT_USERNAME" --password "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin demo_db --eval "$1"'
              if admin else 'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"')
-    return subprocess.check_output(['docker','exec','mongodb','sh','-c',shell,
+    return subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c',shell,
         'affiliate-fixture',code], text=True)
 base = f'const owner={json.dumps(OWNER)}, key={json.dumps(STATE)}, states=db.manualQaCheckpointSnapshots; '
 command=sys.argv[1] if len(sys.argv)>1 else 'status'
@@ -414,7 +414,7 @@ elif command=='reset':
     for user in state['users']:
         if user==OWNER or user==state.get('concurrencyControl',{}).get('second'):continue
         if not re.fullmatch(r'demo-profile-[a-f0-9-]{36}',user):raise SystemExit('Invalid tracked media owner')
-        subprocess.run(['docker','exec','minio','sh','-c',
+        subprocess.run(['docker','exec','myscoutee-dev-minio','sh','-c',
           'export MC_HOST_qa="http://${MINIO_ROOT_USER}:${MINIO_ROOT_PASSWORD}@localhost:9000"; mc rm --recursive --force "qa/myscoutee-media/public/demo/images/$1/"',
           'affiliate-media-reset',user],check=True,stdout=subprocess.DEVNULL)
     subprocess.run(['bash','server/docker/scripts/manual-qa-checkpoints/manual-qa-checkpoints-docker.sh','restore','browser-sessions',STATE],check=True)

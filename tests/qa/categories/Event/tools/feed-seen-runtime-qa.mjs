@@ -62,7 +62,7 @@ try{
  await write(owner,'/activities/feed/seen',{userId:owner.userId,postIds:created});
  await write(actor,'/activities/feed/seen',{userId:actor.userId,postIds:old});
  const receiptQuery=`print(JSON.stringify({own:db.photoFeedViews.countDocuments({userId:${JSON.stringify(owner.userId)},postId:{$in:${JSON.stringify(created)}}}),other:db.photoFeedViews.countDocuments({userId:${JSON.stringify(actor.userId)},postId:{$in:${JSON.stringify(old)}}})}));`;
- report.receipts=JSON.parse(execFileSync('docker',['exec','mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','seen-receipts',receiptQuery],{encoding:'utf8'}));
+ report.receipts=JSON.parse(execFileSync('docker',['exec','myscoutee-dev-mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','seen-receipts',receiptQuery],{encoding:'utf8'}));
  assert.equal(report.receipts.own,0,'Own IDs must not create receipts');
  assert.equal(report.receipts.other,old.length,'Repeated views create one receipt per post');
  await write(sessions[2],`/admin/content-moderation/${encodeURIComponent('feed:'+old[0])}/decision`,{adminUserId:sessions[2].userId,commandId:crypto.randomUUID(),expectedVersion:2,status:'blocked',message:''});

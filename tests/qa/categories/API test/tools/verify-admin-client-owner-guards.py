@@ -5,7 +5,7 @@ from datetime import datetime,timezone,timedelta
 owner='6ac102000000000000000003';token_id='admin-client-qa-guards-20260923'
 key='msc_'+secrets.token_urlsafe(32)
 def mongo(code):
- return json.loads(subprocess.check_output(['docker','exec','mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','owned-admin-guard',code],text=True))
+ return json.loads(subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','owned-admin-guard',code],text=True))
 def query(code):return mongo(code+";print(JSON.stringify({ok:true}));")
 def status(path='/admin-client/v1/overview',headers=None,method='GET'):
  req=urllib.request.Request('http://localhost/api'+path,method=method,headers=headers or {'Authorization':'Bearer '+key,'X-MyScoutee-Client-Id':'b703c020-2a76-4277-b633-9854e5efaedd','X-App-Session-Kind':'demo'})

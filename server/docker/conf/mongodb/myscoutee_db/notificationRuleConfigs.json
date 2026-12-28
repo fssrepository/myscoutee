@@ -20,17 +20,29 @@
     },
     "timing": {
       "mode": "interval",
-      "intervalMinutes": 1440,
-      "intervalSeconds": 86400,
+      "intervalMinutes": 10080,
+      "intervalSeconds": 604800,
       "intervalAmount": 1,
-      "intervalUnit": "days",
+      "intervalUnit": "weeks",
       "month": null,
       "dayOfMonth": null,
-      "time": "09:00",
+      "time": "03:00",
       "timezone": "UTC",
-      "cronExpression": "0 0 9 1/1 * ?"
+      "cronExpression": "0 0 3 ? * 4"
     },
-    "scheduleSlots": [],
+    "scheduleSlots": [
+      {
+        "id": "run-window-1",
+        "frequency": "weekly",
+        "date": "",
+        "dayOfWeek": 3,
+        "time": "03:00",
+        "timezone": "UTC",
+        "cronExpression": "0 0 3 ? * 4",
+        "actionKey": "event.scheduler.random-groups",
+        "enabled": true
+      }
+    ],
     "parameters": [
       {
         "key": "jobs.process.randomGroups.minRoomSize",
@@ -61,6 +73,32 @@
         "strategy": "",
         "strategyKey": "",
         "readOnly": false
+      },
+      {
+        "key": "jobs.process.randomGroups.requireGenderBalance",
+        "label": "Require gender balance",
+        "labelKey": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+        "group": "Matched rooms",
+        "groupKey": "admin.params.group.matched.rooms",
+        "valueType": "text",
+        "numberValue": null,
+        "textValue": "true",
+        "unit": "",
+        "options": [
+          {
+            "value": "true",
+            "label": "Yes",
+            "labelKey": "yes"
+          },
+          {
+            "value": "false",
+            "label": "No",
+            "labelKey": "no"
+          }
+        ],
+        "strategy": "",
+        "strategyKey": "",
+        "readOnly": false
       }
     ],
     "message": {},
@@ -68,7 +106,150 @@
       "currentStatus": "idle",
       "progressPercent": 0,
       "progressDetail": "Ready for the next scheduled slot.",
-      "pendingCount": 0
+      "pendingCount": 0,
+      "scheduleStartsAtIso": ""
+    },
+    "runHistory": [],
+    "createdDate": "2026-05-31T00:00:00.000Z",
+    "createdUser": "notification-registry",
+    "updatedDate": "2026-05-31T00:00:00.000Z",
+    "updatedUser": "notification-registry"
+  },
+  {
+    "_id": "notification-rule-event-met-groups",
+    "syncKey": "notification-rule-event-met-groups",
+    "ruleKey": "event-met-groups",
+    "label": "admin.jobs.rule.event.met.groups",
+    "category": "admin.jobs.category.scheduled",
+    "description": "admin.jobs.rule.event.met.groups.description",
+    "actionKey": "event.scheduler.met-groups",
+    "triggerKind": "scheduled_process",
+    "enabled": true,
+    "manualRunEnabled": true,
+    "adminManageable": true,
+    "priority": 201,
+    "channels": {
+      "pushEnabled": false,
+      "emailEnabled": false,
+      "inAppEnabled": false,
+      "supportChatEnabled": false
+    },
+    "timing": {
+      "mode": "interval",
+      "intervalMinutes": 10080,
+      "intervalSeconds": 604800,
+      "intervalAmount": 1,
+      "intervalUnit": "weeks",
+      "month": null,
+      "dayOfMonth": null,
+      "time": "03:00",
+      "timezone": "UTC",
+      "cronExpression": "0 0 3 ? * 4"
+    },
+    "scheduleSlots": [
+      {
+        "id": "run-window-1",
+        "frequency": "weekly",
+        "date": "",
+        "dayOfWeek": 3,
+        "time": "03:00",
+        "timezone": "UTC",
+        "cronExpression": "0 0 3 ? * 4",
+        "actionKey": "event.scheduler.met-groups",
+        "enabled": true
+      }
+    ],
+    "parameters": [
+      {
+        "key": "jobs.process.randomGroups.minRoomSize",
+        "label": "Min room size",
+        "labelKey": "admin.params.field.jobs.process.randomGroups.minRoomSize",
+        "group": "Matched rooms",
+        "groupKey": "admin.params.group.matched.rooms",
+        "valueType": "number",
+        "numberValue": 2,
+        "textValue": null,
+        "unit": "",
+        "options": [],
+        "strategy": "",
+        "strategyKey": "",
+        "readOnly": false
+      },
+      {
+        "key": "jobs.process.randomGroups.maxRoomSize",
+        "label": "Max room size",
+        "labelKey": "admin.params.field.jobs.process.randomGroups.maxRoomSize",
+        "group": "Matched rooms",
+        "groupKey": "admin.params.group.matched.rooms",
+        "valueType": "number",
+        "numberValue": 4,
+        "textValue": null,
+        "unit": "",
+        "options": [],
+        "strategy": "",
+        "strategyKey": "",
+        "readOnly": false
+      },
+      {
+        "key": "jobs.process.randomGroups.requireGenderBalance",
+        "label": "Require gender balance",
+        "labelKey": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+        "group": "Matched rooms",
+        "groupKey": "admin.params.group.matched.rooms",
+        "valueType": "text",
+        "numberValue": null,
+        "textValue": "true",
+        "unit": "",
+        "options": [
+          {
+            "value": "true",
+            "label": "Yes",
+            "labelKey": "yes"
+          },
+          {
+            "value": "false",
+            "label": "No",
+            "labelKey": "no"
+          }
+        ],
+        "strategy": "",
+        "strategyKey": "",
+        "readOnly": false
+      },
+      {
+        "key": "jobs.process.randomGroups.excludeAfterSecondMeeting",
+        "label": "Exclude after two meetings",
+        "labelKey": "admin.params.field.jobs.process.randomGroups.excludeAfterSecondMeeting",
+        "group": "Matched rooms",
+        "groupKey": "admin.params.group.matched.rooms",
+        "valueType": "text",
+        "numberValue": null,
+        "textValue": "false",
+        "unit": "",
+        "options": [
+          {
+            "value": "true",
+            "label": "Yes",
+            "labelKey": "yes"
+          },
+          {
+            "value": "false",
+            "label": "No",
+            "labelKey": "no"
+          }
+        ],
+        "strategy": "",
+        "strategyKey": "",
+        "readOnly": false
+      }
+    ],
+    "message": {},
+    "runState": {
+      "currentStatus": "idle",
+      "progressPercent": 0,
+      "progressDetail": "Ready for the next scheduled slot.",
+      "pendingCount": 0,
+      "scheduleStartsAtIso": ""
     },
     "runHistory": [],
     "createdDate": "2026-05-31T00:00:00.000Z",

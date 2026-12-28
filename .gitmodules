@@ -1,8 +1,8 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/fssrepository/myscoutee-frontend.git
-	branch = master
+	branch = .
 [submodule "myscoutee-backend"]
 	path = server/app
 	url = https://github.com/fssrepository/myscoutee-backend.git
-	branch = master
+	branch = .

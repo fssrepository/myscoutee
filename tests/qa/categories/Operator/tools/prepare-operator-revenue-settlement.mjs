@@ -39,7 +39,7 @@ const api = (route, body) => run('node', ['tests/qa/categories/Notifications/too
   if (!response.ok) throw Error('Prerequisite API returned ' + response.status);
   return response.json();
 })()`);
-const go = (...args) => run('docker', ['exec', 'registry', '/registry', ...args]);
+const go = (...args) => run('docker', ['exec', 'myscoutee-dev-registry', '/registry', ...args]);
 const status = api('/operator/registry');
 const deployment = status.enrollment?.deploymentCode;
 if (!deployment || status.lifecycle !== 'REGISTERED') throw Error('Normal UI registration required');

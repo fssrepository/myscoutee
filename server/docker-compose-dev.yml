@@ -1,3 +1,5 @@
+name: myscoutee-dev
+
 # Development services start only on explicit request, including after a host reboot.
 networks:
   myscoutee:
@@ -8,7 +10,7 @@ services:
     extends:
       file: docker-compose-stun.yml
       service: stun
-    container_name: myscoutee-stun
+    container_name: myscoutee-dev-stun
     networks:
       - myscoutee
 
@@ -17,7 +19,7 @@ services:
     build:
       context: ../config/mcp
       dockerfile: ../../server/docker/images/mcp/Dockerfile
-    container_name: mcp-dev
+    container_name: myscoutee-dev-mcp
     hostname: mcp
     restart: "no"
     environment:
@@ -55,7 +57,7 @@ services:
   #   depends_on:
   #     - nginx
   nginx:
-    container_name: nginx
+    container_name: myscoutee-dev-nginx
     hostname: nginx
     image: ${NGINX_IMAGE:-myscoutee-nginx:${MYSCOUTEE_VERSION:-1.6.0}-dev}
     pull_policy: build
@@ -103,7 +105,7 @@ services:
       file: docker-compose.replicaset.yml
       service: mongodb
     image: ${MONGO_IMAGE}
-    container_name: mongodb
+    container_name: myscoutee-dev-mongodb
     hostname: mongodb
     env_file:
       # Committed development-only credentials. Production uses .env.secrets.
@@ -138,7 +140,7 @@ services:
         packaging: ${MYSCOUTEE_PACKAGING_SOURCE:-../config/packaging/node_modules/@fssrepository/myscoutee-packaging}/runtime/data
       args:
         TZ: ${CONTAINER_TIMEZONE:-Europe/Brussels}
-    container_name: mongodb-sync
+    container_name: myscoutee-dev-mongodb-sync
     hostname: mongodb-sync
     env_file:
       - docker-dev.env
@@ -166,7 +168,7 @@ services:
       - mongodb
   redis:
     image: ${REDIS_IMAGE}
-    container_name: redis
+    container_name: myscoutee-dev-redis
     hostname: redis
     environment:
       TZ: ${CONTAINER_TIMEZONE:-Europe/Brussels}
@@ -182,7 +184,7 @@ services:
       dockerfile: docker/images/minio/Dockerfile
       args:
         MINIO_BASE_IMAGE: ${MINIO_BASE_IMAGE:-ghcr.io/fssrepository/myscoutee-minio-base:RELEASE.2025-09-07T16-13-09Z@sha256:52dfd5c0bbd38d3219f2058c7af216d9f9a27a994b7b5baad09bbd38866015ff}
-    container_name: minio
+    container_name: myscoutee-dev-minio
     hostname: minio
     env_file:
       - docker-dev.env
@@ -204,8 +206,9 @@ services:
       retries: 30
       start_period: 20s
   runtime-directories:
+    container_name: myscoutee-dev-runtime-directories
     # Runs once before the unprivileged API; contains no application process.
-    image: ${MYSCOUTEE_DEV_IMAGE:-myscoutee-backend:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-dev}
+    image: ${MYSCOUTEE_DEV_IMAGE:-myscoutee-server:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-dev}
     user: "0:0"
     network_mode: none
     restart: "no"
@@ -221,7 +224,7 @@ services:
     extends:
       file: docker-compose.replicaset.yml
       service: server
-    image: ${MYSCOUTEE_DEV_IMAGE:-myscoutee-backend:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-dev}
+    image: ${MYSCOUTEE_DEV_IMAGE:-myscoutee-server:${MYSCOUTEE_VERSION:-1.6.0}-${SERVER_LANGUAGE:-go}-dev}
     pull_policy: build
     build:
       context: .
@@ -231,7 +234,7 @@ services:
       args:
         SERVER_LANGUAGE: ${SERVER_LANGUAGE:-go}
         TZ: ${CONTAINER_TIMEZONE:-Europe/Brussels}
-    container_name: myscoutee
+    container_name: myscoutee-dev-server
     hostname: myscoutee
     env_file:
       - docker-dev.env
@@ -349,7 +352,7 @@ services:
       dockerfile: docker/images/frontend-sync/dev/Dockerfile
       args:
         TZ: ${CONTAINER_TIMEZONE:-Europe/Brussels}
-    container_name: frontend-sync
+    container_name: myscoutee-dev-frontend-sync
     hostname: frontend-sync
     user: "${UID:-1000}:${GID:-1000}"
     restart: "no"
@@ -384,7 +387,7 @@ services:
       timeout: 2s
       retries: 90
   registry:
-    container_name: registry
+    container_name: myscoutee-dev-registry
     image: ${LOCAL_REGISTRY_IMAGE:-ghcr.io/fssrepository/myscoutee-registry:1.5.0@sha256:73372bc0f22d71f1d6cb68fc7d8b5a9a60b920f33d703e4883f39470bf67838a}
     pull_policy: missing
     restart: "no"
@@ -419,7 +422,7 @@ services:
       start_period: 2s
     stop_grace_period: 15s
   release-simulator:
-    container_name: release-simulator
+    container_name: myscoutee-dev-release-simulator
     hostname: release-simulator
     image: myscoutee-release-simulator:${MYSCOUTEE_VERSION:-1.6.0}-dev
     build:
@@ -453,7 +456,7 @@ services:
       retries: 12
       start_period: 5s
   payment-simulator:
-    container_name: payment-simulator
+    container_name: myscoutee-dev-payment-simulator
     hostname: payment-simulator
     image: ${PAYMENT_SIMULATOR_IMAGE:-ghcr.io/fssrepository/myscoutee-payment-simulator:1.5.0@sha256:341859243150ae3c41f5d8c03399078915ddaab177cfb70f8ecfc56a998ba7e3}
     pull_policy: missing

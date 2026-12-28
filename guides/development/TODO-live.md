@@ -8,6 +8,28 @@
 In both cases, reload the page and check that the new account's workspace
 opens and the previous session stays closed.
 
+## 148.05.7 · Contacts, blocking and leaving a chat
+
+- [ ] Check contact deletion, block and leave across reload with a
+  non-demo login. The isolated backend fixture uses demo sessions.
+- [ ] **Invite members** From a linked chat, invite two eligible people.
+  Check the same invitations in the event, sub-event or group and confirm
+  that existing members and pending invitees are absent from the picker.
+- [ ] **Block** After accepting an event invitation, check that the chat
+  row names the actual inviter in the confirmation. A self-join or a
+  missing inviter must not offer Block.
+
+## 148.06.01 · Game participation and weekly random rooms
+
+- [ ] Verify Public → Friends only → Public for both saved Game states
+  with a non-demo login. Check both weekly choices and the dependent
+  meeting limit after reloading the profile. With only Meet again selected,
+  check the one-room explanation and that neither side sees new Home cards.
+- [ ] Verify the weekly rules after the 1.6.1 upgrade on the VM. For
+  Meet again, test a pair that has met once and a pair that has met twice.
+  Either participant can exclude a third meeting without affecting other
+  pairs or the separate weekly round.
+
 ## Google Play publication
 
 ### Play Console configuration

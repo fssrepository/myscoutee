@@ -32,7 +32,7 @@ case "${command_name}" in
 esac
 
 target_db="${PAYMENT_EXPIRY_SMOKE_DB:-demo_db}"
-mongo_container="${PAYMENT_EXPIRY_SMOKE_MONGO_CONTAINER:-mongodb}"
+mongo_container="${PAYMENT_EXPIRY_SMOKE_MONGO_CONTAINER:-myscoutee-dev-mongodb}"
 mongo_username="${PAYMENT_EXPIRY_SMOKE_MONGO_USERNAME:-${MONGO_APP_USERNAME:-guest}}"
 mongo_password="${PAYMENT_EXPIRY_SMOKE_MONGO_PASSWORD:-${MONGO_APP_PASSWORD:-guest}}"
 target_user_id="${PAYMENT_EXPIRY_SMOKE_USER_ID:-af0436815ab38f4864dd1e24}"

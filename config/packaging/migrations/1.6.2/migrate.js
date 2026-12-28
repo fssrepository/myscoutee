@@ -18,3 +18,129 @@ for (const row of db.helpCenterRevisions.find(filter, {sections: 1}).toArray()) 
     if (!updated.matchedCount) throw new Error('Terms changed during migration: ' + row._id);
 }
 }
+
+{
+// Split the old host marker from visibility. Keep lifecycle and workspace
+// fields intact. Each document is converted atomically, including on retry.
+const host = 'host only';
+const legacy = {$or: [{status: 'H'}, {profileStatus: host}, {previousProfileStatus: host}]};
+db.users.updateMany(legacy, [
+    {$set: {
+        gameSettings: {enabled: false, newContacts: false, met: false, excludeAfterSecondMeeting: false},
+        profileStatus: {$cond: [
+            {$in: [{$ifNull: ['$profileStatus', host]}, [host, '']]},
+            {$switch: {
+                branches: Object.entries({B: 'blocked', D: 'deleted', I: 'inactive', F: 'friends only'})
+                    .map(([code, value]) => ({case: {$eq: ['$status', code]}, then: value})),
+                default: 'public'
+            }},
+            '$profileStatus'
+        ]},
+        previousProfileStatus: {$cond: [{$eq: ['$previousProfileStatus', host]}, 'public', '$previousProfileStatus']}
+    }},
+    {$set: {status: {$cond: [
+        {$eq: ['$status', 'H']},
+        {$switch: {
+            branches: Object.entries({blocked: 'B', deleted: 'D', inactive: 'I', 'friends only': 'F'})
+                .map(([value, code]) => ({case: {$eq: ['$profileStatus', value]}, then: code})),
+            default: 'A'
+        }},
+        '$status'
+    ]}}}
+]);
+const defaults = {enabled: true, newContacts: true, met: false, excludeAfterSecondMeeting: false};
+db.users.updateMany({$or: Object.keys(defaults).map(key => ({['gameSettings.' + key]: {$exists: false}}))}, [
+    {$set: {gameSettings: {$mergeObjects: [defaults, '$gameSettings']}}}
+]);
+if (db.users.findOne(legacy)) throw new Error('Profile visibility migration did not complete.');
+}
+
+db.getCollection('chats').createIndex({ ownerId: 1, channelType: 1 }, { name: 'chat_resource_channel' });
+db.getCollection('events').createIndex({ parentEventId: 1, eventType: 1, sourceId: 1 }, { name: 'event_generated_by_parent', partialFilterExpression: { generated: true } });
+
+{
+// Derive badges from the owner's actual rooms, including changes since installation.
+const counters = {
+    mainEvent: 'event', optionalSubEvent: 'subEvent', groupSubEvent: 'group',
+    contact: 'contacts', serviceEvent: 'service', appSupport: 'appSupport', supportCase: 'appSupport',
+    groupSupport: 'groupSupport', campaign: 'campaign', case: 'cases'
+};
+const keys = new Set(Object.values(counters));
+const syncChatCounters = users => {
+    const totals = new Map();
+    const filter = {ownerUserId: {$in: users.map(user => user.userId)}, archivedAtIso: null, unread: {$gt: 0}};
+    for (const row of db.chats.find(filter, {_id: 0, ownerUserId: 1, unread: 1, channelType: 1})) {
+        const counts = totals.get(row.ownerUserId) ?? {all: 0};
+        counts.all += row.unread;
+        const key = counters[row.channelType];
+        if (key) counts[key] = (counts[key] ?? 0) + row.unread;
+        totals.set(row.ownerUserId, counts);
+    }
+    const updates = [];
+    for (const user of users) {
+        const counts = totals.get(user.userId) ?? {all: 0};
+        const previous = user.activities?.chat ?? {};
+        for (const key of keys) {
+            if (key in previous) counts[key] ??= 0;
+        }
+        if ((user.activities?.chats ?? 0) === counts.all &&
+            Object.entries(counts).every(([key, value]) => (previous[key] ?? 0) === value)) continue;
+        updates.push({updateOne: {filter: {_id: user._id}, update: {$set: {
+            'activities.chats': counts.all, 'activities.chat': {...previous, ...counts}
+        }}}});
+    }
+    if (updates.length && db.users.bulkWrite(updates).matchedCount !== updates.length) {
+        throw new Error('Chat counters changed during migration.');
+    }
+};
+const batch = [];
+for (const user of db.users.find({userId: {$type: 'string'}}, {userId: 1, 'activities.chat': 1, 'activities.chats': 1})) {
+    batch.push(user);
+    if (batch.length === 500) syncChatCounters(batch.splice(0));
+}
+if (batch.length) syncChatCounters(batch);
+}
+
+{
+// The original job keeps its run history, custom parameters and enabled state.
+const rules = db.notificationRuleConfigs;
+const now = new Date().toISOString();
+const timing = {mode: 'interval', intervalMinutes: 10080, intervalSeconds: 604800, intervalAmount: 1,
+    intervalUnit: 'weeks', month: null, dayOfMonth: null, time: '03:00', timezone: 'UTC', cronExpression: '0 0 3 ? * 4'};
+const flag = (name, label, value) => ({
+    key: 'jobs.process.randomGroups.' + name, label, labelKey: 'admin.params.field.jobs.process.randomGroups.' + name,
+    group: 'Matched rooms', groupKey: 'admin.params.group.matched.rooms', valueType: 'text', numberValue: null,
+    textValue: value, unit: '', strategy: '', strategyKey: '', readOnly: false,
+    options: [{value: 'true', label: 'Yes', labelKey: 'yes'}, {value: 'false', label: 'No', labelKey: 'no'}]
+});
+const original = rules.findOne({baseGroupId: null, ruleKey: 'event-random-groups'});
+if (original) {
+    for (const kind of ['random', 'met']) {
+        const ruleKey = 'event-' + kind + '-groups';
+        const id = 'notification-rule-' + ruleKey;
+        const label = 'admin.jobs.rule.event.' + kind + '.groups';
+        const actionKey = 'event.scheduler.' + kind + '-groups';
+        const scheduleSlots = [{id: 'run-window-1', frequency: 'weekly', date: '', dayOfWeek: 3,
+            time: '03:00', timezone: 'UTC', cronExpression: timing.cronExpression, actionKey, enabled: true}];
+        const parameters = [...(original.parameters ?? [])];
+        const add = entry => { if (!parameters.some(p => p.key === entry.key)) parameters.push(entry); };
+        add(flag('requireGenderBalance', 'Require gender balance', 'true'));
+        if (kind === 'random') {
+            const changes = {parameters, 'runState.scheduleStartsAtIso': now};
+            if (!original.scheduleSlots?.length && original.timing?.intervalUnit === 'days' && original.timing.intervalAmount === 1) {
+                Object.assign(changes, {timing, scheduleSlots});
+            }
+            rules.updateOne({_id: original._id, 'runState.scheduleStartsAtIso': {$exists: false}}, {$set: changes});
+        } else {
+            add(flag('excludeAfterSecondMeeting', 'Exclude after two meetings', 'false'));
+            rules.updateOne({baseGroupId: null, ruleKey}, {$setOnInsert: {
+                _id: id, syncKey: id, ruleKey, label, category: original.category, description: label + '.description',
+                actionKey, triggerKind: 'scheduled_process', enabled: original.enabled, manualRunEnabled: true,
+                adminManageable: true, priority: 201, channels: original.channels, timing, scheduleSlots, parameters,
+                message: {}, runState: {currentStatus: 'idle', progressPercent: 0, pendingCount: 0, scheduleStartsAtIso: now},
+                runHistory: [], createdDate: now, updatedDate: now, createdUser: 'notification-registry', updatedUser: 'notification-registry'
+            }}, {upsert: true});
+        }
+    }
+}
+}

@@ -6,7 +6,7 @@ ACTORS = ['6aff00000000000000000001', '6aff00000000000000000002']
 PREFIX = 'qa-affiliate-settings-'
 
 def mongo(code):
-    return subprocess.check_output(['docker','exec','mongodb','sh','-c',
+    return subprocess.check_output(['docker','exec','myscoutee-dev-mongodb','sh','-c',
         'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
         'affiliate-qa',code],text=True)
 

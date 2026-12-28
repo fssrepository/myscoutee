@@ -6,7 +6,7 @@
     "about": "I host events where social energy stays high, but logistics stay clean and predictable.",
     "activities": {
       "game": 106,
-      "chats": 41,
+      "chats": 901,
       "invitations": 6,
       "events": 3,
       "hosting": 14,
@@ -17,10 +17,10 @@
       "contacts": 3,
       "feedback": 0,
       "chat": {
-        "all": 41,
-        "event": 29,
+        "all": 901,
+        "event": 85,
         "subEvent": 0,
-        "group": 0,
+        "group": 804,
         "service": 0,
         "appSupport": 0
       },
@@ -177,6 +177,12 @@
       "HUF": 13300
     },
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Empatikus",
@@ -358,7 +364,7 @@
     "about": "I like compact events with clear timelines and simple role assignment.",
     "activities": {
       "game": 154,
-      "chats": 30,
+      "chats": 635,
       "invitations": 8,
       "events": 3,
       "hosting": 13,
@@ -369,10 +375,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 30,
-        "event": 26,
+        "all": 635,
+        "event": 3,
         "subEvent": 0,
-        "group": 0,
+        "group": 628,
         "service": 0,
         "appSupport": 0
       },
@@ -425,6 +431,12 @@
     },
     "name": "Kiss Balázs",
     "physique": "Lean",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Megbízható",
@@ -606,7 +618,7 @@
     "about": "I enjoy cultural events and activity-heavy weekends with small groups.",
     "activities": {
       "game": 109,
-      "chats": 24,
+      "chats": 706,
       "invitations": 5,
       "events": 6,
       "hosting": 12,
@@ -617,10 +629,10 @@
       "contacts": 0,
       "feedback": 1,
       "chat": {
-        "all": 24,
-        "event": 20,
+        "all": 706,
+        "event": 5,
         "subEvent": 0,
-        "group": 0,
+        "group": 697,
         "service": 0,
         "appSupport": 0
       },
@@ -767,6 +779,12 @@
     },
     "name": "Nagy Eszter",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Kreatív",
@@ -952,7 +970,7 @@
     "about": "I host social-first events where people who do not know each other can connect fast.",
     "activities": {
       "game": 118,
-      "chats": 9,
+      "chats": 739,
       "invitations": 1,
       "events": 4,
       "hosting": 14,
@@ -963,10 +981,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 9,
-        "event": 9,
+        "all": 739,
+        "event": 1,
         "subEvent": 0,
-        "group": 0,
+        "group": 738,
         "service": 0,
         "appSupport": 0
       },
@@ -1112,6 +1130,12 @@
     },
     "name": "Maya Stone",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -1295,7 +1319,7 @@
     "about": "I prefer meaningful conversations and smaller events with quality curation.",
     "activities": {
       "game": 121,
-      "chats": 9,
+      "chats": 3,
       "invitations": 2,
       "events": 6,
       "hosting": 1,
@@ -1306,8 +1330,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 9,
-        "event": 9,
+        "all": 3,
+        "event": 3,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -1363,7 +1387,13 @@
     },
     "name": "Lina Park",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
     "syncKey": "bb89ba15-b6a7-59b8-8ba2-871c2e57ad4b",
@@ -1545,7 +1575,7 @@
     "about": "I organize active and travel-style events with flexible participant roles.",
     "activities": {
       "game": 107,
-      "chats": 4,
+      "chats": 192,
       "invitations": 0,
       "events": 10,
       "hosting": 2,
@@ -1556,10 +1586,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 4,
-        "event": 4,
+        "all": 192,
+        "event": 44,
         "subEvent": 0,
-        "group": 0,
+        "group": 148,
         "service": 0,
         "appSupport": 0
       },
@@ -1614,6 +1644,12 @@
     },
     "name": "Iris Bloom",
     "physique": "Curvy",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Adventurer",
@@ -1791,7 +1827,7 @@
     "about": "I host sports and game-heavy events with structured follow-ups.",
     "activities": {
       "game": 106,
-      "chats": 5,
+      "chats": 1,
       "invitations": 1,
       "events": 5,
       "hosting": 1,
@@ -1802,10 +1838,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 5,
-        "event": 4,
+        "all": 1,
+        "event": 1,
         "subEvent": 0,
-        "group": 1,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -1857,6 +1893,12 @@
     },
     "name": "Noah Hart",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Playful Spirit",
@@ -2107,6 +2149,12 @@
     },
     "name": "Evan Reed",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Ambitious Go-Getter",
@@ -2286,7 +2334,7 @@
     "about": "I design event atmospheres first and build flow around people and space.",
     "activities": {
       "game": 104,
-      "chats": 0,
+      "chats": 41,
       "invitations": 0,
       "events": 12,
       "hosting": 1,
@@ -2297,8 +2345,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 0,
-        "event": 0,
+        "all": 41,
+        "event": 41,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -2353,7 +2401,13 @@
     },
     "name": "Kai Morgan",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Creative Soul",
     "syncKey": "e30b5854-a2cd-58d9-aa41-ef01601f367b",
@@ -2533,7 +2587,7 @@
     "about": "I keep the calendar strict and communication transparent for all members.",
     "activities": {
       "game": 104,
-      "chats": 8,
+      "chats": 290,
       "invitations": 1,
       "events": 8,
       "hosting": 12,
@@ -2544,10 +2598,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 8,
-        "event": 6,
+        "all": 290,
+        "event": 43,
         "subEvent": 0,
-        "group": 2,
+        "group": 247,
         "service": 0,
         "appSupport": 0
       },
@@ -2601,6 +2655,12 @@
     },
     "name": "Luca Hale",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Reliable One",
@@ -2778,7 +2838,7 @@
     "about": "I run long-format events with multiple sub-events and role-based access.",
     "activities": {
       "game": 120,
-      "chats": 15,
+      "chats": 8,
       "invitations": 0,
       "events": 13,
       "hosting": 1,
@@ -2789,10 +2849,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 15,
-        "event": 12,
+        "all": 8,
+        "event": 6,
         "subEvent": 0,
-        "group": 3,
+        "group": 2,
         "service": 0,
         "appSupport": 0
       },
@@ -2846,6 +2906,12 @@
     },
     "name": "Theo Lane",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
@@ -3023,7 +3089,7 @@
     "about": "I host quality-first social events with strong moderation and feedback loops.",
     "activities": {
       "game": 118,
-      "chats": 15,
+      "chats": 773,
       "invitations": 1,
       "events": 13,
       "hosting": 9,
@@ -3034,10 +3100,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 15,
-        "event": 12,
+        "all": 773,
+        "event": 91,
         "subEvent": 0,
-        "group": 3,
+        "group": 682,
         "service": 0,
         "appSupport": 0
       },
@@ -3090,6 +3156,12 @@
     },
     "name": "Milo Grant",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -3267,7 +3339,7 @@
     "about": "I host events where social energy stays high, but logistics stay clean and predictable.",
     "activities": {
       "game": 150,
-      "chats": 18,
+      "chats": 580,
       "invitations": 1,
       "events": 18,
       "hosting": 1,
@@ -3278,10 +3350,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 18,
-        "event": 14,
+        "all": 580,
+        "event": 388,
         "subEvent": 0,
-        "group": 4,
+        "group": 192,
         "service": 0,
         "appSupport": 0
       },
@@ -3335,6 +3407,12 @@
     },
     "name": "Emma Parker",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Empatikus",
@@ -3512,7 +3590,7 @@
     "about": "I like compact events with clear timelines and simple role assignment.",
     "activities": {
       "game": 153,
-      "chats": 16,
+      "chats": 8,
       "invitations": 0,
       "events": 9,
       "hosting": 1,
@@ -3523,10 +3601,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 16,
-        "event": 13,
+        "all": 8,
+        "event": 6,
         "subEvent": 0,
-        "group": 3,
+        "group": 2,
         "service": 0,
         "appSupport": 0
       },
@@ -3580,6 +3658,12 @@
     },
     "name": "Liam Parker",
     "physique": "Lean",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Megbízható",
@@ -3757,7 +3841,7 @@
     "about": "I enjoy cultural events and activity-heavy weekends with small groups.",
     "activities": {
       "game": 111,
-      "chats": 15,
+      "chats": 6,
       "invitations": 1,
       "events": 7,
       "hosting": 0,
@@ -3768,10 +3852,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 15,
-        "event": 13,
+        "all": 6,
+        "event": 6,
         "subEvent": 0,
-        "group": 2,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -3825,6 +3909,12 @@
     },
     "name": "Sophia Lane",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Kreatív",
@@ -4002,7 +4092,7 @@
     "about": "I host social-first events where people who do not know each other can connect fast.",
     "activities": {
       "game": 104,
-      "chats": 18,
+      "chats": 929,
       "invitations": 0,
       "events": 19,
       "hosting": 1,
@@ -4013,10 +4103,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 18,
-        "event": 15,
+        "all": 929,
+        "event": 492,
         "subEvent": 0,
-        "group": 3,
+        "group": 437,
         "service": 0,
         "appSupport": 0
       },
@@ -4070,6 +4160,12 @@
     },
     "name": "Noah Lane",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -4247,7 +4343,7 @@
     "about": "I prefer meaningful conversations and smaller events with quality curation.",
     "activities": {
       "game": 139,
-      "chats": 11,
+      "chats": 1219,
       "invitations": 0,
       "events": 29,
       "hosting": 0,
@@ -4258,10 +4354,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 11,
-        "event": 10,
+        "all": 1219,
+        "event": 758,
         "subEvent": 0,
-        "group": 1,
+        "group": 461,
         "service": 0,
         "appSupport": 0
       },
@@ -4314,7 +4410,13 @@
     },
     "name": "Olivia Rivera",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
     "syncKey": "4f1c17d9-2c81-57b8-b3df-232f11cdd112",
@@ -4491,7 +4593,7 @@
     "about": "I organize active and travel-style events with flexible participant roles.",
     "activities": {
       "game": 104,
-      "chats": 13,
+      "chats": 5,
       "invitations": 0,
       "events": 6,
       "hosting": 1,
@@ -4502,8 +4604,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 13,
-        "event": 11,
+        "all": 5,
+        "event": 3,
         "subEvent": 0,
         "group": 2,
         "service": 0,
@@ -4559,6 +4661,12 @@
     },
     "name": "Ethan Rivera",
     "physique": "Curvy",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Adventurer",
@@ -4736,7 +4844,7 @@
     "about": "I host sports and game-heavy events with structured follow-ups.",
     "activities": {
       "game": 149,
-      "chats": 13,
+      "chats": 5,
       "invitations": 0,
       "events": 7,
       "hosting": 0,
@@ -4747,10 +4855,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 13,
-        "event": 11,
+        "all": 5,
+        "event": 4,
         "subEvent": 0,
-        "group": 2,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -4803,6 +4911,12 @@
     },
     "name": "Mia Grant",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Playful Spirit",
@@ -4980,7 +5094,7 @@
     "about": "I optimize event outcomes and participant quality through filtered invites.",
     "activities": {
       "game": 126,
-      "chats": 8,
+      "chats": 933,
       "invitations": 0,
       "events": 22,
       "hosting": 0,
@@ -4991,10 +5105,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 8,
-        "event": 6,
+        "all": 933,
+        "event": 660,
         "subEvent": 0,
-        "group": 2,
+        "group": 273,
         "service": 0,
         "appSupport": 0
       },
@@ -5048,6 +5162,12 @@
     },
     "name": "Mason Grant",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Ambitious Go-Getter",
@@ -5225,7 +5345,7 @@
     "about": "I design event atmospheres first and build flow around people and space.",
     "activities": {
       "game": 127,
-      "chats": 5,
+      "chats": 1004,
       "invitations": 1,
       "events": 19,
       "hosting": 0,
@@ -5236,10 +5356,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 5,
-        "event": 5,
+        "all": 1004,
+        "event": 599,
         "subEvent": 0,
-        "group": 0,
+        "group": 405,
         "service": 0,
         "appSupport": 0
       },
@@ -5293,6 +5413,12 @@
     },
     "name": "Lina Stone",
     "physique": "Slim",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Creative Soul",
@@ -5470,7 +5596,7 @@
     "about": "I keep the calendar strict and communication transparent for all members.",
     "activities": {
       "game": 115,
-      "chats": 8,
+      "chats": 3,
       "invitations": 0,
       "events": 5,
       "hosting": 2,
@@ -5481,10 +5607,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 8,
-        "event": 6,
+        "all": 3,
+        "event": 3,
         "subEvent": 0,
-        "group": 2,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -5537,6 +5663,12 @@
     },
     "name": "Lucas Stone",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Reliable One",
@@ -5781,6 +5913,12 @@
     },
     "name": "Nora Hale",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
@@ -5958,7 +6096,7 @@
     "about": "I host quality-first social events with strong moderation and feedback loops.",
     "activities": {
       "game": 175,
-      "chats": 3,
+      "chats": 1108,
       "invitations": 0,
       "events": 20,
       "hosting": 0,
@@ -5969,10 +6107,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 3,
-        "event": 3,
+        "all": 1108,
+        "event": 629,
         "subEvent": 0,
-        "group": 0,
+        "group": 479,
         "service": 0,
         "appSupport": 0
       },
@@ -6026,6 +6164,12 @@
     },
     "name": "Owen Hale",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -6203,7 +6347,7 @@
     "about": "I host events where social energy stays high, but logistics stay clean and predictable.",
     "activities": {
       "game": 153,
-      "chats": 1,
+      "chats": 1232,
       "invitations": 0,
       "events": 24,
       "hosting": 0,
@@ -6214,10 +6358,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 1,
-        "event": 1,
+        "all": 1232,
+        "event": 780,
         "subEvent": 0,
-        "group": 0,
+        "group": 452,
         "service": 0,
         "appSupport": 0
       },
@@ -6271,6 +6415,12 @@
     },
     "name": "Chloe Brooks",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Empatikus",
@@ -6446,7 +6596,7 @@
     "about": "I like compact events with clear timelines and simple role assignment.",
     "activities": {
       "game": 129,
-      "chats": 0,
+      "chats": 1,
       "invitations": 0,
       "events": 3,
       "hosting": 1,
@@ -6457,8 +6607,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 0,
-        "event": 0,
+        "all": 1,
+        "event": 1,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -6521,6 +6671,12 @@
       "HUF": 12500
     },
     "physique": "Lean",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Megbízható",
@@ -6696,7 +6852,7 @@
     "about": "I enjoy cultural events and activity-heavy weekends with small groups.",
     "activities": {
       "game": 104,
-      "chats": 2,
+      "chats": 1,
       "invitations": 0,
       "events": 2,
       "hosting": 0,
@@ -6707,8 +6863,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 2,
-        "event": 2,
+        "all": 1,
+        "event": 1,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -6763,6 +6919,12 @@
     },
     "name": "Ivy Reed",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Kreatív",
@@ -6938,7 +7100,7 @@
     "about": "I host social-first events where people who do not know each other can connect fast.",
     "activities": {
       "game": 104,
-      "chats": 2,
+      "chats": 970,
       "invitations": 0,
       "events": 19,
       "hosting": 0,
@@ -6949,10 +7111,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 2,
-        "event": 1,
+        "all": 970,
+        "event": 601,
         "subEvent": 0,
-        "group": 1,
+        "group": 369,
         "service": 0,
         "appSupport": 0
       },
@@ -7005,6 +7167,12 @@
     },
     "name": "Leo Reed",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -7180,7 +7348,7 @@
     "about": "I prefer meaningful conversations and smaller events with quality curation.",
     "activities": {
       "game": 122,
-      "chats": 4,
+      "chats": 793,
       "invitations": 0,
       "events": 19,
       "hosting": 0,
@@ -7191,10 +7359,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 4,
-        "event": 3,
+        "all": 793,
+        "event": 479,
         "subEvent": 0,
-        "group": 1,
+        "group": 314,
         "service": 0,
         "appSupport": 0
       },
@@ -7248,7 +7416,13 @@
     },
     "name": "Ava Baker",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
     "syncKey": "59a2e803-7172-5396-870e-d22a71b01f13",
@@ -7423,7 +7597,7 @@
     "about": "I organize active and travel-style events with flexible participant roles.",
     "activities": {
       "game": 106,
-      "chats": 5,
+      "chats": 3,
       "invitations": 1,
       "events": 3,
       "hosting": 0,
@@ -7434,10 +7608,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 5,
-        "event": 4,
+        "all": 3,
+        "event": 1,
         "subEvent": 0,
-        "group": 1,
+        "group": 2,
         "service": 0,
         "appSupport": 0
       },
@@ -7491,6 +7665,12 @@
     },
     "name": "Ryan Baker",
     "physique": "Curvy",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Adventurer",
@@ -7666,7 +7846,7 @@
     "about": "I host sports and game-heavy events with structured follow-ups.",
     "activities": {
       "game": 115,
-      "chats": 3,
+      "chats": 2,
       "invitations": 0,
       "events": 6,
       "hosting": 1,
@@ -7677,8 +7857,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 3,
-        "event": 3,
+        "all": 2,
+        "event": 2,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -7734,6 +7914,12 @@
     },
     "name": "Zoe Turner",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Playful Spirit",
@@ -7909,7 +8095,7 @@
     "about": "I optimize event outcomes and participant quality through filtered invites.",
     "activities": {
       "game": 121,
-      "chats": 5,
+      "chats": 793,
       "invitations": 0,
       "events": 20,
       "hosting": 0,
@@ -7920,10 +8106,10 @@
       "contacts": 0,
       "feedback": 1,
       "chat": {
-        "all": 5,
-        "event": 5,
+        "all": 793,
+        "event": 337,
         "subEvent": 0,
-        "group": 0,
+        "group": 456,
         "service": 0,
         "appSupport": 0
       },
@@ -7985,6 +8171,12 @@
       "HUF": 25800
     },
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Ambitious Go-Getter",
@@ -8171,7 +8363,7 @@
     "about": "I design event atmospheres first and build flow around people and space.",
     "activities": {
       "game": 104,
-      "chats": 6,
+      "chats": 3,
       "invitations": 0,
       "events": 5,
       "hosting": 0,
@@ -8182,10 +8374,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 6,
-        "event": 4,
+        "all": 3,
+        "event": 2,
         "subEvent": 0,
-        "group": 2,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -8238,7 +8430,13 @@
     },
     "name": "Emma Reed",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Creative Soul",
     "syncKey": "8308df43-bfb4-5608-a990-cf0da7ca980f",
@@ -8413,7 +8611,7 @@
     "about": "I keep the calendar strict and communication transparent for all members.",
     "activities": {
       "game": 107,
-      "chats": 5,
+      "chats": 3,
       "invitations": 0,
       "events": 5,
       "hosting": 1,
@@ -8424,10 +8622,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 5,
-        "event": 4,
+        "all": 3,
+        "event": 3,
         "subEvent": 0,
-        "group": 1,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -8481,6 +8679,12 @@
     },
     "name": "Liam Reed",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Reliable One",
@@ -8656,7 +8860,7 @@
     "about": "I run long-format events with multiple sub-events and role-based access.",
     "activities": {
       "game": 105,
-      "chats": 9,
+      "chats": 3,
       "invitations": 0,
       "events": 5,
       "hosting": 0,
@@ -8667,10 +8871,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 9,
-        "event": 7,
+        "all": 3,
+        "event": 2,
         "subEvent": 0,
-        "group": 2,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -8723,6 +8927,12 @@
     },
     "name": "Sophia Baker",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
@@ -8898,7 +9108,7 @@
     "about": "I host quality-first social events with strong moderation and feedback loops.",
     "activities": {
       "game": 149,
-      "chats": 8,
+      "chats": 4,
       "invitations": 0,
       "events": 6,
       "hosting": 0,
@@ -8909,10 +9119,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 8,
-        "event": 6,
+        "all": 4,
+        "event": 4,
         "subEvent": 0,
-        "group": 2,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -8967,6 +9177,12 @@
     },
     "name": "Noah Baker",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -9142,7 +9358,7 @@
     "about": "I host events where social energy stays high, but logistics stay clean and predictable.",
     "activities": {
       "game": 106,
-      "chats": 5,
+      "chats": 4,
       "invitations": 0,
       "events": 4,
       "hosting": 0,
@@ -9153,10 +9369,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 5,
-        "event": 5,
+        "all": 4,
+        "event": 3,
         "subEvent": 0,
-        "group": 0,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -9209,6 +9425,12 @@
     },
     "name": "Olivia Turner",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Empatikus",
@@ -9384,7 +9606,7 @@
     "about": "I like compact events with clear timelines and simple role assignment.",
     "activities": {
       "game": 114,
-      "chats": 11,
+      "chats": 4,
       "invitations": 0,
       "events": 5,
       "hosting": 0,
@@ -9395,10 +9617,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 11,
-        "event": 8,
+        "all": 4,
+        "event": 4,
         "subEvent": 0,
-        "group": 3,
+        "group": 0,
         "service": 0,
         "appSupport": 0
       },
@@ -9452,6 +9674,12 @@
     },
     "name": "Ethan Turner",
     "physique": "Lean",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Megbízható",
@@ -9627,7 +9855,7 @@
     "about": "I enjoy cultural events and activity-heavy weekends with small groups.",
     "activities": {
       "game": 118,
-      "chats": 6,
+      "chats": 3,
       "invitations": 1,
       "events": 5,
       "hosting": 0,
@@ -9638,8 +9866,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 6,
-        "event": 6,
+        "all": 3,
+        "event": 3,
         "subEvent": 0,
         "group": 0,
         "service": 0,
@@ -9695,6 +9923,12 @@
     },
     "name": "Mia Parker",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Kreatív",
@@ -9870,7 +10104,7 @@
     "about": "I host social-first events where people who do not know each other can connect fast.",
     "activities": {
       "game": 104,
-      "chats": 4,
+      "chats": 2,
       "invitations": 0,
       "events": 3,
       "hosting": 2,
@@ -9881,8 +10115,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 4,
-        "event": 3,
+        "all": 2,
+        "event": 1,
         "subEvent": 0,
         "group": 1,
         "service": 0,
@@ -9937,6 +10171,12 @@
     },
     "name": "Mason Parker",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -10124,9 +10364,9 @@
       "feedback": 0,
       "chat": {
         "all": 3,
-        "event": 3,
+        "event": 2,
         "subEvent": 0,
-        "group": 0,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -10181,7 +10421,13 @@
     },
     "name": "Lina Lane",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
     "syncKey": "b2be1322-f849-5266-8b75-7824b8b23c43",
@@ -10356,7 +10602,7 @@
     "about": "I organize active and travel-style events with flexible participant roles.",
     "activities": {
       "game": 104,
-      "chats": 8,
+      "chats": 209,
       "invitations": 1,
       "events": 10,
       "hosting": 0,
@@ -10367,8 +10613,8 @@
       "contacts": 0,
       "feedback": 1,
       "chat": {
-        "all": 8,
-        "event": 6,
+        "all": 209,
+        "event": 207,
         "subEvent": 0,
         "group": 2,
         "service": 0,
@@ -10423,6 +10669,12 @@
     },
     "name": "Lucas Lane",
     "physique": "Curvy",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Adventurer",
@@ -10598,7 +10850,7 @@
     "about": "I host sports and game-heavy events with structured follow-ups.",
     "activities": {
       "game": 104,
-      "chats": 3,
+      "chats": 5,
       "invitations": 0,
       "events": 5,
       "hosting": 1,
@@ -10609,10 +10861,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 3,
-        "event": 2,
+        "all": 5,
+        "event": 3,
         "subEvent": 0,
-        "group": 1,
+        "group": 2,
         "service": 0,
         "appSupport": 0
       },
@@ -10665,6 +10917,12 @@
     },
     "name": "Nora Rivera",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Playful Spirit",
@@ -10908,6 +11166,12 @@
     },
     "name": "Owen Rivera",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Ambitious Go-Getter",
@@ -11095,9 +11359,9 @@
       "feedback": 0,
       "chat": {
         "all": 5,
-        "event": 4,
+        "event": 3,
         "subEvent": 0,
-        "group": 1,
+        "group": 2,
         "service": 0,
         "appSupport": 0
       },
@@ -11150,7 +11414,13 @@
     },
     "name": "Chloe Grant",
     "physique": "Slim",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Creative Soul",
     "syncKey": "a7c85249-5b48-5d4e-bf46-51eb1b4d063a",
@@ -11325,7 +11595,7 @@
     "about": "I keep the calendar strict and communication transparent for all members.",
     "activities": {
       "game": 105,
-      "chats": 0,
+      "chats": 5,
       "invitations": 0,
       "events": 3,
       "hosting": 0,
@@ -11336,10 +11606,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 0,
-        "event": 0,
+        "all": 5,
+        "event": 2,
         "subEvent": 0,
-        "group": 0,
+        "group": 3,
         "service": 0,
         "appSupport": 0
       },
@@ -11394,6 +11664,12 @@
     },
     "name": "Elijah Grant",
     "physique": "Fit",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Reliable One",
@@ -11569,7 +11845,7 @@
     "about": "I run long-format events with multiple sub-events and role-based access.",
     "activities": {
       "game": 104,
-      "chats": 3,
+      "chats": 4,
       "invitations": 0,
       "events": 5,
       "hosting": 0,
@@ -11580,10 +11856,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 3,
+        "all": 4,
         "event": 3,
         "subEvent": 0,
-        "group": 0,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -11635,6 +11911,12 @@
     },
     "name": "Ivy Stone",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Deep Thinker",
@@ -11812,7 +12094,7 @@
     "about": "I host quality-first social events with strong moderation and feedback loops.",
     "activities": {
       "game": 134,
-      "chats": 4,
+      "chats": 2,
       "invitations": 1,
       "events": 4,
       "hosting": 0,
@@ -11823,8 +12105,8 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 4,
-        "event": 3,
+        "all": 2,
+        "event": 1,
         "subEvent": 0,
         "group": 1,
         "service": 0,
@@ -11880,6 +12162,12 @@
     },
     "name": "Leo Stone",
     "physique": "Average",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -12057,7 +12345,7 @@
     "about": "I host events where social energy stays high, but logistics stay clean and predictable.",
     "activities": {
       "game": 127,
-      "chats": 0,
+      "chats": 3,
       "invitations": 0,
       "events": 4,
       "hosting": 2,
@@ -12068,10 +12356,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 0,
-        "event": 0,
+        "all": 3,
+        "event": 2,
         "subEvent": 0,
-        "group": 0,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -12125,6 +12413,12 @@
     },
     "name": "Ava Hale",
     "physique": "Athletic",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "blocked",
     "status": "B",
     "statusText": "Blocked",
@@ -12301,7 +12595,7 @@
     "about": "I like compact events with clear timelines and simple role assignment.",
     "activities": {
       "game": 114,
-      "chats": 0,
+      "chats": 3,
       "invitations": 0,
       "events": 6,
       "hosting": 0,
@@ -12312,10 +12606,10 @@
       "contacts": 0,
       "feedback": 0,
       "chat": {
-        "all": 0,
-        "event": 0,
+        "all": 3,
+        "event": 2,
         "subEvent": 0,
-        "group": 0,
+        "group": 1,
         "service": 0,
         "appSupport": 0
       },
@@ -12369,6 +12663,12 @@
     },
     "name": "Ryan Hale",
     "physique": "Lean",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "deleted",
     "status": "D",
     "statusText": "Deleted",
@@ -12615,6 +12915,12 @@
     "physique": "Lean",
     "profileDetails": [],
     "profileFormVersion": 2,
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "traitLabel": "Reliable One",
@@ -12709,6 +13015,12 @@
     "physique": "Athletic",
     "profileDetails": [],
     "profileFormVersion": 2,
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Social Charmer",
@@ -12802,6 +13114,12 @@
     "physique": "Fit",
     "profileDetails": [],
     "profileFormVersion": 2,
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "traitLabel": "Adventurer",
@@ -12837,6 +13155,12 @@
     "headline": "Moderation workspace",
     "about": "Reviews reports, feedback, and support chats.",
     "status": "A",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "images": [
       "/media/public?key=images/demo-profiles/admin-demo-ava/photo-01/large.webp"
@@ -12921,6 +13245,12 @@
     "headline": "Moderation workspace",
     "about": "Reviews reports, feedback, and support chats.",
     "status": "A",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "images": [
       "/media/public?key=images/demo-profiles/admin-demo-noel/photo-01/large.webp"
@@ -13006,6 +13336,12 @@
     "about": "Configures the isolated demonstration deployment and registry.",
     "operator": true,
     "status": "A",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "images": [
       "/media/public?key=images/demo-profiles/operator@myscoutee.local/photo-01/large.webp"
@@ -13099,6 +13435,12 @@
       "longitude": -0.141
     },
     "partitionKey": "country:gb",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -13152,6 +13494,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -13204,6 +13552,12 @@
       "longitude": -0.141
     },
     "partitionKey": "country:gb",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -13257,7 +13611,13 @@
       "longitude": 13.4002
     },
     "partitionKey": "country:de",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -13310,6 +13670,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -13362,7 +13728,13 @@
       "longitude": -3.7074
     },
     "partitionKey": "country:es",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 53,
     "profileFormVersion": 2,
@@ -13416,6 +13788,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 72,
@@ -13468,6 +13846,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -13520,6 +13904,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 64,
@@ -13573,7 +13963,13 @@
       "longitude": 13.4002
     },
     "partitionKey": "country:de",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -13625,6 +14021,12 @@
       "longitude": -0.141
     },
     "partitionKey": "country:gb",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -13678,6 +14080,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -13729,6 +14137,12 @@
       "longitude": 13.4002
     },
     "partitionKey": "country:de",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -13782,7 +14196,13 @@
       "longitude": 13.4002
     },
     "partitionKey": "country:de",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -13834,7 +14254,13 @@
       "longitude": -3.7074
     },
     "partitionKey": "country:es",
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 53,
     "profileFormVersion": 2,
@@ -13885,6 +14311,12 @@
       "longitude": 13.4002
     },
     "partitionKey": "country:de",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -13938,6 +14370,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -13990,6 +14428,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -14044,6 +14488,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 72,
@@ -14096,6 +14546,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 64,
@@ -14148,6 +14604,12 @@
       "longitude": 19.0354
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 64,
@@ -14200,6 +14662,12 @@
       "longitude": -0.141
     },
     "partitionKey": "country:gb",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -14402,6 +14870,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -14607,6 +15081,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 72,
@@ -14810,6 +15290,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 64,
@@ -15014,6 +15500,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -15217,6 +15709,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -15421,7 +15919,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -15626,6 +16130,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 55,
@@ -15828,6 +16338,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -16032,6 +16548,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 61,
@@ -16235,7 +16757,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 53,
     "profileFormVersion": 2,
@@ -16439,6 +16967,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 74,
@@ -16643,6 +17177,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 60,
@@ -16846,6 +17386,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 66,
@@ -17050,6 +17596,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 72,
@@ -17254,6 +17806,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 64,
@@ -17458,6 +18016,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -17662,6 +18226,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -17865,7 +18435,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -18069,6 +18645,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 55,
@@ -18272,6 +18854,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -18476,6 +19064,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -18680,6 +19274,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 53,
@@ -18883,6 +19483,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 74,
@@ -19086,6 +19692,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 60,
@@ -19290,6 +19902,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 66,
@@ -19492,6 +20110,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 60,
@@ -19696,6 +20320,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 66,
@@ -19740,6 +20370,12 @@
       "longitude": 19.0378
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "status": "A",
     "statusText": "Admin workspace",
@@ -19786,6 +20422,12 @@
       "longitude": 19.045
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "status": "A",
     "statusText": "Admin workspace",
@@ -19991,6 +20633,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -20186,6 +20834,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 72,
@@ -20379,6 +21033,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 64,
@@ -20573,6 +21233,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 58,
@@ -20766,6 +21432,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -20960,7 +21632,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -21152,6 +21830,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -21346,6 +22030,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 61,
@@ -21539,7 +22229,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 53,
     "profileFormVersion": 2,
@@ -21573,6 +22269,12 @@
       "longitude": 19.0378
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "status": "A",
     "statusText": "Admin workspace",
@@ -21609,6 +22311,12 @@
       "longitude": 19.045
     },
     "partitionKey": "country:hu",
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "status": "A",
     "statusText": "Admin workspace",
@@ -21804,6 +22512,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -21997,6 +22711,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -22191,7 +22911,13 @@
         ]
       }
     ],
-    "profileStatus": "host only",
+    "gameSettings": {
+      "enabled": false,
+      "newContacts": false,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
+    "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 68,
     "profileFormVersion": 2,
@@ -22383,6 +23109,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 70,
@@ -22576,6 +23308,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "friends only",
     "statusText": "Recently Active",
     "completion": 61,
@@ -22769,6 +23507,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 76,
@@ -22963,6 +23707,12 @@
         ]
       }
     ],
+    "gameSettings": {
+      "enabled": true,
+      "newContacts": true,
+      "met": false,
+      "excludeAfterSecondMeeting": false
+    },
     "profileStatus": "public",
     "statusText": "Recently Active",
     "completion": 61,

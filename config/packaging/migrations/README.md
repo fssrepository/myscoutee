@@ -25,3 +25,9 @@ superseded files only after both databases reference the shipped covers.
 The 1.6.2 step clears the repeated child safety introduction from the summary
 when the full text already opens the section. It preserves the body, consent
 IDs and operator-edited revisions in all three workspaces.
+
+The 1.6.2 step normalizes current and pre-deletion visibility for accounts
+and workspace profiles. It preserves lifecycle states and uses public
+visibility when the old host marker held no separate visibility.
+These profiles start with Game off. Other profiles default to Game on.
+The weekly defaults enable new contacts and leave repeat meetings opt-in.

@@ -90,3 +90,32 @@ test('image synchronization preserves events outside its pool, memberships and c
     assert.equal(run(root, 'synchronize-demo-image-pools', '--check').status, 0);
   } finally { await rm(root, { recursive: true, force: true }); }
 });
+
+test('chat seed badges total active unread messages for each owner before opening Chats', async () => {
+  const root = await mkdtemp(path.join(tmpdir(), 'seed-chat-counters-'));
+  try {
+    const configPath = 'config/packaging/seeds/data/chat.json';
+    const config = await read(project, configPath);
+    await write(root, configPath, { ...config, seedRoot: 'fixtures', databases: ['sample'] });
+    const data = {
+      chats: [
+        { id: 'event', ownerUserId: 'alex', channelType: 'mainEvent', unread: 3 },
+        { id: 'room', ownerUserId: 'alex', channelType: 'contact', unread: 5 },
+        { id: 'room', ownerUserId: 'peer', channelType: 'contact', unread: 9, archivedAtIso: '2026-04-01' }
+      ],
+      events: [], activityMembers: [], chatMessages: [],
+      users: [
+        { userId: 'alex', activities: { chats: 5, chat: { all: 5, event: 5, group: 4 }, contactRequestsPending: 2 } },
+        { userId: 'peer', activities: { chats: 9, chat: { all: 9, contacts: 9 } } }
+      ]
+    };
+    for (const [key, file] of Object.entries(config.files)) await write(root, 'fixtures/sample/' + file, data[key]);
+    assert.equal(run(root, 'normalize-chat-seed').status, 1);
+    const result = run(root, 'normalize-chat-seed', '--write');
+    assert.equal(result.status, 0, result.stderr);
+    const users = await read(root, 'fixtures/sample/users.json');
+    assert.deepEqual(users[0].activities, { chats: 8, chat: { all: 8, event: 3, contacts: 5, group: 0 }, contactRequestsPending: 2 });
+    assert.deepEqual(users[1].activities, { chats: 0, chat: { all: 0, contacts: 0 } });
+    assert.equal(run(root, 'normalize-chat-seed').status, 0);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});

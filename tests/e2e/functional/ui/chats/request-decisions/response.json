@@ -1,0 +1,7 @@
+{
+  "selectors": [".activities-popup .smart-list"],
+  "absentSelectors": ["app-chat-requests-popup", ".dialog"],
+  "network": ["/api/activities/chats/page", "/api/navigator/contacts/chat-access"],
+  "noCrashText": true,
+  "noConsoleErrors": true
+}

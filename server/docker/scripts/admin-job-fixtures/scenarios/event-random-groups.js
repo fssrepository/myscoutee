@@ -479,9 +479,12 @@
             parameters: [
               ...(rule.parameters || []).filter(
                 parameter => parameter.key !== sourceScopeParameter.key
+              ).map(parameter => parameter.key === "jobs.process.randomGroups.requireGenderBalance"
+                ? { ...parameter, textValue: "false" } : parameter
               ),
               sourceScopeParameter
             ],
+            scheduleSlots: [],
             "timing.mode": "interval",
             "timing.intervalMinutes": 1,
             "timing.intervalSeconds": 60,

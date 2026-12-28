@@ -14,7 +14,7 @@ const savedConfig = path.join(runtime, 'spring.dev.conf.before');
 const command = process.argv[2];
 // Refuse production, E2E and legacy shared-config mounts before any mutation.
 function requireDevRuntime() {
-  const [container] = JSON.parse(execFileSync('docker', ['inspect', 'nginx'], { encoding: 'utf8' }));
+  const [container] = JSON.parse(execFileSync('docker', ['inspect', 'myscoutee-dev-nginx'], { encoding: 'utf8' }));
   const files = (container.Config.Labels?.['com.docker.compose.project.config_files'] || '').split(',');
   const mounts = container.Mounts || [];
   if (!container.State.Running || files.length !== 1
@@ -26,10 +26,10 @@ function requireDevRuntime() {
   }
 }
 function readConfig() {
-  return execFileSync('docker', ['exec', 'nginx', 'cat', config], { encoding: 'utf8' });
+  return execFileSync('docker', ['exec', 'myscoutee-dev-nginx', 'cat', config], { encoding: 'utf8' });
 }
 function writeConfig(value) {
-  execFileSync('docker', ['exec', '-i', 'nginx', 'sh', '-c', 'cat > /etc/nginx/conf.d/spring.conf'], { input: value });
+  execFileSync('docker', ['exec', '-i', 'myscoutee-dev-nginx', 'sh', '-c', 'cat > /etc/nginx/conf.d/spring.conf'], { input: value });
 }
 requireDevRuntime();
 const hash = value => createHash('sha256').update(value).digest('hex');
@@ -56,8 +56,8 @@ function patched(original) {
     + original.replace(token, 'root   $qa_mobile_document_root;');
 }
 function validateAndReload() {
-  execFileSync('docker', ['exec', 'nginx', 'nginx', '-t'], { stdio: 'pipe' });
-  execFileSync('docker', ['exec', 'nginx', 'nginx', '-s', 'reload'], { stdio: 'pipe' });
+  execFileSync('docker', ['exec', 'myscoutee-dev-nginx', 'nginx', '-t'], { stdio: 'pipe' });
+  execFileSync('docker', ['exec', 'myscoutee-dev-nginx', 'nginx', '-s', 'reload'], { stdio: 'pipe' });
 }
 if (command === 'snapshot-dev') {
   const source = process.argv[3] || '';

@@ -10,7 +10,7 @@ if [ "${MANUAL_QA_MONGO_MODE:-container}" != "container" ]; then
 fi
 
 export MANUAL_QA_MONGO_MODE="container"
-export MANUAL_QA_MONGO_CONTAINER="${MANUAL_QA_MONGO_CONTAINER:-mongodb}"
+export MANUAL_QA_MONGO_CONTAINER="${MANUAL_QA_MONGO_CONTAINER:-myscoutee-dev-mongodb}"
 
 # This wrapper only selects the already-running MongoDB container. The owning
 # checkpoint harness verifies Docker access and container state and never starts,

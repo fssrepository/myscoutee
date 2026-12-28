@@ -80,10 +80,10 @@ if staged:
     run('bash', HARNESS, 'reset', 'mobile-push', CHECKPOINT)
 if RUNTIME_REFRESH.exists():
     since = datetime.datetime.now(datetime.timezone.utc).isoformat()
-    run('docker', 'exec', 'myscoutee', 'touch', '/workspace/app/java/build/resources/main/application-dev.yaml', '/workspace/app/java/build/resources/main/.reloadtrigger')
+    run('docker', 'exec', 'myscoutee-dev-server', 'touch', '/workspace/app/java/build/resources/main/application-dev.yaml', '/workspace/app/java/build/resources/main/.reloadtrigger')
     for _ in range(45):
         time.sleep(1)
-        logs = subprocess.run(['docker', 'logs', '--since', since, 'myscoutee'],
+        logs = subprocess.run(['docker', 'logs', '--since', since, 'myscoutee-dev-server'],
                               capture_output=True, text=True, check=True)
         if 'Started Main' in logs.stdout + logs.stderr:
             RUNTIME_REFRESH.unlink()

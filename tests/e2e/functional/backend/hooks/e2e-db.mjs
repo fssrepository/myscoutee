@@ -154,7 +154,7 @@ async function clearResetWindowAffinityLayout(dbName) {
 ${cleanup}
 const graphUsers = db.users.countDocuments({
   userId: { $not: /^admin-demo-/ },
-  profileStatus: { $in: ['public', 'friends only', 'host only'] }
+  profileStatus: { $in: ['public', 'friends only'] }
 });
 const graphEdges = db.userAffinityEdges.countDocuments({ edgeWeight: { $gt: 0 } });
 if (graphUsers < 1 || graphEdges < 1) {

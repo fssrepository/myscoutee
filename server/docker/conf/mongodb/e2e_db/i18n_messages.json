@@ -23259,7 +23259,7 @@
     "_id": "i18n-message-en-contact-chat-approve-message",
     "key": "contact.chat.approve.message",
     "lang": "en",
-    "value": "Allow direct chat with this person? They will be added to your contacts."
+    "value": "You can message each other. Your contacts will stay unchanged."
   },
   {
     "_id": "i18n-message-en-contact-chat-reject-message",
@@ -23289,7 +23289,7 @@
     "_id": "i18n-message-en-notification-kind-contact-chat-requested-message",
     "key": "notification.kind.contact-chat-requested.message",
     "lang": "en",
-    "value": "You received a request for direct chat. Open Contacts to respond."
+    "value": "You received a direct chat request."
   },
   {
     "_id": "i18n-message-en-notification-kind-contact-chat-approved-title",
@@ -23926,6 +23926,24 @@
     "key": "confirmation.leave.chat",
     "lang": "en",
     "value": "Leave chat?"
+  },
+  {
+    "_id": "i18n-message-en-confirmation-leave-event-chat",
+    "key": "confirmation.leave.event.chat",
+    "lang": "en",
+    "value": "Leave the event and its chat?"
+  },
+  {
+    "_id": "i18n-message-en-confirmation-leave-subevent-chat",
+    "key": "confirmation.leave.subEvent.chat",
+    "lang": "en",
+    "value": "Leave the sub-event and its chat?"
+  },
+  {
+    "_id": "i18n-message-en-confirmation-leave-group-chat",
+    "key": "confirmation.leave.group.chat",
+    "lang": "en",
+    "value": "Leave the group and its chat?"
   },
   {
     "_id": "i18n-message-en-confirmation-leave-sub-event",
@@ -24873,7 +24891,7 @@
     "_id": "i18n-message-en-guide-chats-primary-trigger-description",
     "key": "guide.chats.primary.trigger.description",
     "lang": "en",
-    "value": "Switch between ratings, conversations, and events. The badges show matching items, and choosing a section changes the list below."
+    "value": "Switch between the available activity lists. The badges show the counts for each list."
   },
   {
     "_id": "i18n-message-en-guide-chats-primary-trigger-label",
@@ -24904,18 +24922,6 @@
     "key": "guide.contacts.contact.search.label",
     "lang": "en",
     "value": "Search contacts"
-  },
-  {
-    "_id": "i18n-message-en-guide-contacts-contacts-buckets-trigger-description",
-    "key": "guide.contacts.contacts.buckets.trigger.description",
-    "lang": "en",
-    "value": "Choose a group to show a specific set of contacts. Switching groups changes the list, while the search term can further narrow the visible people."
-  },
-  {
-    "_id": "i18n-message-en-guide-contacts-contacts-buckets-trigger-label",
-    "key": "guide.contacts.contacts.buckets.trigger.label",
-    "lang": "en",
-    "value": "Contact groups"
   },
   {
     "_id": "i18n-message-en-guide-contacts-contacts-list-description",
@@ -25575,7 +25581,7 @@
     "_id": "i18n-message-en-guide-contacts-contact-list-description",
     "key": "guide.contacts.contact-list.description",
     "lang": "en",
-    "value": "Browse the saved people and open the one you need. Search and group filters help you find a contact without changing their stored details."
+    "value": "Search your saved contacts by name. Removing a contact leaves your chats unchanged."
   },
   {
     "_id": "i18n-message-en-guide-notifications-notification-workspace-trigger-label",
@@ -31929,7 +31935,7 @@
     "_id": "i18n-message-en-guide-navigation-menu-chat-description",
     "key": "guide.navigation.menu.chat.description",
     "lang": "en",
-    "value": "Opens conversations for events, groups, contacts and support. Use context filters to find the correct conversation before sending a message."
+    "value": "Open Chats to read messages and manage chat requests."
   },
   {
     "_id": "i18n-message-en-guide-navigation-menu-invitations-label",
@@ -32019,13 +32025,13 @@
     "_id": "i18n-message-en-guide-navigation-menu-contacts-label",
     "key": "guide.navigation.menu.contacts.label",
     "lang": "en",
-    "value": "People and contact requests"
+    "value": "Contacts"
   },
   {
     "_id": "i18n-message-en-guide-navigation-menu-contacts-description",
     "key": "guide.navigation.menu.contacts.description",
     "lang": "en",
-    "value": "Review contacts and incoming requests. The badge highlights pending requests, so it can differ from the total number of saved contacts."
+    "value": "Open your saved contacts. Incoming chat requests are in Chats."
   },
   {
     "_id": "i18n-message-en-guide-navigation-menu-close-label",
@@ -59877,7 +59883,7 @@
     "_id": "i18n-message-hu-contact-chat-approve-message",
     "key": "contact.chat.approve.message",
     "lang": "hu",
-    "value": "Engedélyezed a közvetlen chatet? A másik fél bekerül a kapcsolataid közé."
+    "value": "Írhattok egymásnak. A névjegyeitek változatlanok maradnak."
   },
   {
     "_id": "i18n-message-hu-contact-chat-reject-message",
@@ -59907,7 +59913,7 @@
     "_id": "i18n-message-hu-notification-kind-contact-chat-requested-message",
     "key": "notification.kind.contact-chat-requested.message",
     "lang": "hu",
-    "value": "Közvetlen chatkérelmet kaptál. A Kapcsolatoknál válaszolhatsz."
+    "value": "Közvetlen chatkérelmet kaptál."
   },
   {
     "_id": "i18n-message-hu-notification-kind-contact-chat-approved-title",
@@ -60544,6 +60550,24 @@
     "key": "confirmation.leave.chat",
     "lang": "hu",
     "value": "Kilépsz a csevegésből?"
+  },
+  {
+    "_id": "i18n-message-hu-confirmation-leave-event-chat",
+    "key": "confirmation.leave.event.chat",
+    "lang": "hu",
+    "value": "Kilépsz az eseményből és a hozzá tartozó csevegésből?"
+  },
+  {
+    "_id": "i18n-message-hu-confirmation-leave-subevent-chat",
+    "key": "confirmation.leave.subEvent.chat",
+    "lang": "hu",
+    "value": "Kilépsz az aleseményből és a hozzá tartozó csevegésből?"
+  },
+  {
+    "_id": "i18n-message-hu-confirmation-leave-group-chat",
+    "key": "confirmation.leave.group.chat",
+    "lang": "hu",
+    "value": "Kilépsz a csoportból és a hozzá tartozó csevegésből?"
   },
   {
     "_id": "i18n-message-hu-confirmation-leave-sub-event",
@@ -61491,7 +61515,7 @@
     "_id": "i18n-message-hu-guide-chats-primary-trigger-description",
     "key": "guide.chats.primary.trigger.description",
     "lang": "hu",
-    "value": "Válts az értékelések, beszélgetések és események között. A jelvények az elemek számát mutatják, a választás pedig módosítja az alábbi listát."
+    "value": "Itt válthatsz az elérhető listák között. A jelvények az egyes listákhoz tartozó számokat mutatják."
   },
   {
     "_id": "i18n-message-hu-guide-chats-primary-trigger-label",
@@ -61522,18 +61546,6 @@
     "key": "guide.contacts.contact.search.label",
     "lang": "hu",
     "value": "Kapcsolatok keresése"
-  },
-  {
-    "_id": "i18n-message-hu-guide-contacts-contacts-buckets-trigger-description",
-    "key": "guide.contacts.contacts.buckets.trigger.description",
-    "lang": "hu",
-    "value": "Válassz csoportot egy adott kapcsolati kör megjelenítéséhez. A csoportváltás módosítja a listát, a keresőkifejezés pedig tovább szűkítheti a látható embereket."
-  },
-  {
-    "_id": "i18n-message-hu-guide-contacts-contacts-buckets-trigger-label",
-    "key": "guide.contacts.contacts.buckets.trigger.label",
-    "lang": "hu",
-    "value": "Kapcsolati csoportok"
   },
   {
     "_id": "i18n-message-hu-guide-contacts-contacts-list-description",
@@ -62193,7 +62205,7 @@
     "_id": "i18n-message-hu-guide-contacts-contact-list-description",
     "key": "guide.contacts.contact-list.description",
     "lang": "hu",
-    "value": "Böngészd a mentett embereket, és nyisd meg azt, akire szükséged van. A kereső és a csoportszűrők segítenek megtalálni a kapcsolatot az adatai módosítása nélkül."
+    "value": "Név alapján kereshetsz a mentett névjegyek között. A névjegy törlése után a beszélgetések megmaradnak."
   },
   {
     "_id": "i18n-message-hu-guide-notifications-notification-workspace-trigger-label",
@@ -68547,7 +68559,7 @@
     "_id": "i18n-message-hu-guide-navigation-menu-chat-description",
     "key": "guide.navigation.menu.chat.description",
     "lang": "hu",
-    "value": "Események, csoportok, kapcsolatok és támogatás beszélgetéseit nyitja. Üzenetküldés előtt a témaszűrőkkel keresd meg a megfelelő beszélgetést."
+    "value": "A Beszélgetésekben olvashatod az üzeneteket és kezelheted a csevegési kérelmeket."
   },
   {
     "_id": "i18n-message-hu-guide-navigation-menu-invitations-label",
@@ -68637,13 +68649,13 @@
     "_id": "i18n-message-hu-guide-navigation-menu-contacts-label",
     "key": "guide.navigation.menu.contacts.label",
     "lang": "hu",
-    "value": "Kapcsolatok és kérelmek"
+    "value": "Kapcsolatok"
   },
   {
     "_id": "i18n-message-hu-guide-navigation-menu-contacts-description",
     "key": "guide.navigation.menu.contacts.description",
     "lang": "hu",
-    "value": "Kapcsolatokat és bejövő kérelmeket mutat. A jelvény a függő kérelmeket jelzi, ezért eltérhet a mentett kapcsolatok teljes számától."
+    "value": "Itt találod a mentett névjegyeidet. A beérkező csevegési kérelmeket a Beszélgetésekben kezelheted."
   },
   {
     "_id": "i18n-message-hu-guide-navigation-menu-close-label",
@@ -98928,6 +98940,24 @@
     "value": "Chat verlassen?"
   },
   {
+    "_id": "i18n-message-de-confirmation-leave-event-chat",
+    "key": "confirmation.leave.event.chat",
+    "lang": "de",
+    "value": "Veranstaltung und zugehörigen Chat verlassen?"
+  },
+  {
+    "_id": "i18n-message-de-confirmation-leave-subevent-chat",
+    "key": "confirmation.leave.subEvent.chat",
+    "lang": "de",
+    "value": "Teilveranstaltung und zugehörigen Chat verlassen?"
+  },
+  {
+    "_id": "i18n-message-de-confirmation-leave-group-chat",
+    "key": "confirmation.leave.group.chat",
+    "lang": "de",
+    "value": "Gruppe und zugehörigen Chat verlassen?"
+  },
+  {
     "_id": "i18n-message-de-confirmation-leave-event",
     "key": "confirmation.leave.event",
     "lang": "de",
@@ -99117,7 +99147,7 @@
     "_id": "i18n-message-de-contact-chat-approve-message",
     "key": "contact.chat.approve.message",
     "lang": "de",
-    "value": "Direkten Chat mit dieser Person zulassen? Sie werden Ihren Kontakten hinzugefügt."
+    "value": "Ihr könnt euch gegenseitig schreiben. Eure Kontakte bleiben unverändert."
   },
   {
     "_id": "i18n-message-de-contact-chat-approve-question",
@@ -107949,7 +107979,7 @@
     "_id": "i18n-message-de-guide-chats-primary-trigger-description",
     "key": "guide.chats.primary.trigger.description",
     "lang": "de",
-    "value": "Wechseln Sie zwischen Bewertungen, Gesprächen und Ereignissen. Die Abzeichen zeigen übereinstimmende Elemente an, und wenn Sie einen Abschnitt auswählen, ändert sich die Liste unten."
+    "value": "Wechsle zwischen den verfügbaren Listen. Die Zahlen beziehen sich jeweils auf die angezeigte Kategorie."
   },
   {
     "_id": "i18n-message-de-guide-chats-primary-trigger-label",
@@ -111759,7 +111789,7 @@
     "_id": "i18n-message-de-guide-contacts-contact-list-description",
     "key": "guide.contacts.contact-list.description",
     "lang": "de",
-    "value": "Durchsuchen Sie die gespeicherten Personen und öffnen Sie die gewünschte Person. Such- und Gruppenfilter helfen Ihnen, einen Kontakt zu finden, ohne dessen gespeicherte Details zu ändern."
+    "value": "Suche deine Kontakte nach Namen. Wenn du einen Kontakt entfernst, bleiben deine Chats erhalten."
   },
   {
     "_id": "i18n-message-de-guide-contacts-contact-list-label",
@@ -111778,18 +111808,6 @@
     "key": "guide.contacts.contact.search.label",
     "lang": "de",
     "value": "Kontakte suchen"
-  },
-  {
-    "_id": "i18n-message-de-guide-contacts-contacts-buckets-trigger-description",
-    "key": "guide.contacts.contacts.buckets.trigger.description",
-    "lang": "de",
-    "value": "Wählen Sie eine Gruppe aus, um einen bestimmten Satz von Kontakten anzuzeigen. Durch das Wechseln der Gruppe ändert sich die Liste, während der Suchbegriff die sichtbaren Personen weiter eingrenzen kann."
-  },
-  {
-    "_id": "i18n-message-de-guide-contacts-contacts-buckets-trigger-label",
-    "key": "guide.contacts.contacts.buckets.trigger.label",
-    "lang": "de",
-    "value": "Kontaktgruppen"
   },
   {
     "_id": "i18n-message-de-guide-contacts-contacts-list-description",
@@ -118215,7 +118233,7 @@
     "_id": "i18n-message-de-guide-navigation-menu-chat-description",
     "key": "guide.navigation.menu.chat.description",
     "lang": "de",
-    "value": "Öffnet Gespräche für Veranstaltungen, Gruppen, Kontakte und Support. Verwenden Sie Kontextfilter, um die richtige Konversation zu finden, bevor Sie eine Nachricht senden."
+    "value": "Öffne Chats, um Nachrichten zu lesen und Chatanfragen zu verwalten."
   },
   {
     "_id": "i18n-message-de-guide-navigation-menu-chat-label",
@@ -118239,13 +118257,13 @@
     "_id": "i18n-message-de-guide-navigation-menu-contacts-description",
     "key": "guide.navigation.menu.contacts.description",
     "lang": "de",
-    "value": "Überprüfen Sie Kontakte und eingehende Anfragen. Das Abzeichen hebt ausstehende Anfragen hervor und kann daher von der Gesamtzahl der gespeicherten Kontakte abweichen."
+    "value": "Hier findest du deine gespeicherten Kontakte. Eingehende Chatanfragen findest du unter Chats."
   },
   {
     "_id": "i18n-message-de-guide-navigation-menu-contacts-label",
     "key": "guide.navigation.menu.contacts.label",
     "lang": "de",
-    "value": "Personen und Kontaktanfragen"
+    "value": "Kontakte"
   },
   {
     "_id": "i18n-message-de-guide-navigation-menu-events-description",
@@ -125625,7 +125643,7 @@
     "_id": "i18n-message-de-notification-kind-contact-chat-requested-message",
     "key": "notification.kind.contact-chat-requested.message",
     "lang": "de",
-    "value": "Sie haben eine Anfrage für einen Direktchat erhalten. Öffnen Sie Kontakte, um zu antworten."
+    "value": "Du hast eine Anfrage für einen Direktchat erhalten."
   },
   {
     "_id": "i18n-message-de-notification-kind-contact-chat-requested-title",
@@ -153210,6 +153228,24 @@
     "value": "¿Salir del chat?"
   },
   {
+    "_id": "i18n-message-es-confirmation-leave-event-chat",
+    "key": "confirmation.leave.event.chat",
+    "lang": "es",
+    "value": "¿Salir del evento y de su chat?"
+  },
+  {
+    "_id": "i18n-message-es-confirmation-leave-subevent-chat",
+    "key": "confirmation.leave.subEvent.chat",
+    "lang": "es",
+    "value": "¿Salir del subevento y de su chat?"
+  },
+  {
+    "_id": "i18n-message-es-confirmation-leave-group-chat",
+    "key": "confirmation.leave.group.chat",
+    "lang": "es",
+    "value": "¿Salir del grupo y de su chat?"
+  },
+  {
     "_id": "i18n-message-es-confirmation-leave-event",
     "key": "confirmation.leave.event",
     "lang": "es",
@@ -153399,7 +153435,7 @@
     "_id": "i18n-message-es-contact-chat-approve-message",
     "key": "contact.chat.approve.message",
     "lang": "es",
-    "value": "¿Permitir chat directo con esta persona? Se agregarán a sus contactos."
+    "value": "Podrán enviarse mensajes. Sus contactos no cambiarán."
   },
   {
     "_id": "i18n-message-es-contact-chat-approve-question",
@@ -162231,7 +162267,7 @@
     "_id": "i18n-message-es-guide-chats-primary-trigger-description",
     "key": "guide.chats.primary.trigger.description",
     "lang": "es",
-    "value": "alternar entre calificaciones, conversaciones y eventos. Las insignias muestran elementos coincidentes y al elegir una sección se cambia la lista a continuación."
+    "value": "Cambia entre las listas disponibles. Los indicadores muestran el recuento de cada lista."
   },
   {
     "_id": "i18n-message-es-guide-chats-primary-trigger-label",
@@ -166041,7 +166077,7 @@
     "_id": "i18n-message-es-guide-contacts-contact-list-description",
     "key": "guide.contacts.contact-list.description",
     "lang": "es",
-    "value": "Explora las personas guardadas y abre la que necesitas. Los filtros de búsqueda y grupo lo ayudan a encontrar un contacto sin cambiar sus detalles almacenados."
+    "value": "Busca tus contactos por nombre. Si eliminas un contacto, tus chats se conservan."
   },
   {
     "_id": "i18n-message-es-guide-contacts-contact-list-label",
@@ -166060,18 +166096,6 @@
     "key": "guide.contacts.contact.search.label",
     "lang": "es",
     "value": "Buscar contactos"
-  },
-  {
-    "_id": "i18n-message-es-guide-contacts-contacts-buckets-trigger-description",
-    "key": "guide.contacts.contacts.buckets.trigger.description",
-    "lang": "es",
-    "value": "Elija un grupo para mostrar un conjunto específico de contactos. Al cambiar de grupo se cambia la lista, mientras que el término de búsqueda puede limitar aún más el número de personas visibles."
-  },
-  {
-    "_id": "i18n-message-es-guide-contacts-contacts-buckets-trigger-label",
-    "key": "guide.contacts.contacts.buckets.trigger.label",
-    "lang": "es",
-    "value": "Grupos de contacto"
   },
   {
     "_id": "i18n-message-es-guide-contacts-contacts-list-description",
@@ -172497,7 +172521,7 @@
     "_id": "i18n-message-es-guide-navigation-menu-chat-description",
     "key": "guide.navigation.menu.chat.description",
     "lang": "es",
-    "value": "Abre conversaciones para eventos, grupos, contactos y soporte. Utilice filtros de contexto para encontrar la conversación correcta antes de enviar un mensaje."
+    "value": "Abre Chats para leer mensajes y gestionar solicitudes de chat."
   },
   {
     "_id": "i18n-message-es-guide-navigation-menu-chat-label",
@@ -172521,13 +172545,13 @@
     "_id": "i18n-message-es-guide-navigation-menu-contacts-description",
     "key": "guide.navigation.menu.contacts.description",
     "lang": "es",
-    "value": "Revisar contactos y solicitudes entrantes. La insignia resalta las solicitudes pendientes, por lo que puede diferir del número total de contactos guardados."
+    "value": "Abre tus contactos guardados. Las solicitudes de chat están en Chats."
   },
   {
     "_id": "i18n-message-es-guide-navigation-menu-contacts-label",
     "key": "guide.navigation.menu.contacts.label",
     "lang": "es",
-    "value": "Personas y solicitudes de contacto"
+    "value": "Contactos"
   },
   {
     "_id": "i18n-message-es-guide-navigation-menu-events-description",
@@ -179907,7 +179931,7 @@
     "_id": "i18n-message-es-notification-kind-contact-chat-requested-message",
     "key": "notification.kind.contact-chat-requested.message",
     "lang": "es",
-    "value": "Recibiste una solicitud de chat directo. Abra Contactos para responder."
+    "value": "Has recibido una solicitud de chat directo."
   },
   {
     "_id": "i18n-message-es-notification-kind-contact-chat-requested-title",
@@ -220191,7 +220215,7 @@
     "_id": "i18n-message-de-guide-dating-lite-chat-description",
     "key": "guide.dating.lite.chat.description",
     "lang": "de",
-    "value": "Hier öffnest du deine Event-Chats. Die Zahl zeigt die Aktivität in diesen Chats an."
+    "value": "Öffne Chats und Chatanfragen. Die Zahl zeigt ungelesene Nachrichten an."
   },
   {
     "_id": "i18n-message-de-guide-dating-lite-chat-label",
@@ -220203,19 +220227,19 @@
     "_id": "i18n-message-de-guide-dating-lite-conversations-description",
     "key": "guide.dating.lite.conversations.description",
     "lang": "de",
-    "value": "Wähle ein Event aus, um Nachrichten zu lesen und zu antworten."
+    "value": "Öffne einen Chat, um Nachrichten zu lesen und zu beantworten. Mit dem Filter kannst du die Liste eingrenzen."
   },
   {
     "_id": "i18n-message-de-guide-dating-lite-conversations-label",
     "key": "guide.dating.lite.conversations.label",
     "lang": "de",
-    "value": "Event-Chats"
+    "value": "Chats"
   },
   {
     "_id": "i18n-message-de-guide-dating-lite-home-description",
     "key": "guide.dating.lite.home.description",
     "lang": "de",
-    "value": "Filtere die angezeigten Profile oder öffne deine Event-Chats."
+    "value": "Filtere Profile, sieh dir Bewertungen an oder öffne deine Chats."
   },
   {
     "_id": "i18n-message-de-guide-dating-lite-home-label",
@@ -220269,7 +220293,7 @@
     "_id": "i18n-message-en-guide-dating-lite-chat-description",
     "key": "guide.dating.lite.chat.description",
     "lang": "en",
-    "value": "Open your event conversations. The badge shows activity in those chats."
+    "value": "Open conversations and chat requests. The badge shows unread messages."
   },
   {
     "_id": "i18n-message-en-guide-dating-lite-chat-label",
@@ -220281,19 +220305,19 @@
     "_id": "i18n-message-en-guide-dating-lite-conversations-description",
     "key": "guide.dating.lite.conversations.description",
     "lang": "en",
-    "value": "Choose an event to read its messages and reply."
+    "value": "Open a conversation to read and reply. Use the filter to narrow the list."
   },
   {
     "_id": "i18n-message-en-guide-dating-lite-conversations-label",
     "key": "guide.dating.lite.conversations.label",
     "lang": "en",
-    "value": "Event chats"
+    "value": "Chats"
   },
   {
     "_id": "i18n-message-en-guide-dating-lite-home-description",
     "key": "guide.dating.lite.home.description",
     "lang": "en",
-    "value": "Filter the profiles you see or open your event chats."
+    "value": "Filter profiles, review ratings or open your chats."
   },
   {
     "_id": "i18n-message-en-guide-dating-lite-home-label",
@@ -220347,7 +220371,7 @@
     "_id": "i18n-message-es-guide-dating-lite-chat-description",
     "key": "guide.dating.lite.chat.description",
     "lang": "es",
-    "value": "Abre tus conversaciones de eventos. El indicador muestra la actividad de estos chats."
+    "value": "Abre las conversaciones y solicitudes de chat. El contador indica los mensajes sin leer."
   },
   {
     "_id": "i18n-message-es-guide-dating-lite-chat-label",
@@ -220359,19 +220383,19 @@
     "_id": "i18n-message-es-guide-dating-lite-conversations-description",
     "key": "guide.dating.lite.conversations.description",
     "lang": "es",
-    "value": "Elige un evento para leer sus mensajes y responder."
+    "value": "Abre un chat para leer y responder. Usa el filtro para acotar la lista."
   },
   {
     "_id": "i18n-message-es-guide-dating-lite-conversations-label",
     "key": "guide.dating.lite.conversations.label",
     "lang": "es",
-    "value": "Chats de eventos"
+    "value": "Chats"
   },
   {
     "_id": "i18n-message-es-guide-dating-lite-home-description",
     "key": "guide.dating.lite.home.description",
     "lang": "es",
-    "value": "Filtra los perfiles que ves o abre tus chats de eventos."
+    "value": "Filtra perfiles, revisa valoraciones o abre tus chats."
   },
   {
     "_id": "i18n-message-es-guide-dating-lite-home-label",
@@ -220425,7 +220449,7 @@
     "_id": "i18n-message-hu-guide-dating-lite-chat-description",
     "key": "guide.dating.lite.chat.description",
     "lang": "hu",
-    "value": "Itt nyithatod meg az eseménybeszélgetéseket. A jelvény az ezekhez tartozó aktivitást mutatja."
+    "value": "Itt találod a beszélgetéseket és a chatkérelmeket. A jelvény az olvasatlan üzenetek számát mutatja."
   },
   {
     "_id": "i18n-message-hu-guide-dating-lite-chat-label",
@@ -220437,19 +220461,19 @@
     "_id": "i18n-message-hu-guide-dating-lite-conversations-description",
     "key": "guide.dating.lite.conversations.description",
     "lang": "hu",
-    "value": "Válassz egy eseményt az üzenetek elolvasásához és a válaszadáshoz."
+    "value": "Nyisd meg a beszélgetést az olvasáshoz és a válaszadáshoz. A szűrővel szűkítheted a listát."
   },
   {
     "_id": "i18n-message-hu-guide-dating-lite-conversations-label",
     "key": "guide.dating.lite.conversations.label",
     "lang": "hu",
-    "value": "Eseménybeszélgetések"
+    "value": "Beszélgetések"
   },
   {
     "_id": "i18n-message-hu-guide-dating-lite-home-description",
     "key": "guide.dating.lite.home.description",
     "lang": "hu",
-    "value": "Szűrd a megjelenő profilokat, vagy nyisd meg az eseményekhez tartozó beszélgetéseket."
+    "value": "Szűrd a profilokat, nézd meg az értékeléseket vagy nyisd meg a beszélgetéseidet."
   },
   {
     "_id": "i18n-message-hu-guide-dating-lite-home-label",
@@ -220726,5 +220750,893 @@
     "key": "payment.registration.hold.simulated",
     "lang": "hu",
     "value": "Tesztzárolás és azonnali feloldás {amount} összegben. Valódi pénzmozgás nincs."
+  },
+  {
+    "_id": "i18n-message-de-profile-mode-standard",
+    "key": "profile.mode.standard",
+    "lang": "de",
+    "value": "Standard"
+  },
+  {
+    "_id": "i18n-message-de-profile-type-select-aria",
+    "key": "profile.type.select.aria",
+    "lang": "de",
+    "value": "Profiltyp auswählen"
+  },
+  {
+    "_id": "i18n-message-en-profile-mode-standard",
+    "key": "profile.mode.standard",
+    "lang": "en",
+    "value": "Standard"
+  },
+  {
+    "_id": "i18n-message-en-profile-type-select-aria",
+    "key": "profile.type.select.aria",
+    "lang": "en",
+    "value": "Choose profile type"
+  },
+  {
+    "_id": "i18n-message-es-profile-mode-standard",
+    "key": "profile.mode.standard",
+    "lang": "es",
+    "value": "Estándar"
+  },
+  {
+    "_id": "i18n-message-es-profile-type-select-aria",
+    "key": "profile.type.select.aria",
+    "lang": "es",
+    "value": "Elegir tipo de perfil"
+  },
+  {
+    "_id": "i18n-message-hu-profile-mode-standard",
+    "key": "profile.mode.standard",
+    "lang": "hu",
+    "value": "Standard"
+  },
+  {
+    "_id": "i18n-message-hu-profile-type-select-aria",
+    "key": "profile.type.select.aria",
+    "lang": "hu",
+    "value": "Profiltípus kiválasztása"
+  },
+  {
+    "_id": "i18n-message-de-chat-request",
+    "key": "chat.request",
+    "lang": "de",
+    "value": "Chat anfragen"
+  },
+  {
+    "_id": "i18n-message-de-chat-request-question",
+    "key": "chat.request.question",
+    "lang": "de",
+    "value": "Chatanfrage senden?"
+  },
+  {
+    "_id": "i18n-message-en-chat-request",
+    "key": "chat.request",
+    "lang": "en",
+    "value": "Request chat"
+  },
+  {
+    "_id": "i18n-message-en-chat-request-question",
+    "key": "chat.request.question",
+    "lang": "en",
+    "value": "Send a chat request?"
+  },
+  {
+    "_id": "i18n-message-es-chat-request",
+    "key": "chat.request",
+    "lang": "es",
+    "value": "Solicitar chat"
+  },
+  {
+    "_id": "i18n-message-es-chat-request-question",
+    "key": "chat.request.question",
+    "lang": "es",
+    "value": "¿Enviar una solicitud de chat?"
+  },
+  {
+    "_id": "i18n-message-hu-chat-request",
+    "key": "chat.request",
+    "lang": "hu",
+    "value": "Chat kérése"
+  },
+  {
+    "_id": "i18n-message-hu-chat-request-question",
+    "key": "chat.request.question",
+    "lang": "hu",
+    "value": "Elküldöd a chatkérelmet?"
+  },
+  {
+    "_id": "i18n-message-de-chat-request-message",
+    "key": "chat.request.message",
+    "lang": "de",
+    "value": "Nachricht (optional)"
+  },
+  {
+    "_id": "i18n-message-en-chat-request-message",
+    "key": "chat.request.message",
+    "lang": "en",
+    "value": "Message (optional)"
+  },
+  {
+    "_id": "i18n-message-es-chat-request-message",
+    "key": "chat.request.message",
+    "lang": "es",
+    "value": "Mensaje (opcional)"
+  },
+  {
+    "_id": "i18n-message-hu-chat-request-message",
+    "key": "chat.request.message",
+    "lang": "hu",
+    "value": "Üzenet (nem kötelező)"
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-blocked",
+    "key": "contact.chat.blocked",
+    "lang": "en",
+    "value": "Blocked"
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-blocked-empty",
+    "key": "contact.chat.blocked.empty",
+    "lang": "en",
+    "value": "No blocked people"
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-unblock",
+    "key": "contact.chat.unblock",
+    "lang": "en",
+    "value": "Unblock"
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-blocked",
+    "key": "contact.chat.blocked",
+    "lang": "hu",
+    "value": "Letiltottak"
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-blocked-empty",
+    "key": "contact.chat.blocked.empty",
+    "lang": "hu",
+    "value": "Senkit sem tiltottál le."
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-unblock",
+    "key": "contact.chat.unblock",
+    "lang": "hu",
+    "value": "Tiltás feloldása"
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-blocked",
+    "key": "contact.chat.blocked",
+    "lang": "de",
+    "value": "Blockiert"
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-blocked-empty",
+    "key": "contact.chat.blocked.empty",
+    "lang": "de",
+    "value": "Keine blockierten Personen"
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-unblock",
+    "key": "contact.chat.unblock",
+    "lang": "de",
+    "value": "Blockierung aufheben"
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-blocked",
+    "key": "contact.chat.blocked",
+    "lang": "es",
+    "value": "Bloqueados"
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-blocked-empty",
+    "key": "contact.chat.blocked.empty",
+    "lang": "es",
+    "value": "No hay personas bloqueadas"
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-unblock",
+    "key": "contact.chat.unblock",
+    "lang": "es",
+    "value": "Desbloquear"
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-block",
+    "key": "contact.chat.block",
+    "lang": "en",
+    "value": "Block"
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-block-inviter-message",
+    "key": "contact.chat.block.inviter.message",
+    "lang": "en",
+    "value": "Block the person who invited you? You will no longer see each other’s profiles or be able to contact each other directly. You will both stay in this group and see each other’s messages."
+  },
+  {
+    "_id": "i18n-message-en-contact-chat-block-message",
+    "key": "contact.chat.block.message",
+    "lang": "en",
+    "value": "You will leave this chat. You will no longer see each other’s profiles or be able to contact each other. The other person can still read past messages without your name or photo."
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-block",
+    "key": "contact.chat.block",
+    "lang": "hu",
+    "value": "Letiltás"
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-block-inviter-message",
+    "key": "contact.chat.block.inviter.message",
+    "lang": "hu",
+    "value": "Letiltod azt, aki meghívott? Ezután nem látjátok egymás profilját, és nem tudtok közvetlenül írni egymásnak. Mindketten a csoportban maradtok, és látjátok egymás üzeneteit."
+  },
+  {
+    "_id": "i18n-message-hu-contact-chat-block-message",
+    "key": "contact.chat.block.message",
+    "lang": "hu",
+    "value": "Kilépsz a beszélgetésből. Nem látjátok egymás profilját, és nem tudtok kapcsolatba lépni egymással. A másik fél a neved és a képed nélkül továbbra is olvashatja a korábbi üzeneteket."
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-block",
+    "key": "contact.chat.block",
+    "lang": "de",
+    "value": "Blockieren"
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-block-inviter-message",
+    "key": "contact.chat.block.inviter.message",
+    "lang": "de",
+    "value": "Die Person blockieren, die dich eingeladen hat? Ihr könnt eure Profile dann nicht mehr sehen und euch nicht mehr direkt schreiben. Ihr bleibt beide in der Gruppe und seht weiterhin die Nachrichten des anderen."
+  },
+  {
+    "_id": "i18n-message-de-contact-chat-block-message",
+    "key": "contact.chat.block.message",
+    "lang": "de",
+    "value": "Du verlässt diesen Chat. Ihr könnt eure Profile nicht mehr sehen und einander nicht mehr kontaktieren. Die andere Person kann frühere Nachrichten weiterhin ohne deinen Namen oder dein Foto lesen."
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-block",
+    "key": "contact.chat.block",
+    "lang": "es",
+    "value": "Bloquear"
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-block-inviter-message",
+    "key": "contact.chat.block.inviter.message",
+    "lang": "es",
+    "value": "¿Bloquear a la persona que te invitó? Ya no podrán ver el perfil del otro ni enviarse mensajes directos. Ambos seguirán en el grupo y podrán leer los mensajes del otro."
+  },
+  {
+    "_id": "i18n-message-es-contact-chat-block-message",
+    "key": "contact.chat.block.message",
+    "lang": "es",
+    "value": "Saldrás del chat. Ya no podrán ver el perfil del otro ni ponerse en contacto. La otra persona podrá seguir leyendo los mensajes anteriores sin tu nombre ni tu foto."
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-blocked-description",
+    "key": "guide.chats.blocked.description",
+    "lang": "de",
+    "value": "Hier siehst du, wen du blockiert hast. Im Zeilenmenü kannst du die Blockierung aufheben."
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-blocked-label",
+    "key": "guide.chats.blocked.label",
+    "lang": "de",
+    "value": "Blockierte Personen"
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-request-actions-description",
+    "key": "guide.chats.request.actions.description",
+    "lang": "de",
+    "value": "Über die drei Punkte in einer Zeile kannst du die Anfrage annehmen oder ablehnen."
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-request-actions-label",
+    "key": "guide.chats.request.actions.label",
+    "lang": "de",
+    "value": "Annehmen oder ablehnen"
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-requests-description",
+    "key": "guide.chats.requests.description",
+    "lang": "de",
+    "value": "Öffne die Anfragen. Über die drei Punkte neben einer Anfrage kannst du sie annehmen oder ablehnen. Angenommene Chats erscheinen in deiner Liste."
+  },
+  {
+    "_id": "i18n-message-de-guide-chats-requests-label",
+    "key": "guide.chats.requests.label",
+    "lang": "de",
+    "value": "Chatanfragen"
+  },
+  {
+    "_id": "i18n-message-de-guide-profile-view-report-description",
+    "key": "guide.profile.view.report.description",
+    "lang": "de",
+    "value": "Wähle das Schild, um das Profil der Administration zu melden. Wähle einen Grund und beschreibe den Vorfall."
+  },
+  {
+    "_id": "i18n-message-de-guide-profile-view-report-label",
+    "key": "guide.profile.view.report.label",
+    "lang": "de",
+    "value": "Profil melden"
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-blocked-description",
+    "key": "guide.chats.blocked.description",
+    "lang": "en",
+    "value": "Review the people you blocked. Use the row menu to unblock someone."
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-blocked-label",
+    "key": "guide.chats.blocked.label",
+    "lang": "en",
+    "value": "Blocked people"
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-request-actions-description",
+    "key": "guide.chats.request.actions.description",
+    "lang": "en",
+    "value": "Use the three dots on a row to accept or reject that request."
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-request-actions-label",
+    "key": "guide.chats.request.actions.label",
+    "lang": "en",
+    "value": "Accept or reject"
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-requests-description",
+    "key": "guide.chats.requests.description",
+    "lang": "en",
+    "value": "Open Requests. Use the three dots beside a request to accept or reject it. Accepted chats appear in your list."
+  },
+  {
+    "_id": "i18n-message-en-guide-chats-requests-label",
+    "key": "guide.chats.requests.label",
+    "lang": "en",
+    "value": "Chat requests"
+  },
+  {
+    "_id": "i18n-message-en-guide-profile-view-report-description",
+    "key": "guide.profile.view.report.description",
+    "lang": "en",
+    "value": "Select the shield to send a report to the administrators. Choose a reason and describe what happened."
+  },
+  {
+    "_id": "i18n-message-en-guide-profile-view-report-label",
+    "key": "guide.profile.view.report.label",
+    "lang": "en",
+    "value": "Report a profile"
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-blocked-description",
+    "key": "guide.chats.blocked.description",
+    "lang": "es",
+    "value": "Aquí puedes ver a quién has bloqueado. Usa el menú de la fila para desbloquear a alguien."
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-blocked-label",
+    "key": "guide.chats.blocked.label",
+    "lang": "es",
+    "value": "Personas bloqueadas"
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-request-actions-description",
+    "key": "guide.chats.request.actions.description",
+    "lang": "es",
+    "value": "Usa los tres puntos de la fila para aceptar o rechazar la solicitud."
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-request-actions-label",
+    "key": "guide.chats.request.actions.label",
+    "lang": "es",
+    "value": "Aceptar o rechazar"
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-requests-description",
+    "key": "guide.chats.requests.description",
+    "lang": "es",
+    "value": "Abre las solicitudes. Usa los tres puntos de cada fila para aceptar o rechazar una solicitud. Los chats aceptados aparecen en tu lista."
+  },
+  {
+    "_id": "i18n-message-es-guide-chats-requests-label",
+    "key": "guide.chats.requests.label",
+    "lang": "es",
+    "value": "Solicitudes de chat"
+  },
+  {
+    "_id": "i18n-message-es-guide-profile-view-report-description",
+    "key": "guide.profile.view.report.description",
+    "lang": "es",
+    "value": "Pulsa el escudo para enviar una denuncia al equipo de administración. Elige un motivo y describe lo ocurrido."
+  },
+  {
+    "_id": "i18n-message-es-guide-profile-view-report-label",
+    "key": "guide.profile.view.report.label",
+    "lang": "es",
+    "value": "Denunciar un perfil"
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-blocked-description",
+    "key": "guide.chats.blocked.description",
+    "lang": "hu",
+    "value": "Itt látod, kiket tiltottál le. A sor menüjében feloldhatod a tiltást."
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-blocked-label",
+    "key": "guide.chats.blocked.label",
+    "lang": "hu",
+    "value": "Letiltott személyek"
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-request-actions-description",
+    "key": "guide.chats.request.actions.description",
+    "lang": "hu",
+    "value": "A sor végén a három pontra koppintva elfogadhatod vagy elutasíthatod a kérelmet."
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-request-actions-label",
+    "key": "guide.chats.request.actions.label",
+    "lang": "hu",
+    "value": "Elfogadás vagy elutasítás"
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-requests-description",
+    "key": "guide.chats.requests.description",
+    "lang": "hu",
+    "value": "Nyisd meg a Kérelmeket. A sor végén a három pontra koppintva elfogadhatod vagy elutasíthatod a kérelmet. Elfogadás után a beszélgetés megjelenik a listában."
+  },
+  {
+    "_id": "i18n-message-hu-guide-chats-requests-label",
+    "key": "guide.chats.requests.label",
+    "lang": "hu",
+    "value": "Csevegési kérelmek"
+  },
+  {
+    "_id": "i18n-message-hu-guide-profile-view-report-description",
+    "key": "guide.profile.view.report.description",
+    "lang": "hu",
+    "value": "A pajzsra koppintva jelentést küldhetsz az adminisztrátoroknak. Válassz indokot, majd írd le, mi történt."
+  },
+  {
+    "_id": "i18n-message-hu-guide-profile-view-report-label",
+    "key": "guide.profile.view.report.label",
+    "lang": "hu",
+    "value": "Profil jelentése"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-button",
+    "key": "game.settings.button",
+    "lang": "de",
+    "value": "Spiel"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-failed",
+    "key": "game.settings.failed",
+    "lang": "de",
+    "value": "Die Einstellungen konnten nicht gespeichert werden. Versuche es erneut."
+  },
+  {
+    "_id": "i18n-message-de-game-settings-met",
+    "key": "game.settings.met",
+    "lang": "de",
+    "value": "Wiedersehen"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-newcontacts",
+    "key": "game.settings.newContacts",
+    "lang": "de",
+    "value": "Neue Leute treffen"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-off",
+    "key": "game.settings.off",
+    "lang": "de",
+    "value": "Das Spiel ist aus"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-resume",
+    "key": "game.settings.resume",
+    "lang": "de",
+    "value": "Aktiviere „Neue Leute treffen“ in den Spieleinstellungen, um neue Karten zu sehen und Personen zu bewerten."
+  },
+  {
+    "_id": "i18n-message-de-game-settings-title",
+    "key": "game.settings.title",
+    "lang": "de",
+    "value": "Spieleinstellungen"
+  },
+  {
+    "_id": "i18n-message-de-guide-home-game-home-game-description",
+    "key": "guide.home.game.home-game.description",
+    "lang": "de",
+    "value": "Wähle neue Leute, frühere Bekanntschaften oder beides. Für ein Wiedersehen kannst du die Auswahl auf Personen beschränken, die du erst einmal getroffen hast. Schalte beide Gruppenoptionen aus, um das Spiel zu pausieren."
+  },
+  {
+    "_id": "i18n-message-de-guide-home-game-home-game-label",
+    "key": "guide.home.game.home-game.label",
+    "lang": "de",
+    "value": "Spieleinstellungen"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-button",
+    "key": "game.settings.button",
+    "lang": "en",
+    "value": "Game"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-failed",
+    "key": "game.settings.failed",
+    "lang": "en",
+    "value": "Could not save your choices. Please try again."
+  },
+  {
+    "_id": "i18n-message-en-game-settings-met",
+    "key": "game.settings.met",
+    "lang": "en",
+    "value": "Meet again"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-newcontacts",
+    "key": "game.settings.newContacts",
+    "lang": "en",
+    "value": "Meet new people"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-off",
+    "key": "game.settings.off",
+    "lang": "en",
+    "value": "Game is off"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-resume",
+    "key": "game.settings.resume",
+    "lang": "en",
+    "value": "Open Game and turn on Meet new people to see new cards and rate people."
+  },
+  {
+    "_id": "i18n-message-en-game-settings-title",
+    "key": "game.settings.title",
+    "lang": "en",
+    "value": "Game settings"
+  },
+  {
+    "_id": "i18n-message-en-guide-home-game-home-game-description",
+    "key": "guide.home.game.home-game.description",
+    "lang": "en",
+    "value": "Choose new people, people you’ve met, or both. For repeat meetings, you can limit the group to people you’ve met only once. Turn both group options off to pause the game."
+  },
+  {
+    "_id": "i18n-message-en-guide-home-game-home-game-label",
+    "key": "guide.home.game.home-game.label",
+    "lang": "en",
+    "value": "Game settings"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-button",
+    "key": "game.settings.button",
+    "lang": "es",
+    "value": "Juego"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-failed",
+    "key": "game.settings.failed",
+    "lang": "es",
+    "value": "No se pudieron guardar los ajustes. Inténtalo de nuevo."
+  },
+  {
+    "_id": "i18n-message-es-game-settings-met",
+    "key": "game.settings.met",
+    "lang": "es",
+    "value": "Volver a vernos"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-newcontacts",
+    "key": "game.settings.newContacts",
+    "lang": "es",
+    "value": "Conocer gente nueva"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-off",
+    "key": "game.settings.off",
+    "lang": "es",
+    "value": "El juego está desactivado"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-resume",
+    "key": "game.settings.resume",
+    "lang": "es",
+    "value": "Activa Conocer gente nueva en los ajustes del juego para ver tarjetas nuevas y valorar perfiles."
+  },
+  {
+    "_id": "i18n-message-es-game-settings-title",
+    "key": "game.settings.title",
+    "lang": "es",
+    "value": "Ajustes del juego"
+  },
+  {
+    "_id": "i18n-message-es-guide-home-game-home-game-description",
+    "key": "guide.home.game.home-game.description",
+    "lang": "es",
+    "value": "Elige gente nueva, personas que ya conoces o ambas opciones. Puedes limitar los reencuentros a personas que solo has visto una vez. Desactiva las dos opciones de grupo para pausar el juego."
+  },
+  {
+    "_id": "i18n-message-es-guide-home-game-home-game-label",
+    "key": "guide.home.game.home-game.label",
+    "lang": "es",
+    "value": "Ajustes del juego"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-button",
+    "key": "game.settings.button",
+    "lang": "hu",
+    "value": "Játék"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-failed",
+    "key": "game.settings.failed",
+    "lang": "hu",
+    "value": "Nem sikerült menteni a beállításokat. Próbáld újra."
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-met",
+    "key": "game.settings.met",
+    "lang": "hu",
+    "value": "Újra találkoznék"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-newcontacts",
+    "key": "game.settings.newContacts",
+    "lang": "hu",
+    "value": "Új emberekkel"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-off",
+    "key": "game.settings.off",
+    "lang": "hu",
+    "value": "A játék ki van kapcsolva"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-resume",
+    "key": "game.settings.resume",
+    "lang": "hu",
+    "value": "Az új kártyákhoz és az értékeléshez kapcsold be az „Új emberekkel” opciót a Játék beállításaiban."
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-title",
+    "key": "game.settings.title",
+    "lang": "hu",
+    "value": "Játékbeállítások"
+  },
+  {
+    "_id": "i18n-message-hu-guide-home-game-home-game-description",
+    "key": "guide.home.game.home-game.description",
+    "lang": "hu",
+    "value": "Találkozhatsz új emberekkel, korábbi résztvevőkkel vagy mindkét körrel. Az újratalálkozást azokra szűkítheted, akikkel eddig csak egyszer találkoztál. A játék szüneteltetéséhez kapcsold ki mindkét csoportot."
+  },
+  {
+    "_id": "i18n-message-hu-guide-home-game-home-game-label",
+    "key": "guide.home.game.home-game.label",
+    "lang": "hu",
+    "value": "Játékbeállítások"
+  },
+  {
+    "_id": "i18n-message-de-admin-jobs-rule-event-met-groups",
+    "key": "admin.jobs.rule.event.met.groups",
+    "lang": "de",
+    "value": "Wiedersehen"
+  },
+  {
+    "_id": "i18n-message-de-admin-jobs-rule-event-met-groups-description",
+    "key": "admin.jobs.rule.event.met.groups.description",
+    "lang": "de",
+    "value": "Bildet wöchentliche Gruppen anhand der Bewertungen von Personen, die sich bereits getroffen haben."
+  },
+  {
+    "_id": "i18n-message-de-admin-params-field-jobs-process-randomgroups-excludeaftersecondmeeting",
+    "key": "admin.params.field.jobs.process.randomGroups.excludeAfterSecondMeeting",
+    "lang": "de",
+    "value": "Nach zwei Treffen ausschließen"
+  },
+  {
+    "_id": "i18n-message-de-admin-params-field-jobs-process-randomgroups-requiregenderbalance",
+    "key": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+    "lang": "de",
+    "value": "Ausgeglichenes Geschlechterverhältnis"
+  },
+  {
+    "_id": "i18n-message-en-admin-jobs-rule-event-met-groups",
+    "key": "admin.jobs.rule.event.met.groups",
+    "lang": "en",
+    "value": "Meet again"
+  },
+  {
+    "_id": "i18n-message-en-admin-jobs-rule-event-met-groups-description",
+    "key": "admin.jobs.rule.event.met.groups.description",
+    "lang": "en",
+    "value": "Form weekly groups from ratings of people who have already met."
+  },
+  {
+    "_id": "i18n-message-en-admin-params-field-jobs-process-randomgroups-excludeaftersecondmeeting",
+    "key": "admin.params.field.jobs.process.randomGroups.excludeAfterSecondMeeting",
+    "lang": "en",
+    "value": "Exclude after two meetings"
+  },
+  {
+    "_id": "i18n-message-en-admin-params-field-jobs-process-randomgroups-requiregenderbalance",
+    "key": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+    "lang": "en",
+    "value": "Require gender balance"
+  },
+  {
+    "_id": "i18n-message-es-admin-jobs-rule-event-met-groups",
+    "key": "admin.jobs.rule.event.met.groups",
+    "lang": "es",
+    "value": "Volver a quedar"
+  },
+  {
+    "_id": "i18n-message-es-admin-jobs-rule-event-met-groups-description",
+    "key": "admin.jobs.rule.event.met.groups.description",
+    "lang": "es",
+    "value": "Forma grupos semanales a partir de las valoraciones de personas que ya se conocen."
+  },
+  {
+    "_id": "i18n-message-es-admin-params-field-jobs-process-randomgroups-excludeaftersecondmeeting",
+    "key": "admin.params.field.jobs.process.randomGroups.excludeAfterSecondMeeting",
+    "lang": "es",
+    "value": "Excluir después de dos encuentros"
+  },
+  {
+    "_id": "i18n-message-es-admin-params-field-jobs-process-randomgroups-requiregenderbalance",
+    "key": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+    "lang": "es",
+    "value": "Exigir equilibrio de género"
+  },
+  {
+    "_id": "i18n-message-hu-admin-jobs-rule-event-met-groups",
+    "key": "admin.jobs.rule.event.met.groups",
+    "lang": "hu",
+    "value": "Újabb találkozás"
+  },
+  {
+    "_id": "i18n-message-hu-admin-jobs-rule-event-met-groups-description",
+    "key": "admin.jobs.rule.event.met.groups.description",
+    "lang": "hu",
+    "value": "Heti csoportok létrehozása a már találkozott résztvevők értékelései alapján."
+  },
+  {
+    "_id": "i18n-message-hu-admin-params-field-jobs-process-randomgroups-excludeaftersecondmeeting",
+    "key": "admin.params.field.jobs.process.randomGroups.excludeAfterSecondMeeting",
+    "lang": "hu",
+    "value": "Kizárás két találkozás után"
+  },
+  {
+    "_id": "i18n-message-hu-admin-params-field-jobs-process-randomgroups-requiregenderbalance",
+    "key": "admin.params.field.jobs.process.randomGroups.requireGenderBalance",
+    "lang": "hu",
+    "value": "Kiegyensúlyozott nemi arány"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-excludeaftersecondmeeting",
+    "key": "game.settings.excludeAfterSecondMeeting",
+    "lang": "de",
+    "value": "Nur ein Wiedersehen"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-hint",
+    "key": "game.settings.hint",
+    "lang": "de",
+    "value": "Schalte beide Optionen aus, um das Spiel und die Bewertungen zu pausieren."
+  },
+  {
+    "_id": "i18n-message-de-game-settings-weekly",
+    "key": "game.settings.weekly",
+    "lang": "de",
+    "value": "Wöchentliche Gruppen"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-excludeaftersecondmeeting",
+    "key": "game.settings.excludeAfterSecondMeeting",
+    "lang": "en",
+    "value": "Only met once"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-hint",
+    "key": "game.settings.hint",
+    "lang": "en",
+    "value": "Turn both options off to pause the game and ratings."
+  },
+  {
+    "_id": "i18n-message-en-game-settings-weekly",
+    "key": "game.settings.weekly",
+    "lang": "en",
+    "value": "Weekly groups"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-excludeaftersecondmeeting",
+    "key": "game.settings.excludeAfterSecondMeeting",
+    "lang": "es",
+    "value": "Solo tras un encuentro"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-hint",
+    "key": "game.settings.hint",
+    "lang": "es",
+    "value": "Desactiva ambas opciones para pausar el juego y las valoraciones."
+  },
+  {
+    "_id": "i18n-message-es-game-settings-weekly",
+    "key": "game.settings.weekly",
+    "lang": "es",
+    "value": "Grupos semanales"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-excludeaftersecondmeeting",
+    "key": "game.settings.excludeAfterSecondMeeting",
+    "lang": "hu",
+    "value": "Legfeljebb kétszer"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-hint",
+    "key": "game.settings.hint",
+    "lang": "hu",
+    "value": "Ha mindkét lehetőséget kikapcsolod, a játék és az értékelés is szünetel."
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-weekly",
+    "key": "game.settings.weekly",
+    "lang": "hu",
+    "value": "Heti csoportok"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-metonly",
+    "key": "game.settings.metOnly",
+    "lang": "de",
+    "value": "Wiedersehen ist aktiv"
+  },
+  {
+    "_id": "i18n-message-de-game-settings-metonlydescription",
+    "key": "game.settings.metOnlyDescription",
+    "lang": "de",
+    "value": "Du siehst keine neuen Karten, weil „Neue Leute treffen“ aus ist. Mit früheren Bekanntschaften kannst du weiterhin an einem Raum pro Woche teilnehmen. Aktiviere „Neue Leute treffen“ in den Spieleinstellungen für neue Karten und einen zweiten Raum pro Woche."
+  },
+  {
+    "_id": "i18n-message-en-game-settings-metonly",
+    "key": "game.settings.metOnly",
+    "lang": "en",
+    "value": "Meet again is on"
+  },
+  {
+    "_id": "i18n-message-en-game-settings-metonlydescription",
+    "key": "game.settings.metOnlyDescription",
+    "lang": "en",
+    "value": "New cards are paused because Meet new people is off. You can still join up to one room a week with people you’ve met. Turn on Meet new people in Game settings for new cards and a second weekly room."
+  },
+  {
+    "_id": "i18n-message-es-game-settings-metonly",
+    "key": "game.settings.metOnly",
+    "lang": "es",
+    "value": "Volver a vernos está activo"
+  },
+  {
+    "_id": "i18n-message-es-game-settings-metonlydescription",
+    "key": "game.settings.metOnlyDescription",
+    "lang": "es",
+    "value": "No ves tarjetas nuevas porque desactivaste Conocer gente nueva. Aún puedes participar en una sala semanal con personas que ya conoces. Activa Conocer gente nueva en los ajustes del juego para ver tarjetas nuevas y optar a una segunda sala semanal."
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-metonly",
+    "key": "game.settings.metOnly",
+    "lang": "hu",
+    "value": "Az újratalálkozás aktív"
+  },
+  {
+    "_id": "i18n-message-hu-game-settings-metonlydescription",
+    "key": "game.settings.metOnlyDescription",
+    "lang": "hu",
+    "value": "Az „Új emberekkel” opció ki van kapcsolva, ezért nem látsz új kártyákat. Akikkel már találkoztál, azokkal továbbra is heti egy szobába kerülhetsz. Az új kártyákhoz és a második heti szobához kapcsold be az „Új emberekkel” opciót a Játék beállításaiban."
   }
 ]

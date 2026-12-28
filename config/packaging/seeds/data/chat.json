@@ -19,6 +19,15 @@
       "group"
     ]
   ],
+  "channelCounters": {
+    "serviceEvent": "service",
+    "contact": "contacts",
+    "appSupport": "appSupport",
+    "supportCase": "appSupport",
+    "groupSupport": "groupSupport",
+    "case": "cases",
+    "campaign": "campaign"
+  },
   "files": {
     "chats": "chats.json",
     "chatMessages": "chatMessages.json",

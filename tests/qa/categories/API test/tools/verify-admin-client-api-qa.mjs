@@ -23,7 +23,7 @@ try{
  try{r=await fetch('http://localhost/api/admin-client/v1/overview',{headers:{...headers,Authorization:'Bearer '+created.value,'X-MyScoutee-Client-Id':'aaed12c0-c41b-40aa-8efe-3f2e3a8e9e07'}});assert.equal(r.status,401);}finally{const revoked=await fetch('http://localhost/api/integrations/tokens/'+created.token.id,{method:'DELETE',headers:actorHeaders(actors[1])});assert.ok(revoked.ok);}
  const overview=await fetch('http://localhost/api/admin-client/v1/overview',{headers}).then(r=>r.json());
  const query="const s=db.adminStats.findOne({_id:'admin-stats-global'});print(JSON.stringify({genders:Object.fromEntries(Object.entries(s.activeProfileGenders).map(([k,v])=>[k,Number(v)])),daily:s.dailyActivity}));";
- const stored=JSON.parse(execFileSync('docker',['exec','mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','admin-stats-read',query],{encoding:'utf8'}));
+ const stored=JSON.parse(execFileSync('docker',['exec','myscoutee-dev-mongodb','sh','-c','exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"','admin-stats-read',query],{encoding:'utf8'}));
  const count=days=>{let total=0;for(let i=0;i<days;i++){let d=new Date();d.setUTCDate(d.getUTCDate()-i);total+=Number(stored.daily?.[d.toISOString().slice(0,10)]?.registrations||0);}return total;};
  assert.deepEqual(overview.statistics.genders,stored.genders);assert.equal(overview.statistics.registrations7Days,count(7));assert.equal(overview.statistics.registrations30Days,count(30));
  for(const interval of [4,3601])assert.equal((await monitorRequest('/interval',{interval})).status,400);

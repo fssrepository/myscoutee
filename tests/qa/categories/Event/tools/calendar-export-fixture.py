@@ -99,6 +99,6 @@ const current=db.manualQaCheckpointSnapshots.findOne({_id:key});
 print(JSON.stringify({slotControls:current.calendarSlotControls??[]}));
 print(JSON.stringify({controls:current.calendarControls??[],events:db.events.find({sourceId:{$in:(current.calendarControls??[]).map(x=>x.id)}},{sourceId:1,status:1,moderationStatus:1,cancelledAtIso:1,startAtIso:1,endAtIso:1}).toArray()}));
 '''.replace('ACTION', json.dumps(action))
-print(subprocess.check_output(['docker', 'exec', 'mongodb', 'sh', '-c',
+print(subprocess.check_output(['docker', 'exec', 'myscoutee-dev-mongodb', 'sh', '-c',
     'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
     'calendar-export-fixture', script], text=True).strip())

@@ -103,7 +103,7 @@ run_scenario() {
   local scenario="${SCENARIO_DIR}/${job}.js"
   local target_db="${ADMIN_FIXTURE_DB:-demo_db}"
   local mongo_mode="${ADMIN_FIXTURE_MONGO_MODE:-auto}"
-  local mongo_container="${ADMIN_FIXTURE_MONGO_CONTAINER:-mongodb}"
+  local mongo_container="${ADMIN_FIXTURE_MONGO_CONTAINER:-myscoutee-dev-mongodb}"
   local mongo_username="${ADMIN_FIXTURE_MONGO_USERNAME:-${MONGO_APP_USERNAME:-guest}}"
   local mongo_password="${ADMIN_FIXTURE_MONGO_PASSWORD:-${MONGO_APP_PASSWORD:-guest}}"
   local mongo_host="${ADMIN_FIXTURE_MONGO_HOST:-127.0.0.1}"

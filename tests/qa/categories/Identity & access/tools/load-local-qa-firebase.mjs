@@ -11,7 +11,7 @@ const harness = path.join(root, 'server/docker/scripts/manual-qa-checkpoints/man
 const checkpoint = ['operator-domain', 'OPERATOR-FIREBASE-001'];
 const action = process.argv[2] || 'status';
 if (!['load', 'status', 'test-authentication'].includes(action)) throw Error('Use load|status|test-authentication');
-const [container] = JSON.parse(execFileSync('docker', ['inspect', 'myscoutee'], { encoding: 'utf8' }));
+const [container] = JSON.parse(execFileSync('docker', ['inspect', 'myscoutee-dev-server'], { encoding: 'utf8' }));
 const env = Object.fromEntries(container.Config.Env.map(value => {
   const split = value.indexOf('='); return [value.slice(0, split), value.slice(split + 1)];
 }));

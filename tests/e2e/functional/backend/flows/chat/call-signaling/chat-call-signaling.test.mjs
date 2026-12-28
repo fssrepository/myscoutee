@@ -1,3 +1,4 @@
+import { openCallSocket } from './call-socket.mjs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { readFile } from 'node:fs/promises';
@@ -21,25 +22,7 @@ async function actor(userId) {
   const login = await originalFetch(`${base}/api/auth/session/login`, { method: 'POST', headers,
     body: JSON.stringify({ attemptId: `attempt:${crypto.randomUUID()}`, provider: 'demo' }) });
   assert.equal(login.status, 200); assert.equal((await login.json()).accepted, true);
-  const params = new URLSearchParams({ chatId, userId, sessionKind: 'demo', sessionId });
-  const socket = new WebSocket(`wss://localhost/api/activities/chats/ws?${params}`);
-  const messages = [], waiters = [];
-  socket.addEventListener('message', event => {
-    const message = JSON.parse(event.data);
-    const waiter = waiters.find(item => item.predicate(message));
-    if (waiter) { waiters.splice(waiters.indexOf(waiter), 1); clearTimeout(waiter.timer); waiter.resolve(message); }
-    else messages.push(message);
-  });
-  const take = predicate => {
-    const index = messages.findIndex(predicate);
-    if (index >= 0) return Promise.resolve(messages.splice(index, 1)[0]);
-    return new Promise((resolve, reject) => {
-      const waiter = { predicate, resolve, timer: setTimeout(() => { waiters.splice(waiters.indexOf(waiter), 1); reject(new Error('WebSocket event timeout')); }, 12_000) };
-      waiters.push(waiter);
-    });
-  };
-  await new Promise((resolve, reject) => { socket.addEventListener('open', resolve, { once: true }); socket.addEventListener('error', () => reject(new Error('Socket connection failed')), { once: true }); });
-  const send = call => socket.send(JSON.stringify({ type: 'call', call }));
+  const { socket, send, take } = await openCallSocket(base, chatId, headers);
   send({ action: 'configuration' }); const config = await take(m => m.kind === 'configuration');
   assert.equal(config.available, true); assert.match(config.nodes[0].urls[0], /^stun:localhost:3478$/);
   assert.equal(config.nodes.length, 1);

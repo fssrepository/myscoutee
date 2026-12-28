@@ -25,7 +25,7 @@ def request(path, body=None):
         return e.code, None
 
 def mongo(script):
-    return json.loads(subprocess.check_output(['docker', 'exec', 'mongodb', 'sh', '-c',
+    return json.loads(subprocess.check_output(['docker', 'exec', 'myscoutee-dev-mongodb', 'sh', '-c',
         'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" --authenticationDatabase demo_db demo_db --eval "$1"',
         'notification-admin-oracle', script], text=True))
 state = mongo('const s=db.manualQaCheckpointSnapshots.findOne({scenario:"notification-admin"}); print(JSON.stringify({phase:s?.phase,checkpoint:s?.checkpointId}));')
@@ -65,13 +65,13 @@ else:
     item = mongo('const a=db.notificationOutbox.find({"payload.chatId":'+json.dumps(chat)+'}).toArray();print(JSON.stringify({ids:a.map(x=>String(x._id)),enabled:db.notificationRuleConfigs.findOne({ruleKey:"notification-outbox"}).enabled}));')
     if len(item['ids']) != 1 or item['enabled']:
         raise SystemExit('Expected one retained item and the held scheduler rule')
-    records = json.loads(subprocess.check_output(['docker','exec','redis','redis-cli','--json','XRANGE','notification:outbox:wakeups','-','+'],text=True))
+    records = json.loads(subprocess.check_output(['docker','exec','myscoutee-dev-redis','redis-cli','--json','XRANGE','notification:outbox:wakeups','-','+'],text=True))
     owned = []
     for record_id, fields in records:
         payload = dict(zip(fields[::2], fields[1::2]))
         if payload.get('outboxId') == item['ids'][0]:
             owned.append(record_id)
     if owned:
-        subprocess.check_output(['docker','exec','redis','redis-cli','XDEL','notification:outbox:wakeups',*owned],text=True)
+        subprocess.check_output(['docker','exec','myscoutee-dev-redis','redis-cli','XDEL','notification:outbox:wakeups',*owned],text=True)
     print(json.dumps({'action':action,'status':code,'messageId':message['id'],'text':message['text'],
                       'outboxId':item['ids'][0], 'ownedWakeupHintsRemovedForScheduledBranch':len(owned)}))

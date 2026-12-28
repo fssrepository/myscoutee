@@ -9,7 +9,7 @@ MARKER = "# MSC116-MCP-EVENTS-DNS"
 
 
 def run(*args, data=None):
-    return subprocess.run(["docker", "exec", "-u", "0", "-i", "myscoutee", *args],
+    return subprocess.run(["docker", "exec", "-u", "0", "-i", "myscoutee-dev-server", *args],
                           input=data, text=True, check=True, capture_output=True).stdout
 
 

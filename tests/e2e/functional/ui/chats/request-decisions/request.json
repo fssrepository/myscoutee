@@ -1,0 +1,13 @@
+{
+  "name": "Incoming chat decisions update a second session while preserving the filtered Event list",
+  "group": "chats",
+  "order": 93,
+  "route": "/",
+  "userId": "{{userId}}",
+  "geolocation": { "latitude": 47.5004928, "longitude": 19.0742528, "accuracy": 20, "grant": false },
+  "script": "assert.mjs",
+  "fullStackOnly": true,
+  "mutation": true,
+  "tags": ["chat", "requests", "two-session"],
+  "maxMs": 140000
+}

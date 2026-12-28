@@ -34,13 +34,13 @@ def inspect(name):
 
 def guard():
     expected = str(ROOT / 'server/docker-compose-dev.yml')
-    for name in ('myscoutee', 'registry', 'mongodb'):
+    for name in ('myscoutee-dev-server', 'myscoutee-dev-registry', 'myscoutee-dev-mongodb'):
         item = inspect(name)
         if item['Config']['Labels'].get('com.docker.compose.project.config_files') != expected:
             raise RuntimeError(f'{name} is not the repository dev Compose service')
         if not item['State']['Running']:
             raise RuntimeError(f'{name} must already be running')
-    registry = inspect('registry')
+    registry = inspect('myscoutee-dev-registry')
     if registry['Config']['Cmd'] != ['start-demo']:
         raise RuntimeError('Requires the isolated Go demo Registry')
     env = dict(x.split('=', 1) for x in registry['Config']['Env'] if '=' in x)
@@ -58,7 +58,7 @@ def mongo(action):
 
 def archive_go(destination):
     with destination.open('wb') as out:
-        run('docker', 'cp', 'registry:/data/.', '-', stdout=out)
+        run('docker', 'cp', 'myscoutee-dev-registry:/data/.', '-', stdout=out)
 
 
 def archive_hashes(archive):
@@ -88,11 +88,11 @@ def local_hashes(directory):
 
 
 def with_stopped_registry(action):
-    run('docker', 'stop', '--time', '20', 'registry', stdout=subprocess.DEVNULL)
+    run('docker', 'stop', '--time', '20', 'myscoutee-dev-registry', stdout=subprocess.DEVNULL)
     try:
         action()
     finally:
-        run('docker', 'start', 'registry', stdout=subprocess.DEVNULL)
+        run('docker', 'start', 'myscoutee-dev-registry', stdout=subprocess.DEVNULL)
 
 
 def stage():
@@ -134,7 +134,7 @@ def reset():
         if set(archive_hashes(current)) != set(manifest['goHashes']):
             raise RuntimeError('Go file set changed; retain both archives for explicit recovery')
         with (RETAINED / 'go-data.tar').open('rb') as source:
-            run('docker', 'cp', '-a', '-', 'registry:/data', stdin=source)
+            run('docker', 'cp', '-a', '-', 'myscoutee-dev-registry:/data', stdin=source)
         archive_go(RETAINED / 'go-restored.tar')
         if archive_hashes(RETAINED / 'go-restored.tar') != manifest['goHashes']:
             raise RuntimeError('Go archive restoration comparison failed')
@@ -151,7 +151,7 @@ def reset():
                     else:
                         child.unlink()
                 if not baseline['exists']:
-                    run('docker', 'exec', '--user', '0', 'myscoutee',
+                    run('docker', 'exec', '--user', '0', 'myscoutee-dev-server',
                         'rmdir', '--', '/workspace/data/' + name)
             if baseline['exists']:
                 shutil.copytree(RETAINED / name, destination, dirs_exist_ok=True)

@@ -2355,24 +2355,24 @@
     "_id": "i18n-message-de-stats-kpi-profile-visibility-caption",
     "key": "stats.kpi.profile.visibility.caption",
     "lang": "de",
-    "value": "Öffentlich {public} · Freunde {friends} · Gastgeber {host}"
+    "value": "Öffentlich {public} · Freunde {friends} · Spiel aus {gameOff}"
   },
   {
     "_id": "i18n-message-en-stats-kpi-profile-visibility-caption",
     "key": "stats.kpi.profile.visibility.caption",
     "lang": "en",
-    "value": "Public {public} · Friends {friends} · Host {host}"
+    "value": "Public {public} · Friends {friends} · Game off {gameOff}"
   },
   {
     "_id": "i18n-message-es-stats-kpi-profile-visibility-caption",
     "key": "stats.kpi.profile.visibility.caption",
     "lang": "es",
-    "value": "Público {public} · Amigos {friends} · Anfitrión {host}"
+    "value": "Público {public} · Amigos {friends} · Juego desactivado {gameOff}"
   },
   {
     "_id": "i18n-message-hu-stats-kpi-profile-visibility-caption",
     "key": "stats.kpi.profile.visibility.caption",
     "lang": "hu",
-    "value": "Nyilvános {public} · Ismerősök {friends} · Házigazda {host}"
+    "value": "Nyilvános {public} · Ismerősök {friends} · Játék kikapcsolva {gameOff}"
   }
 ]

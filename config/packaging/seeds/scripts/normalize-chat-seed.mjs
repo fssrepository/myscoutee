@@ -9,6 +9,7 @@ import process from 'node:process';
 const repositoryRoot = process.env.MYSCOUTEE_PACKAGING_PROJECT_ROOT || fileURLToPath(new URL('../../../../', import.meta.url));
 const config = JSON.parse(await readFile(path.join(repositoryRoot, 'config/packaging/seeds/data/chat.json'), 'utf8'));
 const CHANNEL_OWNER_TYPES = new Map(config.channelOwnerTypes);
+const CHANNEL_COUNTERS = new Map([...CHANNEL_OWNER_TYPES, ...Object.entries(config.channelCounters)]);
 const KEY_SEPARATOR = '\u0000';
 
 const writeChanges = process.argv.includes('--write');
@@ -66,7 +67,9 @@ async function normalizeSeedDirectory(seedDirectory) {
     acceptedMemberIdsByOwner
   );
 
+  const repairedChatCounters = syncChatCounters(users, normalizedChats.items);
   if (writeChanges) {
+    if (repairedChatCounters) await writeJson(path.join(seedDirectory, config.files.users), users);
     await Promise.all([
       writeJson(path.join(seedDirectory, config.files.chats), normalizedChats.items),
       writeJson(path.join(seedDirectory, config.files.chatMessages), messages),
@@ -88,6 +91,7 @@ async function normalizeSeedDirectory(seedDirectory) {
     addedMessageAuthorMemberships: membershipChanges.added,
     promotedMessageAuthorMemberships: membershipChanges.promoted,
     repairedEventDocuments,
+    repairedChatCounters,
     pendingChanges: normalizedChats.removedOwnerCopies
       + normalizedChats.addedOwnerCopies
       + normalizedChats.repairedChatSummaries
@@ -96,7 +100,36 @@ async function normalizeSeedDirectory(seedDirectory) {
       + membershipChanges.added
       + membershipChanges.promoted
       + repairedEventDocuments
+      + repairedChatCounters
   };
+}
+
+function syncChatCounters(users, chats) {
+  const totals = new Map();
+  for (const chat of chats) {
+    if (chat.archivedAtIso || !chat.unread) continue;
+    const owner = normalizeId(chat.ownerUserId);
+    const counts = totals.get(owner) ?? { all: 0 };
+    counts.all += chat.unread;
+    const key = CHANNEL_COUNTERS.get(chat.channelType);
+    if (key) counts[key] = (counts[key] ?? 0) + chat.unread;
+    totals.set(owner, counts);
+  }
+  let changed = 0;
+  for (const user of users) {
+    const counts = totals.get(normalizeId(user.userId)) ?? { all: 0 };
+    const previous = user.activities?.chat ?? {};
+    for (const key of CHANNEL_COUNTERS.values()) {
+      if (key in previous) counts[key] ??= 0;
+    }
+    if ((user.activities?.chats ?? 0) === counts.all &&
+        Object.entries(counts).every(([key, value]) => (previous[key] ?? 0) === value)) continue;
+    user.activities ??= {};
+    user.activities.chats = counts.all;
+    user.activities.chat = { ...previous, ...counts };
+    changed++;
+  }
+  return changed;
 }
 
 function uniqueUsersByName(users) {

@@ -10,7 +10,7 @@ actor = sys.argv[1] if len(sys.argv) > 1 else '1b1c70be2349b3359a8f6f94'
 code = ('const s=db.userSessionStates.findOne({_id:' + json.dumps(actor)
         + '});print(JSON.stringify(s?.activeSessions?.[0]?.sessionId??null));')
 session = json.loads(subprocess.check_output([
-    'docker', 'exec', 'mongodb', 'sh', '-c',
+    'docker', 'exec', 'myscoutee-dev-mongodb', 'sh', '-c',
     'exec mongosh --quiet --username "$MONGO_APP_USERNAME" --password "$MONGO_APP_PASSWORD" '
     '--authenticationDatabase demo_db demo_db --eval "$1"', 'main-groups-read', code
 ], text=True))

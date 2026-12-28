@@ -253,6 +253,9 @@ db.getCollection('appSettings').createIndex({ settingsKey: 1 }, { name: 'app_set
         --quiet \
         "${target_db}" \
         --eval "
+db.getCollection('notificationRuleConfigs').updateMany(
+  { 'runState.scheduleStartsAtIso': '' }, { \$set: { 'runState.scheduleStartsAtIso': new Date().toISOString() } }
+);
 db.getCollection('notificationRuleConfigs').createIndex({ syncKey: 1 }, { name: 'notification_rule_config_sync_key', unique: true, sparse: true });
 db.getCollection('notificationRuleConfigs').createIndex({ baseGroupId: 1, ruleKey: 1 }, { name: 'notification_rule_group_key', unique: true });
 if (db.getCollection('notificationRuleConfigs').getIndexes().some(index => index.name === 'notification_rule_config_rule_key')) db.getCollection('notificationRuleConfigs').dropIndex('notification_rule_config_rule_key');
@@ -492,6 +495,7 @@ db.getCollection('chats').createIndex({ ownerUserId: 1, dateIso: -1, id: 1 }, { 
 db.getCollection('chats').createIndex({ ownerUserId: 1, unread: -1, dateIso: -1, id: 1 }, { name: 'chat_owner_relevance' });
 db.getCollection('chats').createIndex({ memberIds: 1, dateIso: -1 }, { name: 'chat_member_date' });
 db.getCollection('chats').createIndex({ channelType: 1, dateIso: -1 }, { name: 'chat_channel_date' });
+db.getCollection('chats').createIndex({ ownerId: 1, channelType: 1 }, { name: 'chat_resource_channel' });
 " >/dev/null
       ;;
     chatMessages)
@@ -544,6 +548,7 @@ db.getCollection('events').createIndex({ ownerUserId: 1, type: 1, startAtIso: 1 
 db.getCollection('events').createIndex({ ownerUserId: 1, type: 1, status: 1, startAtIso: 1 }, { name: 'event_owner_type_status_start' });
 db.getCollection('events').createIndex({ ownerUserId: 1, startAtIso: 1, sourceId: 1 }, { name: 'event_owner_start_source' });
 db.getCollection('events').createIndex({ ownerUserId: 1, sourceId: 1 }, { name: 'event_owner_source' });
+db.getCollection('events').createIndex({ parentEventId: 1, eventType: 1, sourceId: 1 }, { name: 'event_generated_by_parent', partialFilterExpression: { generated: true } });
 db.getCollection('events').createIndex({ sourceId: 1, type: 1 }, { name: 'event_source_lookup' });
 db.getCollection('events').createIndex({ sourceId: 1, startAtIso: 1, type: 1 }, { name: 'event_source_start_lookup' });
 db.getCollection('events').createIndex({ status: 1, creatorUserId: 1, visibility: 1 }, { name: 'event_explore_visibility' });

@@ -24,7 +24,7 @@ os.umask(0o077)
 action = sys.argv[1] if len(sys.argv) > 1 else 'status'
 if action not in ('stage', 'status', 'restore'):
     raise SystemExit('Use stage|status|restore')
-container = json.loads(subprocess.check_output(['docker', 'inspect', 'myscoutee']))[0]
+container = json.loads(subprocess.check_output(['docker', 'inspect', 'myscoutee-dev-server']))[0]
 env = dict(v.split('=', 1) for v in container['Config']['Env'] if '=' in v)
 if (not container['State']['Running'] or env.get('SPRING_PROFILES_ACTIVE') != 'dev'
         or env.get('MONGODB_DATABASE') != 'demo_db'
