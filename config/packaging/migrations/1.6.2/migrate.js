@@ -43,10 +43,10 @@ db.deploymentConfigurations.updateOne(
     {$set: {interfaceModeSwitchEnabled: true}}
 );
 
-// Existing installations start with Dating only. Preserve an operator's selection.
+// Product presentation belongs to the operator's nginx landing configuration.
 db.deploymentConfigurations.updateOne(
-    {_id: 'deployment-configuration', enabledWorkspaceTypes: {$exists: false}},
-    {$set: {enabledWorkspaceTypes: ['dating']}}
+    {_id: 'deployment-configuration'},
+    {$unset: {enabledWorkspaceTypes: ""}}
 );
 
 {

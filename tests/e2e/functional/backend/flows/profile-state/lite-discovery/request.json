@@ -1,0 +1,17 @@
+{
+  "name": "Lite sign-in, profile modes and discovery across visibility changes",
+  "group": "flows",
+  "order": 9022,
+  "method": "POST",
+  "path": "/api/auth/session/login",
+  "script": "lite-discovery.mjs",
+  "mutation": true,
+  "e2eOnly": true,
+  "headers": {
+    "X-App-Session-Kind": "demo",
+    "X-Demo-User-Id": "{{liteActor}}",
+    "X-App-Session-Id": "{{liteSession}}"
+  },
+  "body": { "attemptId": "{{liteAttempt}}", "provider": "demo" },
+  "expectedStatus": 200
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Random rooms, repeated assignments, unread state and edited replies",
+  "group": "flows",
+  "order": 9042,
+  "method": "GET",
+  "path": "/api/admin/notifications/event-random-groups/runtime",
+  "script": "random-rooms.mjs",
+  "mutation": true,
+  "e2eOnly": true,
+  "headers": {
+    "X-App-Session-Kind": "demo",
+    "X-Demo-User-Id": "{{demoAdminUserId}}"
+  },
+  "expectedStatus": 200
+}

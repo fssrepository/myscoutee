@@ -1,5 +1,154 @@
 # Completed development tasks
 
+## MSC-153
+
+**153.03 · Work Home filters** The Home Filters button opens the shared
+popup with Opportunity type and Category. Apply saves both choices for
+the current profile and refreshes the campaign list. Cancel leaves it
+unchanged. Ratings and Chats keep their labels and counters.
+
+Checked the mobile and desktop layouts in headless Chrome with sample
+campaigns. The Template has no equivalent Work Home.
+
+**153.04 · Dating Home filters** In Advanced mode, Game type is the first
+panel in Filters. Game settings keeps the weekly switches. The frontend
+registers a FormFlow control for Single, Pair and Friends. Choose loads
+the existing Met picker on demand. Selected names open profiles.
+
+With Friends on, Single can narrow suggestions to one mutual friend.
+Pair can match one chosen friend with eligible friends or check a specific
+pair. With no selection, both modes use the full eligible network.
+Go and the local store filter before ranking and paging.
+
+Checked the control and card queries in focused Angular and Go tests.
+Verified the popup in headless Chrome with sample profiles at 320, 375,
+393 and 1320 pixels. The Template has no equivalent Dating Home.
+
+**153.05 · Rate** Each rating tab now includes social and regular cards
+in one count and one ordered list. Go and the local store apply the same
+filter before paging. The separate Social switch is gone. Lite and Work
+keep their previous scope. Cards with a shared contact retain the profile
+button. Checked mixed pages, offline reads and counters in focused tests
+and checked all six tabs in list and fullscreen views in Chrome with
+sample data at 393 and 1320 pixels. Each tab requested one page.
+Switching to fullscreen and back did not request another page.
+
+**153.06 · Only followed** Event filters groups the switch, organizer
+selection and Choose button in one panel. Each selected name opens a
+profile. Choose changes the selection and the filter checkmark saves it.
+The all-organizers row opens the existing list for managing follows.
+
+Explore loads saved selections before its first page. Opening the filter
+uses the loaded values. Both Go and the local store filter before paging.
+Checked the panel with sample data in Chrome at 320, 393 and 1320 pixels.
+
+**153.07 · Community Home** Riverside and Park Court are regular community
+groups. Both show announcements and votes on Home. The MyScoutee Community
+base group shows service offers.
+
+Removed the separate Voting list and its header button. Vote, Results and
+the vote counts remain on each voting card. Opening an announcement from
+a notification now shows its details directly over Home. In headless Chrome
+on mobile and desktop, closing the details returned to the same list
+without another list request.
+
+**153.09 · Product entry points** The installer creates
+`/etc/myscoutee/nginx/landing.json` with Dating as the sole initial product
+and preserves edits on upgrade. Development offers all three products and
+defaults to Dating. The shared Android, Huawei and iOS clients add the
+installed application ID to the User-Agent. Nginx selects the matching
+entry or the default for unknown and older clients. Editing the mapping
+updates the existing configuration response without a rebuild.
+
+The selected product follows sign-in and session restoration. The Angular
+local adapter and Go filter groups before pagination. The first page and
+sync response include the selector and membership totals. The account,
+membership checks and Lite / Advanced setting remain independent of
+product presentation. Unfiltered API consumers keep their original response.
+
+An isolated nginx check covered exact app IDs, browser fallback and changing
+Work to Community at runtime. Offline Go checks are recorded in
+[the coverage report](msc-146-go.md). Angular tests covered sign-in, product
+links, scoped counts, pagination and stale responses. Native device testing
+remains part of release verification.
+
+The workspace menu previously sorted all IDs once per ordinary group.
+With 300 groups, headless Chrome 159 measured the following time in ms for
+menu data only. The same inputs gave identical menu items. The comparison
+uses 60 timed samples after 20 warmups and excludes DOM rendering.
+
+| Operation | Before median | After median | Before p95 | After p95 |
+| --- | ---: | ---: | ---: | ---: |
+| Select another group | 6.90 | 0.05 | 7.50 | 0.10 |
+| Replace the group list | 7.10 | 0.10 | 7.45 | 0.15 |
+
+**153.10.01–03 · Group editor** New groups use the signed-in product and
+existing groups retain their type. The Group settings panel sits above the
+image. Desktop uses three columns. On mobile, Visibility and Category
+share a row above the full-width Open Group / Blind Group switch. The
+shared menu aligns the eye and text at the start and the switch at the end.
+Both states were checked in English, German, Hungarian and Spanish at
+320, 375, 393 and 1320 CSS pixels in headless Chrome.
+
+**153.10.04 · Event editor** Visibility sits above the gallery. Open Event
+and Blind Event still control whether attendees see each other before the
+event. Publish and Unpublish use the popup header's compact mobile mode
+and retain their labels on desktop.
+
+**153.10.05 · Asset editor** The Settings step above the image uses the
+default FormFlow layout. Visibility precedes Category on mobile. Desktop
+shows them side by side. Checkout and read-only views retain Category in
+Details. The tour can find the menu inside its FormFlow field, and toggling
+lending policies preserves the selected visibility.
+
+Verified the layout in headless Chrome with sample data, including the
+transition from 760 to 761 px. The Template has no equivalent editors.
+
+**153.12 · Service ratings and voting** Removed from the current scope
+because only Dating is planned for launch. The review found that Community
+records interest by provider. The service picker omits those scores, and
+the service details show only the number of reviews. No controls changed.
+
+**153.13 · Mobile landing articles** The landing page uses the same four
+full DetailCards at both sizes. On mobile each cover precedes the article
+text. More articles and paging inside an opened article remain available.
+The shared card already stacks in narrow containers. The mobile reading
+width keeps that layout up to the existing breakpoint. Template has no
+equivalent product article list.
+
+Headless Chrome 159 showed complete text matching all four Dating seed
+articles and allowed vertical scrolling at 320, 375, 393, 760, 761 and
+1320 CSS pixels. The two-column desktop layout started at 761 px.
+All 54 targeted tests passed. EntryLandingComponent covered 436/436 lines,
+360/360 branches, 483/483 statements and 110/110 functions.
+
+**153.14 · Compact consent** Frontend `6d1e18777` shows the published privacy
+version on the landing page. Accept all and Reject all record the choice
+immediately. More options opens the existing document above the panel.
+Closing the document leaves the panel in place. Approval dismisses both.
+A new policy version asks visitors to review their choices again.
+
+Demo resumes at the profile selector after approval. The Privacy action
+in login setup offers the same choices and returns to setup. A refusal
+suppresses the automatic prompt for that version and leaves the required
+approval pending. The nginx `myscoutee_consent_auto` switch still controls
+automatic prompts. Its repository default is 0.
+
+The Angular entry pages share the Base `EntryConsentComponent`. Template
+starts with Base's entry page from `a348f45`. It keeps its own policy,
+translations and sign-in actions. The landing prompt uses the policy
+already loaded by the page. Accepting it without a pending action keeps
+the visitor on the landing page. Product-specific eligibility, the demo
+continuation and the signed-in behavior from `094c38cdb` stay in MyScoutee.
+Chrome verified the Template landing page at 393 and 1320 pixels, including
+the detail close action and persistence after approval.
+
+All 201 targeted tests passed on 2026-12-31. EntryPageComponent covered
+783/783 lines and 518/518 branches. Headless Chrome 159 checked mobile and
+desktop layouts, all six badge colours against the full document, dismissal,
+reload, demo and login setup with local data. The version change used a
+simulated v2. These checks did not sign in through Firebase.
+
 ## MSC-151
 
 **151.20 · Pagination and query costs** The Go handlers interpret cursors
@@ -245,22 +394,8 @@ was imported intact into Template at `4105523` before consolidation in
 
 ### Workspace availability and mobile controls
 
-- **Workspaces** MongoDB stores `enabledWorkspaceTypes` on the existing
-  deployment configuration. Dating is the initial choice when available.
-  A single workspace opens directly without the landing selector. The
-  [operator script](../../../server/docker/scripts/set_interface_mode_switch.sh)
-  sets the complete list and rejects an empty selection. Installed seeds
-  and the 1.6.2 upgrade default to Dating. The upgrade preserves explicit
-  selections. After a fresh dev database import, enable all three with
-  `MONGO_CONTAINER=myscoutee-dev-mongodb server/docker/scripts/set_interface_mode_switch.sh workspaces dating work community`.
-  Reload open tabs to refresh the selectors.
-- The demo selector, signed-in workspace list, group actions, public links
-  and sitemap respect the selection. Disabled groups remain stored. Go
-  watches configuration changes and rejects disabled group operations.
-  Verified mocked Go and Angular local tests, Community alone and Dating
-  alone in dev MongoDB and Chrome, then all 64 public URLs with all three
-  enabled. Each single-workspace visit made one configuration request and
-  one landing content request.
+- **Workspaces** The original deployment-wide MongoDB setting was
+  retired in MSC-153. The installer and nginx now own the entry points.
 - **Offline and logout** Switching modes offline changes the current view
   without sending an account update. Verified access to Tickets from Lite
   offline in Chrome. Product and Template use the localized logout error
@@ -982,3 +1117,60 @@ respective Angular workspaces.
   80 ms of the scroll, with no second roster request. The reported long
   pause was not reproduced. The invite picker showed progress on both
   the first and next network pages. No preloading change was retained.
+
+## MSC-146
+
+**146.01 · Coverage** This work replaced 143.19. It covered access and
+consent, Lite and Advanced, discovery, events, messaging, booking, payments,
+administration and shared services. Go was the server reference. The
+[Lite checks](../frontend-sharing.md#msc-13906--dating-lite-on-go) and
+[1.6.0 regressions](../releases/v1.6.0.md#verification) provided the starting
+cases for success, failure, permission and retry paths. The linked reports
+include performance measurements for affected workflows.
+
+**146.03 · Offline tests and HTTP flows** The Go tests use isolated
+dependencies. Application HTTP checks remain separate from unit coverage
+and browser tests. Commit `75cf167c0` closed the HTTP work with Lite
+discovery, random rooms and saved-card checkout.
+
+### Go coverage
+
+On 2026-12-31 all seven Go dashboards were refreshed. All seven passed
+their quality gates with zero missed
+lines or branches. The local profiles count Go statements. The Sonar
+columns count executable lines and branch outcomes within each project’s
+configured sources. Base includes test helpers in its local profile.
+
+| Go project | Scanned revision | Local statements | Local branches | Sonar lines | Sonar branches |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Base | `bc382a4` | 12,439/12,439 | 9,259/9,259 | 13,101/13,101 | 9,241/9,241 |
+| Registry | `40d00d4` | 10,948/10,948 | 9,252/9,252 | 28,908/28,908 | 9,252/9,252 |
+| 2FA | `19fc8f7` | 959/959 | 627/627 | 1,022/1,022 | 627/627 |
+| Payment Simulator | `a33b6e7` | 2,400/2,400 | 1,285/1,285 | 2,836/2,836 | 1,285/1,285 |
+| Backend (incremental) | `bb6adea` | 41,253/41,253 | 29,791/29,791 | 44,255/44,255 | 29,791/29,791 |
+| Template | `ef533c6` | 76/76 | 34/34 | 76/76 | 34/34 |
+| MCP | `26b26b9` | 401/401 | 327/327 | 423/423 | 327/327 |
+
+Registry used the existing complete reports for the same commit. Base,
+2FA, Payment Simulator, MCP and Template used fresh CI reports. The
+[backend measurement](msc-146-go.md#incremental-verification-on-2026-12-31)
+combines the unchanged sources from the December 29 run with fresh
+measurements for all 39 changed Go source files.
+
+### Frontend coverage
+
+All four frontend projects passed their Sonar quality gates on 2026-12-31.
+No lines or branches were missed. The shared projects combine Angular
+and React coverage for common sources.
+
+| Project | Sonar lines | Sonar branches | Coverage | Tests imported |
+| --- | ---: | ---: | ---: | ---: |
+| Components | 14,024/14,024 | 14,193/14,193 | 100% | 1,977 |
+| Base frontend | 15,216/15,216 | 13,251/13,251 | 100% | 3,826 |
+| Template frontend | 599/599 | 300/300 | 100% | 43 |
+| MyScoutee Angular | 65,331/65,331 | 65,087/65,087 | 100% | 5,867 |
+
+The [Angular and service worker report](../frontend-sharing.md#angular-coverage-verification-on-2026-12-31)
+includes the 72 additional worker tests and the local V8 results.
+
+[Why earlier approaches were set aside](archived-proposals.md#december-decisions)

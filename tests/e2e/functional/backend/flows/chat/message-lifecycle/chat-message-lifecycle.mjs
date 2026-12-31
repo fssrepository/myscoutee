@@ -1,4 +1,5 @@
 import { assert, expectArray, expectObject, expectString } from '@fssrepository/myscoutee-e2e/shared/assertions.mjs';
+import { queryE2eMongo } from '../../../lib/e2e-fixtures.mjs';
 import { assertMessages } from '../../../lib/contracts.mjs';
 
 export async function assertResponse({ ctx, result, request }) {
@@ -65,28 +66,26 @@ export async function assertResponse({ ctx, result, request }) {
   assertMessages(messages.data, ctx);
   assert(messages.data.items.some(item => item.id === messageId), 'message list should include the created message');
 
-  await ctx.http.post('/api/activities/chats/devices', {
-    headers: request.headers,
-    params: request.params,
-    json: {
-      userId: request.params.userId,
-      deviceId: `e2e-device-${ctx.vars.runId}`,
-      platform: 'node',
-      firebaseToken: `e2e-token-${ctx.vars.runId}`,
-      notificationsEnabled: true
-    },
-    expectedStatus: 200
+  const device = {
+    userId: request.params.userId,
+    deviceId: `e2e-device-${ctx.vars.runId}`,
+    firebaseToken: `e2e-token-${ctx.vars.runId}`
+  };
+  const filter = { userId: device.userId, devices: { $elemMatch: {
+    deviceId: device.deviceId, firebaseToken: device.firebaseToken
+  } } };
+  const deviceCount = () => queryE2eMongo(ctx, `db.users.countDocuments(${JSON.stringify(filter)})`);
+  const options = { headers: request.headers, params: request.params, expectedStatus: 200 };
+  const devices = '/api/activities/chats/devices';
+  await ctx.http.post(devices, {
+    ...options, json: { ...device, platform: 'node', notificationsEnabled: true }
   });
-  await ctx.http.request('DELETE', '/api/activities/chats/devices', {
-    headers: request.headers,
-    params: request.params,
-    json: {
-      userId: request.params.userId,
-      deviceId: `e2e-device-${ctx.vars.runId}`,
-      firebaseToken: `e2e-token-${ctx.vars.runId}`
-    },
-    expectedStatus: 200
-  });
+  try {
+    assert(await deviceCount() === 1, 'The demo profile must own the registered device');
+  } finally {
+    await ctx.http.request('DELETE', devices, { ...options, json: device });
+  }
+  assert(await deviceCount() === 0, 'Removing the device must clear its stored token');
 
   const deleted = await ctx.http.post(`/api/activities/chats/${chatId}/messages/${messageId}/delete`, {
     headers: request.headers,

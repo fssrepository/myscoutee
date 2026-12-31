@@ -37,4 +37,6 @@ COPY --from=frontend-builder /frontend/e2e/ /usr/share/nginx/html/
 
 EXPOSE 80 443 27017
 
-ENTRYPOINT ["/scripts/nginx-e2e-entrypoint.sh"]
+COPY --from=nginx-config --chmod=0755 landing.sh /scripts/landing.sh
+ENTRYPOINT ["/scripts/landing.sh"]
+CMD ["/scripts/nginx-e2e-entrypoint.sh"]

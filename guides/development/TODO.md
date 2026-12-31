@@ -1,5 +1,32 @@
 # MyScoutee tasks
 
+## MSC-152
+
+### Keep the Template developer platform aligned with Go and Angular
+
+Template supports seven servers and two frontends. Make shared changes in
+the repositories that own the affected features and verify both products
+where they use the same code. Backend development stays on Go and Angular.
+Backend-specific Java and Rust ports are outside MSC-152.
+
+- [ ] **152.01** Bring React up to date with Angular across Components,
+  Base and Template. Extend the existing Vitest tests for the affected flows.
+  Start with incoming chat requests, blocked contacts and navigation from
+  notifications. During React SmartList parity work, profile ID lookups
+  in `packages/react/src/list-store.ts` against the Angular behavior.
+  For the Template member chat, replace the remaining Base Angular
+  thread scans for actions, reactions and read receipts with SmartList
+  key lookups. Verify message details and channel unread counts.
+  See the [list review](frontend-sharing.md#angular-lists-and-local-data-on-2026-12-29).
+- [ ] **152.02** Port missing Go behavior used by Template to Java, Rust,
+  Python, Node.js, .NET and PHP. Compare Base handlers and Template entry
+  points with Go, starting with deployment schema compatibility, chat
+  access, message paging and notification delivery. Use the Go tests as
+  examples of the expected behavior.
+
+Additional server tests are optional per language. Extend the existing
+JUnit or Rust tests where useful. React regression tests take priority.
+
 ## MSC-149
 
 ### Release checks for a later run
@@ -7,6 +34,8 @@
 - [ ] **149.01** Run GitHub Actions and GitLab CI on their runners. Verify a
   full DEB for `x.y.0` and a partial update for a patch. Check the DEB and
   checksum on GitHub and test GitLab's manual deployment on VMware.
+  Confirm the Android build passes `verify:apk` for the release version
+  and embeds the matching web build.
 
 ### Next Netcup maintenance window
 
@@ -15,41 +44,3 @@
   [archived 1.6.0 installer](releases/v1.6.0.md#archived-debian-package).
   After a successful rehearsal and approval, back up Netcup, update it
   and verify the app version, data and service health.
-
-## MSC-146
-
-Use Go for server changes. Read the Java tests as a reference. Record new
-differences in [server language gaps](reference/server-language-gaps.md).
-Leave Java and Rust builds and ports out of this work.
-
-### 146.01 · Full test coverage across Base, Server, Template, frontends and simulators
-
-Review all products and layers, including Lite and Advanced. This replaces **143.19**.
-Start from the [existing Lite checks](frontend-sharing.md#msc-13906--dating-lite-on-go)
-and [1.6.0 regression tests](releases/v1.6.0.md#verification). Compare behavior
-and assertions, including failures, permissions and retries. A table-driven
-Go test may cover several Java cases. Include Go-specific behavior even
-where no Java test exists.
-
-- [ ] **Accounts and access** — Cover sign-in, session limits, consent,
-  profile changes, Lite and Advanced, workspace boundaries, roles, privacy
-  and media access in both products.
-- [ ] **Discovery, events and communication** — Cover filters and paging,
-  affinity and matching, rooms, membership, invitations, contacts, chat,
-  unread counts, feedback and notifications.
-- [ ] **Booking and payments** — Cover assets and services, pricing, baskets,
-  saved cards, authorization, settlement, receipts, refunds and revenue.
-- [ ] **Other domains and shared services** — Cover administration, groups,
-  community, campaigns, content, help, email, localization, integrations,
-  operator settings, Registry, scheduled work and common infrastructure.
-- [ ] **Base, Template and product frontends** — Exercise shared behavior
-  in each consumer, including entry points, navigation, forms, HTTP adapters,
-  permission checks and error recovery. Use the existing frontend test runners.
-- [ ] **Verify coverage** — Use Sonar and local line and branch reports to
-  prioritize untested paths. Record results for each project separately.
-  Map remaining Java cases to Go tests or a specific
-  reason they do not apply. Keep unit and component tests independent of
-  running services. Count database integration tests and browser E2E separately.
-  Verify shared Base changes in Server and Template.
-
-[Why earlier approaches were set aside](reference/archived-proposals.md#december-decisions)

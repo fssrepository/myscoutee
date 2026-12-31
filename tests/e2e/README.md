@@ -9,6 +9,7 @@ repository root to install the locked shared E2E package.
 
 ```text
 tests/e2e/functional/backend  API contract and mutation-flow checks
+tests/e2e/functional/services Local service restart checks
 tests/e2e/functional/ui       Browser UI checks
 tests/e2e/stress/backend      API/workflow/WebSocket load scenarios
 tests/e2e/stress/ui           Browser performance/stability scenarios
@@ -20,13 +21,25 @@ Mongo hard-code and UI media-breakpoint audits. These are part of the E2E
 maintenance boundary even though audit reports are not mapped to product QA
 branches.
 
+## Local service restarts
+
+Run one case from the repository root with Node.js and Go installed.
+Each case builds the corresponding sibling checkout, starts a loopback process
+with a temporary database and removes it after the check.
+
+```bash
+node --test tests/e2e/functional/services/factors.test.mjs
+node --test tests/e2e/functional/services/payment-simulator.test.mjs
+node --test tests/e2e/functional/services/registry*.test.mjs
+```
+
 ## Java-to-Go QMAU/revenue/settlement qualification
 
 The registry repository owns the opt-in, no-stack cross-language runner:
 
 ```bash
 cd ../myscoutee-registry
-./scripts/qualify-java-rails.sh
+./tests/integration/qualify-java-rails.sh
 ```
 
 If the repositories are not siblings, set `MYSCOUTEE_BACKEND_ROOT` to this
@@ -42,14 +55,7 @@ settlement-history query after claim approval and ordinary Go settlement
 calculation. It does not start the backend application, Docker, Redis, npm, or
 the frontend.
 
-The Go registry also has its own Java-independent black-box suite. It builds
-and starts only the real registry binary with a temporary SQLite database,
-signing key, and loopback listener:
-
-```bash
-cd ../myscoutee-registry
-go test -tags=e2e -count=1 -v ./e2e
-```
+## Backend case layout
 
 Each executable check lives in its own folder:
 
@@ -178,10 +184,20 @@ Registry selection also covers URL-shape rejection, root-URL normalization,
 replacement of stale inspection tokens, missing/invalid/single-use
 confirmation tokens, and repeated disconnect.
 
-The flow deliberately does not register, claim, deactivate, or install a
-package. Those operations mutate the separately persisted Go registry or host
-update state. The isolated Java-to-Go registration/reporting qualification
-remains available through `../myscoutee-registry/scripts/qualify-java-rails.sh`.
+On a disposable local stack, extend the same case through registration, signed
+announcements, claim rejection and resubmission, approval, leaderboard updates,
+case resolution and disconnect. Set the project name to the Compose project
+that owns the running E2E containers. The case checks the project and service
+labels before registering. The Mongo reset leaves Registry and client keys
+intact, so discard the dedicated volumes after the run.
+
+```bash
+E2E_DISPOSABLE_REGISTRY_PROJECT="${COMPOSE_PROJECT_NAME:?set the disposable E2E project}" \
+  E2E_SERVER_MODE=e2e node tests/e2e/functional/backend/run.mjs \
+  --case flows/operator/registry-selection --include-mutations
+```
+
+With the variable unset, the case disconnects before registration.
 
 The e2e Mongo seed folder is:
 

@@ -248,13 +248,31 @@ export async function assertResponse({ ctx, result, request }) {
       );
     }
 
+    let registered;
+    if (process.env.E2E_DISPOSABLE_REGISTRY_PROJECT) {
+      const { verifyEnrollment } = await import('./enrollment.mjs');
+      registered = await verifyEnrollment(ctx, request.headers, replacementInspection, initialStatus.nodeIdentity.state);
+    }
+
     const disconnectedResult = await ctx.http.post('/api/operator/registry/disconnect', {
       headers: request.headers,
       expectedStatus: 200,
       timeoutMs: 12000
     });
-    assertDisconnectMutation(disconnectedResult.data, 'operator registry disconnect');
+    if (registered) {
+      const removed = expectArray(disconnectedResult.data.removedLeaderboardEntryIds, 'archived leaderboard rows');
+      assert(removed.includes(registered.id) && removed.includes(registered.group), 'disconnect must remove the deployment and its sole claim');
+      assert(disconnectedResult.data.leaderboardTotalDelta === -1, 'disconnect must remove one leaderboard entry');
+      assertRegistryStatus(disconnectedResult.data.status, 'disconnected enrollment', { expectedMode: 'DEMO' });
+      assert(disconnectedResult.data.status.lifecycle === 'UNCONFIGURED', 'disconnect should archive enrollment');
+    } else {
+      assertDisconnectMutation(disconnectedResult.data, 'operator registry disconnect');
+    }
     cleanupRequired = false;
+    if (registered) {
+      await ctx.http.get('/api/operator/claim', { headers: request.headers, expectedStatus: 409 });
+      await ctx.http.post('/api/operator/registry/retry', { headers: request.headers, expectedStatus: 409 });
+    }
 
     const finalResult = await ctx.http.get('/api/operator/registry', {
       headers: request.headers,

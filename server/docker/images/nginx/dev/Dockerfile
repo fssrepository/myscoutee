@@ -7,4 +7,6 @@ ARG TZ=Europe/Brussels
 ENV TZ=${TZ}
 
 
+COPY --from=nginx-config --chmod=0755 landing.sh /scripts/landing.sh
+ENTRYPOINT ["/scripts/landing.sh"]
 CMD ["bash", "-c", "/scripts/nginx-entrypoint.sh"]

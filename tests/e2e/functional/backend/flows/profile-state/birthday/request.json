@@ -1,0 +1,16 @@
+{
+  "name": "Profile birthday, derived age and visibility on both profile writes",
+  "group": "flows",
+  "order": 9021,
+  "method": "GET",
+  "path": "/api/auth/me",
+  "script": "birthday.mjs",
+  "mutation": true,
+  "e2eOnly": true,
+  "headers": {
+    "X-App-Session-Kind": "demo",
+    "X-Demo-User-Id": "{{birthdayUser}}"
+  },
+  "params": { "userId": "{{birthdayUser}}" },
+  "expectedStatus": 200
+}

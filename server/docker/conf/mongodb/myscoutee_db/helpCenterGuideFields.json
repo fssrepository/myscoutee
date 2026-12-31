@@ -360,46 +360,6 @@
     "order": 1.5
   },
   {
-    "_id": "home.game--home-mode",
-    "id": "home-mode",
-    "screenKey": "home.game",
-    "group": "menus",
-    "i18nKey": "guide.home.game.home-mode",
-    "order": 2
-  },
-  {
-    "_id": "home.game--home-mode:single",
-    "id": "home-mode:single",
-    "screenKey": "home.game",
-    "group": "menus",
-    "i18nKey": "guide.home.game.home-mode.single",
-    "order": 3
-  },
-  {
-    "_id": "home.game--home-mode:friends-in-common",
-    "id": "home-mode:friends-in-common",
-    "screenKey": "home.game",
-    "group": "menus",
-    "i18nKey": "guide.home.game.home-mode.friends-in-common",
-    "order": 4
-  },
-  {
-    "_id": "home.game--home-mode:separated-friends",
-    "id": "home-mode:separated-friends",
-    "screenKey": "home.game",
-    "group": "menus",
-    "i18nKey": "guide.home.game.home-mode.separated-friends",
-    "order": 5
-  },
-  {
-    "_id": "home.game--home-mode:outside-network",
-    "id": "home-mode:outside-network",
-    "screenKey": "home.game",
-    "group": "menus",
-    "i18nKey": "guide.home.game.home-mode.outside-network",
-    "order": 6
-  },
-  {
     "_id": "home.game--home-filter",
     "id": "home-filter",
     "screenKey": "home.game",
@@ -5894,6 +5854,14 @@
     "group": "menus",
     "i18nKey": "guide.app.setup.launcher",
     "order": 4
+  },
+  {
+    "_id": "home.filters--home-mode",
+    "id": "home-mode",
+    "screenKey": "home.filters",
+    "group": "form",
+    "i18nKey": "guide.home.game.home-mode",
+    "order": -1
   },
   {
     "_id": "home.filters--home-filter-basics",

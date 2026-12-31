@@ -19,6 +19,7 @@ export async function assertResponse({ ctx, request, result }) {
   assert(login.data.accepted, 'Caller session should be active');
   const other = demo(vars.other);
   const decliner = demo(vars.decliner);
+  const contacts = '/api/navigator/contacts';
   const access = '/api/navigator/chat-access';
   const chats = '/api/activities/chats';
   const change = async (headers, peer, json, expectedStatus = 200) => (await http.request('PUT',
@@ -63,21 +64,58 @@ export async function assertResponse({ ctx, request, result }) {
     return data.items;
   };
 
+  const openContact = expectedStatus => http.post(`${chats}/contact`, {
+    headers: sender, json: { targetUserId: vars.recipient }, expectedStatus
+  });
   await pending(observer, 0);
+  await change(sender, vars.outsideWorkspace, { action: 'request' }, 404);
   const direct = (await change(sender, vars.recipient, { action: 'request', message: 'Hello' })).chat;
+  const email = 'private@example.test';
+  const saved = await http.request('PUT', contacts, {
+    headers: sender, expectedStatus: 200, json: { userId: vars.sender, contacts: [{
+      id: vars.recipient, userId: vars.recipient, name: 'Saved contact',
+      methods: [{ id: randomUUID(), type: 'email', value: email }]
+    }] }
+  });
+  assert(saved.data[0]?.methods?.[0]?.value === email, 'The sender should retain the private address');
+  for (let retry = 0; retry < 2; retry++) {
+    await change(sender, vars.recipient, { action: 'request' });
+  }
+  await openContact(403);
   await rooms(sender, [direct.id]);
   await rooms(observer, []);
   const invitation = await pending(observer, 1);
+  assert(Number.isInteger(invitation.version) && invitation.contact.methods.length === 0,
+    'The recipient should receive a versioned invitation without private contact methods');
   await send(direct.id, 'Second');
   await send(direct.id, 'Third');
   const approval = { action: 'approve', version: invitation.version };
+  await change(sender, vars.recipient, approval, 403);
   await change(responder, vars.sender, { ...approval, version: invitation.version + 1 }, 409);
   assert((await pending(observer, 1)).version === invitation.version, 'A stale decision must preserve the invitation');
+  const badge = await queryE2eMongo(ctx,
+    `db.users.findOne(${JSON.stringify({ userId: vars.recipient })}).contactRequestsPending`);
+  assert(badge === 1, 'Rejected decisions must preserve the stored pending count');
   await rooms(observer, []);
   const accepted = await change(responder, vars.sender, approval);
   assert(accepted.chat?.id === direct.id, 'Approval should join the existing room');
   await change(responder, vars.sender, approval);
   await pending(observer, 0);
+  const approved = (await http.get(access, { headers: observer, expectedStatus: 200 })).data;
+  assert(approved.records.length === 1 && approved.records[0].status === 'approved',
+    'Replaying approval should preserve one approved record');
+  await openContact(200);
+  await openContact(200);
+  const counts = await queryE2eMongo(ctx, `({
+    requests: db.userNotifications.countDocuments(${JSON.stringify({ recipientUserId: vars.recipient, kind: 'contact-chat-requested' })}),
+    approvals: db.userNotifications.countDocuments(${JSON.stringify({ recipientUserId: vars.sender, kind: 'contact-chat-approved' })}),
+    copies: db.chats.countDocuments(${JSON.stringify({ channelType: 'contact', memberIds: [vars.sender, vars.recipient] })})
+  })`);
+  assert(counts.requests === 1 && counts.approvals === 1 && counts.copies === 2,
+    'Retries should leave one alert per action and one room copy per member', counts);
+  await http.request('DELETE', `${contacts}/${vars.recipient}`, {
+    headers: sender, json: { userId: vars.sender }, expectedStatus: 200
+  });
   await rooms(observer, [direct.id]);
   await history(observer, direct.id, ['Hello', 'Second', 'Third']);
 
@@ -193,6 +231,18 @@ export async function assertResponse({ ctx, request, result }) {
     headers: sender, params: { userId: vars.sender }, expectedStatus: 200,
     json: { text: 'Before leaving', attachments: [media] }
   })).data;
+  const probe = await openCallSocket(http.baseUrl, fresh.id, responder);
+  try {
+    probe.socket.send('{');
+    const invalid = await probe.take(frame => frame.type === 'error');
+    assert(invalid.chatId === fresh.id && invalid.error === 'Invalid chat request.',
+      'Malformed chat text must return a room-specific error', invalid);
+    const closed = once(probe.socket, 'close', { signal: AbortSignal.timeout(6000) });
+    probe.socket.send(new Uint8Array([1]));
+    await closed;
+  } finally {
+    probe.socket.close();
+  }
   const secondSession = await openCallSocket(http.baseUrl, fresh.id, responder);
   let left;
   try {
@@ -327,7 +377,6 @@ export async function assertResponse({ ctx, request, result }) {
   const joined = await currentRoom();
   assert(joined.invitedByUserId === vars.other && joined.members.some(member => member.id === vars.other),
     'The row must identify the inviter rather than the creator or the last sender');
-  const contacts = '/api/navigator/contacts';
   const save = (headers, ids) => http.request('PUT', contacts, {
     headers, expectedStatus: 200, json: { userId: headers['X-Demo-User-Id'], contacts: ids.map(id => ({ id, userId: id })) }
   });

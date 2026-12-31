@@ -1,0 +1,7 @@
+{
+  "default": {
+    "defaultWorkspaceType": "dating",
+    "availableWorkspaceTypes": ["dating", "work", "community"]
+  },
+  "apps": {}
+}

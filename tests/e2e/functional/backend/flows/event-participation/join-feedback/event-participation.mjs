@@ -294,7 +294,8 @@ async function verifyEventChatMembership(ctx, request) {
   await http.post('/api/activities/events/members/invite', {
     headers, json: { owner, userIds: [applicant] }, expectedStatus: 200
   });
-  await checkChat(applicant, false);
+  await checkChat(applicant, false, true);
+  await requestStatus(applicant, 'pending');
   assert(JSON.stringify(await stored()) === JSON.stringify(removed), 'Pending invitation must leave the archive unchanged');
   await joinEvent(ctx, request, owner.ownerId, applicant);
   await checkChat(applicant, true);
@@ -524,14 +525,80 @@ async function verifyPaymentWebhook(ctx, request) {
     headers, json: { provider, requires3ds, requiresHold }, expectedStatus: 200
   });
   try {
+    const supportsHold = Object.hasOwn(current, 'requiresHold');
+    await configure({ provider: 'barion', requiresHold: supportsHold ? true : undefined });
+    await registerCard(ctx, request, 'barion', supportsHold);
     await configure({ provider: 'stripe', requires3ds: true });
-    await verifyPaidRoom(ctx, request);
+    const paymentMethodId = await registerCard(ctx, request, 'stripe');
+    await verifyPaidRoom(ctx, request, paymentMethodId);
   } finally {
     await configure(current);
   }
 }
 
-async function verifyPaidRoom(ctx, request) {
+async function registerCard(ctx, request, provider, expectHold = false) {
+  const { http, vars: { e2eSecondUserId: userId } } = ctx;
+  const headers = actorHeaders(request.headers, userId);
+  const path = '/api/payment-methods';
+  const list = async () => (await http.get(path, { headers, params: { userId } })).data;
+  const initial = await list();
+  assert(initial.canAdd && initial.currentProvider === provider, 'Expected the active simulator provider');
+  const begin = (selected, expectedStatus = 200) => http.post(path + '/registrations', {
+    headers, json: { provider: selected }, expectedStatus
+  });
+  const stale = await begin(provider === 'stripe' ? 'barion' : 'stripe', 400);
+  assert(stale.data.currentProvider === provider, 'Provider changes must be reported before registration');
+
+  const cancelled = await begin(provider);
+  const cancelPath = path + '/registrations/' + cancelled.data.id;
+  await http.delete(cancelPath, { headers: request.headers, expectedStatus: 404 });
+  await http.delete(cancelPath, { headers, expectedStatus: 400 });
+  const cancel = '/public/payment-method-registrations/' + cancelled.data.id + '/cancel';
+  const cancelToken = new URL(cancelled.data.paymentUrl).searchParams.get('token');
+  await http.post(cancel, { params: { token: cancelToken }, json: {} });
+  const cancelledByOwner = await http.get(cancelPath, { headers });
+  assert(cancelledByOwner.data.status === 'cancelled' && !cancelledByOwner.data.paymentMethod,
+    'Cancelling in the simulator must close registration without saving a card');
+  const pending = (await begin(provider)).data;
+  const statusPath = path + '/registrations/' + pending.id;
+  assert(pending.status === 'pending' && pending.paymentUrl, 'Registration should return a hosted URL');
+  if (expectHold) assert(pending.verificationHold?.amount > 0, 'Missing hold disclosure');
+  await begin(provider, 409);
+  await http.get(statusPath, { headers: request.headers, expectedStatus: 404 });
+  const open = await list();
+  assert(!open.canAdd && open.pendingRegistration?.id === pending.id, 'Only one registration may be open');
+
+  const params = { token: new URL(pending.paymentUrl).searchParams.get('token') };
+  const simulator = '/public/payment-method-registrations/' + pending.id;
+  const card = (await http.post(simulator + '/generate-test-card', { params, json: {} })).data;
+  const submitted = await http.post(simulator + '/complete', { params, json: card });
+  if (provider === 'stripe') {
+    assert(submitted.data.awaiting3ds && (await list()).total === initial.total,
+      'Awaiting authorization must not make a card usable');
+    const approval = new URL('/test/payment-method-registrations/' + pending.id + '/approve', http.baseUrl);
+    approval.searchParams.set('token', params.token);
+    const approved = await fetch(approval, { method: 'POST', redirect: 'manual' });
+    assert(approved.status === 303, 'Expected a redirect after simulator approval');
+  }
+  await http.post(simulator + '/complete', { params, json: card, expectedStatus: 409 });
+  let id;
+  for (let i = 0; i < 2; i++) {
+    const { data } = await http.get(statusPath, { headers });
+    const method = data.paymentMethod;
+    assert(data.status === 'completed' && !data.paymentUrl && method?.id && (!id || id === method.id),
+      'Polling after callback must return the same completed registration');
+    assert(method.last4 === card.cardNumber.slice(-4) && !method.providerCustomerRef && !method.providerPaymentMethodRef,
+      'Only masked payment details should be exposed');
+    id = method.id;
+  }
+  const saved = await list();
+  assert(saved.total === initial.total + 1 && saved.items.filter(item => item.id === id).length === 1,
+    'A replayed registration must save just one card');
+  await http.delete(path + '/' + id, { headers: request.headers, expectedStatus: 404 });
+  return id;
+}
+
+async function verifyPaidRoom(ctx, request, paymentMethodId) {
   const { http, vars: { e2eSecondUserId: userId } } = ctx;
   const id = `${request.body.id}-paid`;
   const pricing = { enabled: true, mode: 'fixed', currency: 'USD', basePrice: 25, chargeType: 'per_attendee' };
@@ -540,10 +607,6 @@ async function verifyPaidRoom(ctx, request) {
   });
   const sourceId = assertEvent(published.data, 'paid event').id;
   const headers = actorHeaders(request.headers, userId);
-  const paymentMethodId = `e2e-card-${id}`;
-  const card = { _id: paymentMethodId, userId, status: 'active', provider: 'stripe',
-    expiryKey: 209912, providerPaymentMethodRef: 'pm_sim_seed_alex_4242' };
-  await runE2eMongo(ctx, `db.savedPaymentMethods.insertOne(${JSON.stringify(card)})`);
   const payment = await http.post('/api/activities/events/checkout/pay', {
     headers, params: { provider: 'stripe' }, expectedStatus: 200,
     json: { sourceId, checkoutRequest: { paymentMethodId, userId, sourceId, currency: 'USD',

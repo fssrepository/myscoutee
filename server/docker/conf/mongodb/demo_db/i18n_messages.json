@@ -22761,7 +22761,7 @@
     "_id": "i18n-message-en-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "en",
-    "value": "Only administrators are visible"
+    "value": "Blind Group"
   },
   {
     "_id": "i18n-message-en-groups-workspace",
@@ -22869,7 +22869,7 @@
     "_id": "i18n-message-en-groups-show-members",
     "key": "groups.show.members",
     "lang": "en",
-    "value": "Members visible"
+    "value": "Open Group"
   },
   {
     "_id": "i18n-message-en-groups-show-members-description",
@@ -25119,13 +25119,13 @@
     "_id": "i18n-message-en-guide-home-game-home-mode-label",
     "key": "guide.home.game.home-mode.label",
     "lang": "en",
-    "value": "Discovery mode"
+    "value": "Game type"
   },
   {
     "_id": "i18n-message-en-guide-home-game-home-mode-description",
     "key": "guide.home.game.home-mode.description",
     "lang": "en",
-    "value": "Choose how people are matched before you review cards. Changing this mode changes the suggestions and available search fields."
+    "value": "Choose Single to rate one person or Pair to rate two together. Turn on Friends to see people with a mutual friend in Single or to pair your own friends in Pair. Use Choose to narrow the results to specific friends."
   },
   {
     "_id": "i18n-message-en-guide-home-game-home-mode-single-label",
@@ -59337,7 +59337,7 @@
     "_id": "i18n-message-hu-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "hu",
-    "value": "Csak az adminok láthatók"
+    "value": "Vak csoport"
   },
   {
     "_id": "i18n-message-hu-groups-workspace",
@@ -59445,7 +59445,7 @@
     "_id": "i18n-message-hu-groups-show-members",
     "key": "groups.show.members",
     "lang": "hu",
-    "value": "Tagok láthatók"
+    "value": "Nyílt csoport"
   },
   {
     "_id": "i18n-message-hu-groups-show-members-description",
@@ -61695,13 +61695,13 @@
     "_id": "i18n-message-hu-guide-home-game-home-mode-label",
     "key": "guide.home.game.home-mode.label",
     "lang": "hu",
-    "value": "Felfedezési mód"
+    "value": "Játéktípus"
   },
   {
     "_id": "i18n-message-hu-guide-home-game-home-mode-description",
     "key": "guide.home.game.home-mode.description",
     "lang": "hu",
-    "value": "Itt választhatod ki, milyen módon böngészed az embereket. A módváltás az ajánlásokat és az elérhető keresőmezőket is megváltoztatja."
+    "value": "Egyéni módban egy embert, páros módban két embert értékelhetsz együtt. Ha bekapcsolod a Barátok szűrőt, egyéni módban közös ismerősön keresztül kapsz ajánlásokat, páros módban saját ismerőseidet párosíthatod. A Választás gombbal konkrét személyekre is szűkíthetsz."
   },
   {
     "_id": "i18n-message-hu-guide-home-game-home-mode-single-label",
@@ -103119,7 +103119,7 @@
     "_id": "i18n-message-de-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "de",
-    "value": "Es sind nur Administratoren sichtbar"
+    "value": "Blinde Gruppe"
   },
   {
     "_id": "i18n-message-de-groups-hide-members-description",
@@ -103251,7 +103251,7 @@
     "_id": "i18n-message-de-groups-show-members",
     "key": "groups.show.members",
     "lang": "de",
-    "value": "Mitglieder sichtbar"
+    "value": "Offene Gruppe"
   },
   {
     "_id": "i18n-message-de-groups-show-members-description",
@@ -117207,7 +117207,7 @@
     "_id": "i18n-message-de-guide-home-game-home-mode-description",
     "key": "guide.home.game.home-mode.description",
     "lang": "de",
-    "value": "Wählen Sie aus, wie Personen zugeordnet werden, bevor Sie Karten überprüfen. Wenn Sie diesen Modus ändern, ändern sich die Vorschläge und verfügbaren Suchfelder."
+    "value": "Wähle Einzeln für eine Person oder Paar für zwei Personen. Aktiviere Freunde, um Personen mit gemeinsamen Freunden zu sehen oder zwei deiner Freunde als Paar zu bewerten. Mit Auswählen kannst du bestimmte Freunde auswählen."
   },
   {
     "_id": "i18n-message-de-guide-home-game-home-mode-friends-in-common-description",
@@ -117225,7 +117225,7 @@
     "_id": "i18n-message-de-guide-home-game-home-mode-label",
     "key": "guide.home.game.home-mode.label",
     "lang": "de",
-    "value": "Entdeckungsmodus"
+    "value": "Spieltyp"
   },
   {
     "_id": "i18n-message-de-guide-home-game-home-mode-outside-network-description",
@@ -157359,7 +157359,7 @@
     "_id": "i18n-message-es-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "es",
-    "value": "Solo los administradores son visibles"
+    "value": "Grupo ciego"
   },
   {
     "_id": "i18n-message-es-groups-hide-members-description",
@@ -157491,7 +157491,7 @@
     "_id": "i18n-message-es-groups-show-members",
     "key": "groups.show.members",
     "lang": "es",
-    "value": "Miembros visibles"
+    "value": "Grupo abierto"
   },
   {
     "_id": "i18n-message-es-groups-show-members-description",
@@ -171447,7 +171447,7 @@
     "_id": "i18n-message-es-guide-home-game-home-mode-description",
     "key": "guide.home.game.home-mode.description",
     "lang": "es",
-    "value": "elija cómo se relacionan las personas antes de revisar las tarjetas. Cambiar este modo cambia las sugerencias y los campos de búsqueda disponibles."
+    "value": "Elige Individual para valorar a una persona o Pareja para valorar a dos juntas. Activa Amigos para ver personas con amigos en común o formar parejas entre tus amigos. Pulsa Elegir para filtrar por personas concretas."
   },
   {
     "_id": "i18n-message-es-guide-home-game-home-mode-friends-in-common-description",
@@ -171465,7 +171465,7 @@
     "_id": "i18n-message-es-guide-home-game-home-mode-label",
     "key": "guide.home.game.home-mode.label",
     "lang": "es",
-    "value": "modo de descubrimiento"
+    "value": "Tipo de juego"
   },
   {
     "_id": "i18n-message-es-guide-home-game-home-mode-outside-network-description",
@@ -221686,5 +221686,221 @@
     "key": "asset.ticket.events.one",
     "lang": "hu",
     "value": "{count} esemény"
+  },
+  {
+    "_id": "i18n-message-de-event-following-all",
+    "key": "event.following.all",
+    "lang": "de",
+    "value": "Alle {count} gefolgten Veranstalter"
+  },
+  {
+    "_id": "i18n-message-de-event-following-choose",
+    "key": "event.following.choose",
+    "lang": "de",
+    "value": "Auswählen"
+  },
+  {
+    "_id": "i18n-message-de-event-following-organizers",
+    "key": "event.following.organizers",
+    "lang": "de",
+    "value": "Veranstalter"
+  },
+  {
+    "_id": "i18n-message-en-event-following-all",
+    "key": "event.following.all",
+    "lang": "en",
+    "value": "All {count} followed organizers"
+  },
+  {
+    "_id": "i18n-message-en-event-following-choose",
+    "key": "event.following.choose",
+    "lang": "en",
+    "value": "Choose"
+  },
+  {
+    "_id": "i18n-message-en-event-following-organizers",
+    "key": "event.following.organizers",
+    "lang": "en",
+    "value": "Organizers"
+  },
+  {
+    "_id": "i18n-message-es-event-following-all",
+    "key": "event.following.all",
+    "lang": "es",
+    "value": "Los {count} organizadores seguidos"
+  },
+  {
+    "_id": "i18n-message-es-event-following-choose",
+    "key": "event.following.choose",
+    "lang": "es",
+    "value": "Elegir"
+  },
+  {
+    "_id": "i18n-message-es-event-following-organizers",
+    "key": "event.following.organizers",
+    "lang": "es",
+    "value": "Organizadores"
+  },
+  {
+    "_id": "i18n-message-hu-event-following-all",
+    "key": "event.following.all",
+    "lang": "hu",
+    "value": "Összes követett szervező ({count})"
+  },
+  {
+    "_id": "i18n-message-hu-event-following-choose",
+    "key": "event.following.choose",
+    "lang": "hu",
+    "value": "Választás"
+  },
+  {
+    "_id": "i18n-message-hu-event-following-organizers",
+    "key": "event.following.organizers",
+    "lang": "hu",
+    "value": "Szervezők"
+  },
+  {
+    "_id": "i18n-message-de-game-type",
+    "key": "game.type",
+    "lang": "de",
+    "value": "Spieltyp"
+  },
+  {
+    "_id": "i18n-message-de-game-type-single",
+    "key": "game.type.single",
+    "lang": "de",
+    "value": "Einzeln"
+  },
+  {
+    "_id": "i18n-message-de-game-type-pair",
+    "key": "game.type.pair",
+    "lang": "de",
+    "value": "Paar"
+  },
+  {
+    "_id": "i18n-message-de-game-type-met",
+    "key": "game.type.met",
+    "lang": "de",
+    "value": "Bekanntschaften"
+  },
+  {
+    "_id": "i18n-message-de-game-type-all",
+    "key": "game.type.all",
+    "lang": "de",
+    "value": "Alle Freunde"
+  },
+  {
+    "_id": "i18n-message-de-game-type-failed",
+    "key": "game.type.failed",
+    "lang": "de",
+    "value": "Die Liste konnte nicht geöffnet werden. Bitte versuche es erneut."
+  },
+  {
+    "_id": "i18n-message-en-game-type",
+    "key": "game.type",
+    "lang": "en",
+    "value": "Game type"
+  },
+  {
+    "_id": "i18n-message-en-game-type-single",
+    "key": "game.type.single",
+    "lang": "en",
+    "value": "Single"
+  },
+  {
+    "_id": "i18n-message-en-game-type-pair",
+    "key": "game.type.pair",
+    "lang": "en",
+    "value": "Pair"
+  },
+  {
+    "_id": "i18n-message-en-game-type-met",
+    "key": "game.type.met",
+    "lang": "en",
+    "value": "People you’ve met"
+  },
+  {
+    "_id": "i18n-message-en-game-type-all",
+    "key": "game.type.all",
+    "lang": "en",
+    "value": "All friends"
+  },
+  {
+    "_id": "i18n-message-en-game-type-failed",
+    "key": "game.type.failed",
+    "lang": "en",
+    "value": "Could not open the list. Please try again."
+  },
+  {
+    "_id": "i18n-message-es-game-type",
+    "key": "game.type",
+    "lang": "es",
+    "value": "Tipo de juego"
+  },
+  {
+    "_id": "i18n-message-es-game-type-single",
+    "key": "game.type.single",
+    "lang": "es",
+    "value": "Individual"
+  },
+  {
+    "_id": "i18n-message-es-game-type-pair",
+    "key": "game.type.pair",
+    "lang": "es",
+    "value": "Pareja"
+  },
+  {
+    "_id": "i18n-message-es-game-type-met",
+    "key": "game.type.met",
+    "lang": "es",
+    "value": "Personas que conociste"
+  },
+  {
+    "_id": "i18n-message-es-game-type-all",
+    "key": "game.type.all",
+    "lang": "es",
+    "value": "Todos los amigos"
+  },
+  {
+    "_id": "i18n-message-es-game-type-failed",
+    "key": "game.type.failed",
+    "lang": "es",
+    "value": "No se pudo abrir la lista. Inténtalo de nuevo."
+  },
+  {
+    "_id": "i18n-message-hu-game-type",
+    "key": "game.type",
+    "lang": "hu",
+    "value": "Játéktípus"
+  },
+  {
+    "_id": "i18n-message-hu-game-type-single",
+    "key": "game.type.single",
+    "lang": "hu",
+    "value": "Egyéni"
+  },
+  {
+    "_id": "i18n-message-hu-game-type-pair",
+    "key": "game.type.pair",
+    "lang": "hu",
+    "value": "Páros"
+  },
+  {
+    "_id": "i18n-message-hu-game-type-met",
+    "key": "game.type.met",
+    "lang": "hu",
+    "value": "Akikkel találkoztál"
+  },
+  {
+    "_id": "i18n-message-hu-game-type-all",
+    "key": "game.type.all",
+    "lang": "hu",
+    "value": "Minden ismerős"
+  },
+  {
+    "_id": "i18n-message-hu-game-type-failed",
+    "key": "game.type.failed",
+    "lang": "hu",
+    "value": "A lista nem nyitható meg. Próbáld újra."
   }
 ]

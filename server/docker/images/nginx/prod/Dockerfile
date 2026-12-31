@@ -26,4 +26,6 @@ COPY --chmod=0644 --from=frontend-prod . /usr/share/nginx/html
 RUN find /usr/share/nginx/html -type d -exec chmod 0755 {} + && \
     su -s /bin/sh nginx -c 'tar -cf /dev/null -C /usr/share/nginx/html .'
 
+COPY --from=nginx-config --chmod=0755 landing.sh /scripts/landing.sh
+ENTRYPOINT ["/scripts/landing.sh"]
 CMD ["/scripts/nginx-production-entrypoint.sh"]

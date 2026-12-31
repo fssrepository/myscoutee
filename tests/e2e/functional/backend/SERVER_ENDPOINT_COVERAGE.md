@@ -44,8 +44,8 @@ Latest local validation:
 server e2e: 49 passed, 0 failed, 0 skipped, 49 selected
 ```
 
-This is a historical execution result. The current authored inventory is 77
-safe contracts; 14 of those are the operator cases authored for the later run.
+This is a historical execution result. The collection has 78 default contracts and one E2E-only media check.
+Of the default contracts, 14 cover operator endpoints.
 
 ## E2E Mutation Flows
 
@@ -73,13 +73,19 @@ Covered flows:
 - Operator configuration lifecycle: save/reload, admin/social normalization, managed branding, public projection, payment routing and credential retention, Stripe/Barion validation, write-only credential masking, provider-switch cleanup, and semantic restore.
 - Operator registry selection: inspect, reject endpoint/scope/URL-shape mismatch, normalize root URLs, invalidate stale tokens, require single-use confirmation and explicit registration, and idempotently disconnect an unregistered selection.
 
+| Flow | Server checks |
+| --- | --- |
+| [Profile birthday](flows/profile-state/birthday/birthday.mjs) | Invalid calendar dates, derived age and reload through both profile routes |
+| [Chat requests](flows/chat/requests/chat-requests.mjs) | Consent, repeated approval, room isolation, malformed text and binary WebSocket closure |
+| [Message lifecycle](flows/chat/message-lifecycle/chat-message-lifecycle.mjs) | Device registration and removal on the authenticated demo profile |
+
 Latest local validation:
 
 ```text
 server e2e: 7 passed, 0 failed, 0 skipped, 7 selected
 ```
 
-This is a historical execution result. The current authored inventory is 14
+This is a historical execution result. The collection has 18
 mutation cases; 3 of those are the operator state-machine flows authored for
 the later run.
 

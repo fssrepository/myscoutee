@@ -30108,11 +30108,11 @@
     "baseGroupId": "myscoutee-work"
   },
   {
-    "_id": "work:explanation-home.filters-en-v5",
+    "_id": "work:explanation-home.filters-en-v6",
     "documentType": "explanation",
     "lang": "en",
     "languageLabel": "English",
-    "version": 5,
+    "version": 6,
     "active": true,
     "title": "Profile filters",
     "summary": "Tune who appears in discovery.",
@@ -30123,6 +30123,14 @@
     "updatedDate": "2026-10-07T00:00:00.000Z",
     "updatedUser": "system",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Game type",
+        "blurb": "",
+        "contentHtml": "<p>Choose Single to rate one person or Pair to rate two together. Turn on Friends to see people with a mutual friend in Single or to pair your own friends in Pair. Use Choose to narrow the results to specific friends.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -30297,11 +30305,11 @@
     "baseGroupId": "myscoutee-work"
   },
   {
-    "_id": "work:explanation-home.filters-hu-v5",
+    "_id": "work:explanation-home.filters-hu-v6",
     "documentType": "explanation",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 5,
+    "version": 6,
     "active": true,
     "title": "Profil szűrői",
     "summary": "Állítsd be, kik jelenjenek meg a felfedezésben.",
@@ -30312,6 +30320,14 @@
     "updatedDate": "2026-10-07T00:00:00.000Z",
     "updatedUser": "system",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Játéktípus",
+        "blurb": "",
+        "contentHtml": "<p>Egyéni módban egy embert, páros módban két embert értékelhetsz együtt. Ha bekapcsolod a Barátok szűrőt, egyéni módban közös ismerősön keresztül kapsz ajánlásokat, páros módban saját ismerőseidet párosíthatod. A Választás gombbal konkrét személyekre is szűkíthetsz.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -44948,11 +44964,11 @@
     "baseGroupId": "myscoutee-community"
   },
   {
-    "_id": "community:explanation-home.filters-en-v5",
+    "_id": "community:explanation-home.filters-en-v6",
     "documentType": "explanation",
     "lang": "en",
     "languageLabel": "English",
-    "version": 5,
+    "version": 6,
     "active": true,
     "title": "Profile filters",
     "summary": "Tune who appears in discovery.",
@@ -44963,6 +44979,14 @@
     "updatedDate": "2026-10-07T00:00:00.000Z",
     "updatedUser": "system",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Game type",
+        "blurb": "",
+        "contentHtml": "<p>Choose Single to rate one person or Pair to rate two together. Turn on Friends to see people with a mutual friend in Single or to pair your own friends in Pair. Use Choose to narrow the results to specific friends.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -45137,11 +45161,11 @@
     "baseGroupId": "myscoutee-community"
   },
   {
-    "_id": "community:explanation-home.filters-hu-v5",
+    "_id": "community:explanation-home.filters-hu-v6",
     "documentType": "explanation",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 5,
+    "version": 6,
     "active": true,
     "title": "Profil szűrői",
     "summary": "Állítsd be, kik jelenjenek meg a felfedezésben.",
@@ -45152,6 +45176,14 @@
     "updatedDate": "2026-10-07T00:00:00.000Z",
     "updatedUser": "system",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Játéktípus",
+        "blurb": "",
+        "contentHtml": "<p>Egyéni módban egy embert, páros módban két embert értékelhetsz együtt. Ha bekapcsolod a Barátok szűrőt, egyéni módban közös ismerősön keresztül kapsz ajánlásokat, páros módban saját ismerőseidet párosíthatod. A Választás gombbal konkrét személyekre is szűkíthetsz.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -131187,13 +131219,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-home.game-de-v7",
+    "_id": "community:explanation-home.game-de-v8",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "home.game",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 7,
+    "version": 8,
     "active": true,
     "presentation": "tour",
     "title": "Heimkarten",
@@ -131223,46 +131255,6 @@
         "title": "Spieleinstellungen",
         "blurb": "",
         "contentHtml": "<p>Wähle neue Leute, frühere Bekanntschaften oder beides. Für ein Wiedersehen kannst du die Auswahl auf Personen beschränken, die du erst einmal getroffen hast. Schalte beide Gruppenoptionen aus, um das Spiel zu pausieren.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Entdeckungsmodus",
-        "blurb": "",
-        "contentHtml": "<p>Wählen Sie aus, wie Personen zugeordnet werden, bevor Sie Karten überprüfen. Wenn Sie diesen Modus ändern, ändern sich die Vorschläge und verfügbaren Suchfelder.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Individuelle Profile",
-        "blurb": "",
-        "contentHtml": "<p>Durchsuchen Sie jeweils ein Profil und vergleichen Sie es mit Ihren Präferenzen. Nutzen Sie dies, wenn Sie für jede Person separat entscheiden möchten.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Gemeinsame Freunde",
-        "blurb": "",
-        "contentHtml": "<p>Finden Sie Vorschläge, die durch gemeinsame Freunde verbunden sind. Die zusätzlichen Suchfelder helfen dabei, die Liste auf Personen im selben sozialen Umfeld einzugrenzen.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Innerhalb Ihres Netzwerks",
-        "blurb": "",
-        "contentHtml": "<p>Durchsuchen Sie Personen, die mit Ihrem bestehenden Netzwerk verbunden sind. Diese Ansicht hilft Ihnen, Profile anhand von Beziehungen zu entdecken, die Sie bereits teilen.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Außerhalb Ihres Netzwerks",
-        "blurb": "",
-        "contentHtml": "<p>Entdecken Sie Profile, die über Ihre aktuellen Kontakte hinausgehen. Verwenden Sie diese Ansicht, wenn Sie die Personen, die Sie entdecken können, erweitern möchten.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -131360,13 +131352,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-home.game-es-v7",
+    "_id": "community:explanation-home.game-es-v8",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "home.game",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 7,
+    "version": 8,
     "active": true,
     "presentation": "tour",
     "title": "Tarjetas de inicio",
@@ -131396,46 +131388,6 @@
         "title": "Ajustes del juego",
         "blurb": "",
         "contentHtml": "<p>Elige gente nueva, personas que ya conoces o ambas opciones. Puedes limitar los reencuentros a personas que solo has visto una vez. Desactiva las dos opciones de grupo para pausar el juego.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "modo de descubrimiento",
-        "blurb": "",
-        "contentHtml": "<p>elija cómo se relacionan las personas antes de revisar las tarjetas. Cambiar este modo cambia las sugerencias y los campos de búsqueda disponibles.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "perfiles individuales",
-        "blurb": "",
-        "contentHtml": "<p>Explore un perfil a la vez y compárelo con sus preferencias. Utilízalo cuando quieras decidir por separado para cada persona.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Amigos en común",
-        "blurb": "",
-        "contentHtml": "<p>encuentre sugerencias conectadas a través de amigos en común. Los campos de búsqueda adicionales ayudan a limitar la lista a personas del mismo círculo social.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Dentro de tu red",
-        "blurb": "",
-        "contentHtml": "<p>busque personas conectadas a su red existente. Esta vista le ayuda a descubrir perfiles a través de relaciones que ya comparte.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Fuera de su red",
-        "blurb": "",
-        "contentHtml": "<p>Explore perfiles más allá de sus conexiones actuales. Utilice esta vista cuando desee ampliar las personas que puede descubrir.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -167279,13 +167231,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-home.game-de-v7",
+    "_id": "work:explanation-home.game-de-v8",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "home.game",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 7,
+    "version": 8,
     "active": true,
     "presentation": "tour",
     "title": "Heimkarten",
@@ -167315,46 +167267,6 @@
         "title": "Spieleinstellungen",
         "blurb": "",
         "contentHtml": "<p>Wähle neue Leute, frühere Bekanntschaften oder beides. Für ein Wiedersehen kannst du die Auswahl auf Personen beschränken, die du erst einmal getroffen hast. Schalte beide Gruppenoptionen aus, um das Spiel zu pausieren.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Entdeckungsmodus",
-        "blurb": "",
-        "contentHtml": "<p>Wählen Sie aus, wie Personen zugeordnet werden, bevor Sie Karten überprüfen. Wenn Sie diesen Modus ändern, ändern sich die Vorschläge und verfügbaren Suchfelder.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Individuelle Profile",
-        "blurb": "",
-        "contentHtml": "<p>Durchsuchen Sie jeweils ein Profil und vergleichen Sie es mit Ihren Präferenzen. Nutzen Sie dies, wenn Sie für jede Person separat entscheiden möchten.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Gemeinsame Freunde",
-        "blurb": "",
-        "contentHtml": "<p>Finden Sie Vorschläge, die durch gemeinsame Freunde verbunden sind. Die zusätzlichen Suchfelder helfen dabei, die Liste auf Personen im selben sozialen Umfeld einzugrenzen.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Innerhalb Ihres Netzwerks",
-        "blurb": "",
-        "contentHtml": "<p>Durchsuchen Sie Personen, die mit Ihrem bestehenden Netzwerk verbunden sind. Diese Ansicht hilft Ihnen, Profile anhand von Beziehungen zu entdecken, die Sie bereits teilen.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Außerhalb Ihres Netzwerks",
-        "blurb": "",
-        "contentHtml": "<p>Entdecken Sie Profile, die über Ihre aktuellen Kontakte hinausgehen. Verwenden Sie diese Ansicht, wenn Sie die Personen, die Sie entdecken können, erweitern möchten.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -167452,13 +167364,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-home.game-es-v7",
+    "_id": "work:explanation-home.game-es-v8",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "home.game",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 7,
+    "version": 8,
     "active": true,
     "presentation": "tour",
     "title": "Tarjetas de inicio",
@@ -167488,46 +167400,6 @@
         "title": "Ajustes del juego",
         "blurb": "",
         "contentHtml": "<p>Elige gente nueva, personas que ya conoces o ambas opciones. Puedes limitar los reencuentros a personas que solo has visto una vez. Desactiva las dos opciones de grupo para pausar el juego.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "modo de descubrimiento",
-        "blurb": "",
-        "contentHtml": "<p>elija cómo se relacionan las personas antes de revisar las tarjetas. Cambiar este modo cambia las sugerencias y los campos de búsqueda disponibles.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "perfiles individuales",
-        "blurb": "",
-        "contentHtml": "<p>Explore un perfil a la vez y compárelo con sus preferencias. Utilízalo cuando quieras decidir por separado para cada persona.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Amigos en común",
-        "blurb": "",
-        "contentHtml": "<p>encuentre sugerencias conectadas a través de amigos en común. Los campos de búsqueda adicionales ayudan a limitar la lista a personas del mismo círculo social.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Dentro de tu red",
-        "blurb": "",
-        "contentHtml": "<p>busque personas conectadas a su red existente. Esta vista le ayuda a descubrir perfiles a través de relaciones que ya comparte.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Fuera de su red",
-        "blurb": "",
-        "contentHtml": "<p>Explore perfiles más allá de sus conexiones actuales. Utilice esta vista cuando desee ampliar las personas que puede descubrir.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -224007,19 +223879,27 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-home.filters-de-v5",
+    "_id": "community:explanation-home.filters-de-v6",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "home.filters",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 5,
+    "version": 6,
     "active": true,
     "presentation": "tour",
     "title": "Profilfilter",
     "summary": "Stellen Sie ein, wer in der Entdeckung erscheint.",
     "description": "Legen Sie anhand von Alter, Größe, Identität, Interessen, Werten und Lebensstilpräferenzen fest, wer bei der Entdeckung erscheinen darf. Durch Anwenden der Auswahl werden Vorschläge aktualisiert, ohne das Profil einer anderen Person zu ändern.",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Spieltyp",
+        "blurb": "",
+        "contentHtml": "<p>Wähle Einzeln für eine Person oder Paar für zwei Personen. Aktiviere Freunde, um Personen mit gemeinsamen Freunden zu sehen oder zwei deiner Freunde als Paar zu bewerten. Mit Auswählen kannst du bestimmte Freunde auswählen.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -224196,19 +224076,27 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-home.filters-es-v5",
+    "_id": "community:explanation-home.filters-es-v6",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "home.filters",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 5,
+    "version": 6,
     "active": true,
     "presentation": "tour",
     "title": "Filtros de perfil",
     "summary": "Sintoniza quién aparece en el descubrimiento.",
     "description": "establezca quién puede aparecer en el descubrimiento mediante edad, altura, identidad, intereses, valores y preferencias de estilo de vida. La aplicación de las opciones actualiza las sugerencias sin cambiar el perfil de nadie.",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Tipo de juego",
+        "blurb": "",
+        "contentHtml": "<p>Elige Individual para valorar a una persona o Pareja para valorar a dos juntas. Activa Amigos para ver personas con amigos en común o formar parejas entre tus amigos. Pulsa Elegir para filtrar por personas concretas.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -247256,7 +247144,7 @@
     "lang": "de",
     "languageLabel": "Deutsch",
     "version": 5,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Profilfilter",
     "summary": "Stellen Sie ein, wer in der Entdeckung erscheint.",
@@ -247440,7 +247328,7 @@
     "lang": "en",
     "languageLabel": "English",
     "version": 5,
-    "active": true,
+    "active": false,
     "title": "Profile filters",
     "summary": "Tune who appears in discovery.",
     "description": "Set who can appear in discovery using age, height, identity, interests, values, and lifestyle preferences. Applying the choices refreshes suggestions without changing anyone’s profile.",
@@ -247634,7 +247522,7 @@
     "lang": "es",
     "languageLabel": "Español",
     "version": 5,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Filtros de perfil",
     "summary": "Sintoniza quién aparece en el descubrimiento.",
@@ -247818,7 +247706,7 @@
     "lang": "hu",
     "languageLabel": "Magyar",
     "version": 5,
-    "active": true,
+    "active": false,
     "title": "Profil szűrői",
     "summary": "Állítsd be, kik jelenjenek meg a felfedezésben.",
     "description": "A kor, magasság, identitás, érdeklődés, értékek és életmód alapján szabályozhatod, kik jelenjenek meg a felfedezésben. Alkalmazáskor az ajánlások frissülnek, mások profilja nem változik.",
@@ -262709,19 +262597,27 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-home.filters-de-v5",
+    "_id": "work:explanation-home.filters-de-v6",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "home.filters",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 5,
+    "version": 6,
     "active": true,
     "presentation": "tour",
     "title": "Profilfilter",
     "summary": "Stellen Sie ein, wer in der Entdeckung erscheint.",
     "description": "Legen Sie anhand von Alter, Größe, Identität, Interessen, Werten und Lebensstilpräferenzen fest, wer bei der Entdeckung erscheinen darf. Durch Anwenden der Auswahl werden Vorschläge aktualisiert, ohne das Profil einer anderen Person zu ändern.",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Spieltyp",
+        "blurb": "",
+        "contentHtml": "<p>Wähle Einzeln für eine Person oder Paar für zwei Personen. Aktiviere Freunde, um Personen mit gemeinsamen Freunden zu sehen oder zwei deiner Freunde als Paar zu bewerten. Mit Auswählen kannst du bestimmte Freunde auswählen.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -262898,19 +262794,27 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-home.filters-es-v5",
+    "_id": "work:explanation-home.filters-es-v6",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "home.filters",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 5,
+    "version": 6,
     "active": true,
     "presentation": "tour",
     "title": "Filtros de perfil",
     "summary": "Sintoniza quién aparece en el descubrimiento.",
     "description": "establezca quién puede aparecer en el descubrimiento mediante edad, altura, identidad, intereses, valores y preferencias de estilo de vida. La aplicación de las opciones actualiza las sugerencias sin cambiar el perfil de nadie.",
     "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Tipo de juego",
+        "blurb": "",
+        "contentHtml": "<p>Elige Individual para valorar a una persona o Pareja para valorar a dos juntas. Activa Amigos para ver personas con amigos en común o formar parejas entre tus amigos. Pulsa Elegir para filtrar por personas concretas.</p>"
+      },
       {
         "id": "guide-home-filter-basics",
         "guideStepId": "home-filter-basics",
@@ -290167,11 +290071,11 @@
     "baseGroupId": "myscoutee-community"
   },
   {
-    "_id": "community:explanation-home.game-en-v7",
+    "_id": "community:explanation-home.game-en-v8",
     "documentType": "explanation",
     "lang": "en",
     "languageLabel": "English",
-    "version": 7,
+    "version": 8,
     "active": true,
     "title": "Home cards",
     "summary": "Rate cards, switch groups, and revisit ratings.",
@@ -290205,46 +290109,6 @@
         "title": "Game settings",
         "blurb": "",
         "contentHtml": "<p>Choose new people, people you’ve met, or both. For repeat meetings, you can limit the group to people you’ve met only once. Turn both group options off to pause the game.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Discovery mode",
-        "blurb": "",
-        "contentHtml": "<p>Choose how people are matched before you review cards. Changing this mode changes the suggestions and available search fields.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Individual profiles",
-        "blurb": "",
-        "contentHtml": "<p>Browse one profile at a time and compare it with your preferences. Use this when you want to decide separately for each person.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Friends in common",
-        "blurb": "",
-        "contentHtml": "<p>Find suggestions connected through mutual friends. The extra search fields help narrow the list to people in the same social circle.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Inside your network",
-        "blurb": "",
-        "contentHtml": "<p>Browse people connected to your existing network. This view helps you discover profiles through relationships you already share.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Outside your network",
-        "blurb": "",
-        "contentHtml": "<p>Explore profiles beyond your current connections. Use this view when you want to broaden the people you can discover.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -290497,11 +290361,11 @@
     "baseGroupId": "myscoutee-community"
   },
   {
-    "_id": "community:explanation-home.game-hu-v7",
+    "_id": "community:explanation-home.game-hu-v8",
     "documentType": "explanation",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 7,
+    "version": 8,
     "active": true,
     "title": "Kezdőlap kártyái",
     "summary": "Értékelés, kártyacsoportok és előzmények.",
@@ -290535,46 +290399,6 @@
         "title": "Játékbeállítások",
         "blurb": "",
         "contentHtml": "<p>Találkozhatsz új emberekkel, korábbi résztvevőkkel vagy mindkét körrel. Az újratalálkozást azokra szűkítheted, akikkel eddig csak egyszer találkoztál. A játék szüneteltetéséhez kapcsold ki mindkét csoportot.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Felfedezési mód",
-        "blurb": "",
-        "contentHtml": "<p>Itt választhatod ki, milyen módon böngészed az embereket. A módváltás az ajánlásokat és az elérhető keresőmezőket is megváltoztatja.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Egyéni profilok",
-        "blurb": "",
-        "contentHtml": "<p>Egyszerre egy profilt böngészhetsz, és az érdeklődésed alapján értékelheted. Akkor használd, ha minden emberről külön szeretnél dönteni.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Közös ismerősök",
-        "blurb": "",
-        "contentHtml": "<p>Közös ismerősökön keresztül kapcsolódó ajánlásokat kereshetsz. A további keresőmezőkkel a közös társaságra szűkítheted a listát.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "A hálózatodon belül",
-        "blurb": "",
-        "contentHtml": "<p>A meglévő kapcsolati hálódhoz tartozó embereket böngészheted. Így olyan profilokat fedezhetsz fel, akikhez már van közös kapcsolódásod.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "A hálózatodon kívül",
-        "blurb": "",
-        "contentHtml": "<p>A jelenlegi kapcsolataidon kívüli profilokat fedezheted fel. Akkor válaszd ezt a nézetet, ha új emberek felé szeretnéd bővíteni a keresést.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -327665,11 +327489,11 @@
     "baseGroupId": "myscoutee-work"
   },
   {
-    "_id": "work:explanation-home.game-en-v7",
+    "_id": "work:explanation-home.game-en-v8",
     "documentType": "explanation",
     "lang": "en",
     "languageLabel": "English",
-    "version": 7,
+    "version": 8,
     "active": true,
     "title": "Home cards",
     "summary": "Rate cards, switch groups, and revisit ratings.",
@@ -327703,46 +327527,6 @@
         "title": "Game settings",
         "blurb": "",
         "contentHtml": "<p>Choose new people, people you’ve met, or both. For repeat meetings, you can limit the group to people you’ve met only once. Turn both group options off to pause the game.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Discovery mode",
-        "blurb": "",
-        "contentHtml": "<p>Choose how people are matched before you review cards. Changing this mode changes the suggestions and available search fields.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Individual profiles",
-        "blurb": "",
-        "contentHtml": "<p>Browse one profile at a time and compare it with your preferences. Use this when you want to decide separately for each person.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Friends in common",
-        "blurb": "",
-        "contentHtml": "<p>Find suggestions connected through mutual friends. The extra search fields help narrow the list to people in the same social circle.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "Inside your network",
-        "blurb": "",
-        "contentHtml": "<p>Browse people connected to your existing network. This view helps you discover profiles through relationships you already share.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "Outside your network",
-        "blurb": "",
-        "contentHtml": "<p>Explore profiles beyond your current connections. Use this view when you want to broaden the people you can discover.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -327995,11 +327779,11 @@
     "baseGroupId": "myscoutee-work"
   },
   {
-    "_id": "work:explanation-home.game-hu-v7",
+    "_id": "work:explanation-home.game-hu-v8",
     "documentType": "explanation",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 7,
+    "version": 8,
     "active": true,
     "title": "Kezdőlap kártyái",
     "summary": "Értékelés, kártyacsoportok és előzmények.",
@@ -328033,46 +327817,6 @@
         "title": "Játékbeállítások",
         "blurb": "",
         "contentHtml": "<p>Találkozhatsz új emberekkel, korábbi résztvevőkkel vagy mindkét körrel. Az újratalálkozást azokra szűkítheted, akikkel eddig csak egyszer találkoztál. A játék szüneteltetéséhez kapcsold ki mindkét csoportot.</p>"
-      },
-      {
-        "id": "guide-home-mode",
-        "guideStepId": "home-mode",
-        "icon": "help_outline",
-        "title": "Felfedezési mód",
-        "blurb": "",
-        "contentHtml": "<p>Itt választhatod ki, milyen módon böngészed az embereket. A módváltás az ajánlásokat és az elérhető keresőmezőket is megváltoztatja.</p>"
-      },
-      {
-        "id": "guide-home-mode-single",
-        "guideStepId": "home-mode:single",
-        "icon": "help_outline",
-        "title": "Egyéni profilok",
-        "blurb": "",
-        "contentHtml": "<p>Egyszerre egy profilt böngészhetsz, és az érdeklődésed alapján értékelheted. Akkor használd, ha minden emberről külön szeretnél dönteni.</p>"
-      },
-      {
-        "id": "guide-home-mode-friends-in-common",
-        "guideStepId": "home-mode:friends-in-common",
-        "icon": "help_outline",
-        "title": "Közös ismerősök",
-        "blurb": "",
-        "contentHtml": "<p>Közös ismerősökön keresztül kapcsolódó ajánlásokat kereshetsz. A további keresőmezőkkel a közös társaságra szűkítheted a listát.</p>"
-      },
-      {
-        "id": "guide-home-mode-separated-friends",
-        "guideStepId": "home-mode:separated-friends",
-        "icon": "help_outline",
-        "title": "A hálózatodon belül",
-        "blurb": "",
-        "contentHtml": "<p>A meglévő kapcsolati hálódhoz tartozó embereket böngészheted. Így olyan profilokat fedezhetsz fel, akikhez már van közös kapcsolódásod.</p>"
-      },
-      {
-        "id": "guide-home-mode-outside-network",
-        "guideStepId": "home-mode:outside-network",
-        "icon": "help_outline",
-        "title": "A hálózatodon kívül",
-        "blurb": "",
-        "contentHtml": "<p>A jelenlegi kapcsolataidon kívüli profilokat fedezheted fel. Akkor válaszd ezt a nézetet, ha új emberek felé szeretnéd bővíteni a keresést.</p>"
       },
       {
         "id": "guide-home-filter",
@@ -343208,7 +342952,7 @@
     "lang": "de",
     "languageLabel": "Deutsch",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Heimkarten",
     "summary": "Karten bewerten, Gruppen wechseln und Bewertungen erneut besuchen.",
@@ -343376,7 +343120,7 @@
     "lang": "en",
     "languageLabel": "English",
     "version": 7,
-    "active": true,
+    "active": false,
     "title": "Home cards",
     "summary": "Rate cards, switch groups, and revisit ratings.",
     "description": "Learn how to rate a card and control which suggestions appear.",
@@ -343554,7 +343298,7 @@
     "lang": "es",
     "languageLabel": "Español",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Tarjetas de inicio",
     "summary": "Hojas de tarifas, cambios de grupos y calificaciones de revisita.",
@@ -343722,7 +343466,7 @@
     "lang": "hu",
     "languageLabel": "Magyar",
     "version": 7,
-    "active": true,
+    "active": false,
     "title": "Kezdőlap kártyái",
     "summary": "Értékelés, kártyacsoportok és előzmények.",
     "description": "Itt megtudhatod, hogyan értékelj, és hogyan válaszd ki a megjelenő ajánlásokat.",
@@ -351802,6 +351546,1326 @@
       }
     ],
     "contextKey": "navigation.menu",
+    "presentation": "tour",
+    "baseGroupId": null
+  },
+  {
+    "isSystem": false,
+    "createdDate": "2026-10-07T00:00:00.000Z",
+    "createdUser": "system",
+    "_id": "explanation-home-filters-default-de-v6",
+    "documentType": "explanation",
+    "baseGroupId": null,
+    "contextKey": "home.filters",
+    "lang": "de",
+    "languageLabel": "Deutsch",
+    "version": 6,
+    "active": true,
+    "presentation": "tour",
+    "title": "Profilfilter",
+    "summary": "Stellen Sie ein, wer in der Entdeckung erscheint.",
+    "description": "Legen Sie anhand von Alter, Größe, Identität, Interessen, Werten und Lebensstilpräferenzen fest, wer bei der Entdeckung erscheinen darf. Durch Anwenden der Auswahl werden Vorschläge aktualisiert, ohne das Profil einer anderen Person zu ändern.",
+    "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Spieltyp",
+        "blurb": "",
+        "contentHtml": "<p>Wähle Einzeln für eine Person oder Paar für zwei Personen. Aktiviere Freunde, um Personen mit gemeinsamen Freunden zu sehen oder zwei deiner Freunde als Paar zu bewerten. Mit Auswählen kannst du bestimmte Freunde auswählen.</p>"
+      },
+      {
+        "id": "guide-home-filter-basics",
+        "guideStepId": "home-filter-basics",
+        "icon": "help_outline",
+        "title": "Alter und Größe",
+        "blurb": "",
+        "contentHtml": "<p>Legen Sie die Alters- und Größenbereiche für Personen fest, die in Discovery angezeigt werden. Dadurch werden die Vorschläge auf Profile beschränkt, die besser zu Ihren Wünschen passen.</p>"
+      },
+      {
+        "id": "guide-home-filter-horoscopes-trigger",
+        "guideStepId": "home-filter-horoscopes:trigger",
+        "icon": "help_outline",
+        "title": "Horoskop",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Horoskopzeichen aus, die Sie in die Entdeckung einbeziehen möchten. Dadurch werden die Vorschläge eingegrenzt, ohne das Profil einer anderen Person zu ändern.</p>"
+      },
+      {
+        "id": "guide-home-filter-languages-trigger",
+        "guideStepId": "home-filter-languages:trigger",
+        "icon": "help_outline",
+        "title": "Sprachen",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Sprachen aus, die für die Konversation wichtig sind. Wenn Sie diese Präferenz anpassen, können Sie leichter Menschen finden, mit denen Sie kommunizieren können.</p>"
+      },
+      {
+        "id": "guide-home-filter-values-trigger",
+        "guideStepId": "home-filter-values:trigger",
+        "icon": "help_outline",
+        "title": "Werte",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Werte, die Ihnen wichtig sind. Der Filter fügt Profile mit kompatiblen Prioritäten in Ihre Entdeckungsliste ein.</p>"
+      },
+      {
+        "id": "guide-home-filter-religions-trigger",
+        "guideStepId": "home-filter-religions:trigger",
+        "icon": "help_outline",
+        "title": "Überzeugungen",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Glaubenspräferenzen aus, die in einer Verbindung wichtig sind. Diese Auswahlmöglichkeiten verfeinern die Vorschläge und folgen den Datenschutzeinstellungen Ihres Profils.</p>"
+      },
+      {
+        "id": "guide-home-filter-interests-trigger",
+        "guideStepId": "home-filter-interests:trigger",
+        "icon": "help_outline",
+        "title": "Interessen",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie gemeinsame Interessen aus, nach denen gesucht werden soll. Ähnliche Interessen können Ihnen einen einfachen Ausgangspunkt für ein Gespräch oder eine Aktivität bieten.</p>"
+      },
+      {
+        "id": "guide-home-filter-physiques-trigger",
+        "guideStepId": "home-filter-physiques:trigger",
+        "icon": "help_outline",
+        "title": "Körperbau",
+        "blurb": "",
+        "contentHtml": "<p>Legen Sie die Körpertyppräferenzen fest, die bei der Erkennung berücksichtigt werden sollen. Dadurch werden die Karten eingegrenzt, ohne dass die Profildaten einer Person geändert werden.</p>"
+      },
+      {
+        "id": "guide-home-filter-smoking-trigger",
+        "guideStepId": "home-filter-smoking:trigger",
+        "icon": "help_outline",
+        "title": "Rauchen",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie die Rauchpräferenzen aus, die Sie sehen möchten. Dadurch können Sie sich auf Profile konzentrieren, deren Lebensstildetails Ihren Erwartungen entsprechen.</p>"
+      },
+      {
+        "id": "guide-home-filter-drinking-trigger",
+        "guideStepId": "home-filter-drinking:trigger",
+        "icon": "help_outline",
+        "title": "Trinken",
+        "blurb": "",
+        "contentHtml": "<p>Legen Sie fest, welche Trinkgewohnheiten für Sie relevant sind. Dies erleichtert den Vergleich der Lebensstilerwartungen vor dem Öffnen eines Profils.</p>"
+      },
+      {
+        "id": "guide-home-filter-workout-trigger",
+        "guideStepId": "home-filter-workout:trigger",
+        "icon": "help_outline",
+        "title": "Übung",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Aktivitätsniveaus, die zu Ihrem Lebensstil passen. Die Übereinstimmung dieser Präferenz kann Ihnen dabei helfen, Menschen mit ähnlichen Routinen zu finden.</p>"
+      },
+      {
+        "id": "guide-home-filter-pets-trigger",
+        "guideStepId": "home-filter-pets:trigger",
+        "icon": "help_outline",
+        "title": "Haustiere",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Haustierpräferenzen aus, die in Ihrem Zuhause und Ihren Plänen von Bedeutung sind. Dadurch können widersprüchliche Erwartungen vor der Verabredung vermieden werden.</p>"
+      },
+      {
+        "id": "guide-home-filter-genders-trigger",
+        "guideStepId": "home-filter-genders:trigger",
+        "icon": "help_outline",
+        "title": "Geschlecht",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie aus, welche Geschlechter in die Ermittlung einbezogen werden sollen. Ihre Auswahl steuert die angezeigten Profile und kann später geändert werden.</p>"
+      },
+      {
+        "id": "guide-home-filter-traitlabels-trigger",
+        "guideStepId": "home-filter-traitLabels:trigger",
+        "icon": "help_outline",
+        "title": "Persönlichkeitsmerkmale",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Merkmale aus, die Sie in einer Verbindung schätzen. Dadurch können Profile mit kompatiblen Qualitäten leichter gefunden und verglichen werden.</p>"
+      },
+      {
+        "id": "guide-home-filter-familyplans-trigger",
+        "guideStepId": "home-filter-familyPlans:trigger",
+        "icon": "help_outline",
+        "title": "Familienpläne",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Familienpläne, die zu Ihren passen. Ein frühzeitiger Vergleich hilft bei der Entscheidung, welche Profile genauer untersucht werden sollen.</p>"
+      },
+      {
+        "id": "guide-home-filter-children-trigger",
+        "guideStepId": "home-filter-children:trigger",
+        "icon": "help_outline",
+        "title": "Kinder",
+        "blurb": "",
+        "contentHtml": "<p>Legen Sie fest, ob Kinder eine wichtige Präferenz sind. Dadurch wird die Entdeckung mit Ihrer aktuellen Familiensituation und Ihren Plänen in Einklang gebracht.</p>"
+      },
+      {
+        "id": "guide-home-filter-lovestyles-trigger",
+        "guideStepId": "home-filter-loveStyles:trigger",
+        "icon": "help_outline",
+        "title": "Beziehungsstil",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Beziehungsstile, für die Sie offen sind. Klare Präferenzen machen es einfacher, Menschen mit ähnlichen Erwartungen zu finden.</p>"
+      },
+      {
+        "id": "guide-home-filter-communicationstyles-trigger",
+        "guideStepId": "home-filter-communicationStyles:trigger",
+        "icon": "help_outline",
+        "title": "Kommunikationsstil",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Kommunikationswege, die sich angenehm anfühlen. Dies fügt der Entdeckung Kontext hinzu und kann zu einem natürlichen ersten Gespräch führen.</p>"
+      },
+      {
+        "id": "guide-home-filter-sexualorientations-trigger",
+        "guideStepId": "home-filter-sexualOrientations:trigger",
+        "icon": "help_outline",
+        "title": "Orientierung",
+        "blurb": "",
+        "contentHtml": "<p>Wählen Sie Orientierungspräferenzen aus, die für die Entdeckung relevant sind. Diese Auswahl wirkt sich auf die angezeigten Profile aus, nicht auf deren gespeicherte Informationen.</p>"
+      },
+      {
+        "id": "guide-game-filter-apply",
+        "guideStepId": "game-filter-apply",
+        "icon": "help_outline",
+        "title": "Filter anwenden",
+        "blurb": "",
+        "contentHtml": "<p>Speichern Sie diese Auswahl und kehren Sie mit aktualisierten Ergebnissen zur Entdeckung zurück. Sie können das Filter-Popup später erneut öffnen, um sie anzupassen.</p>"
+      },
+      {
+        "id": "guide-close",
+        "guideStepId": "close",
+        "icon": "close",
+        "title": "Filter schließen",
+        "blurb": "",
+        "contentHtml": "<p>Schließen Sie dieses Popup und kehren Sie zur Erkennung zurück. Nicht angewendete Änderungen werden nicht gespeichert. Verwenden Sie daher „Übernehmen“, wenn die neuen Optionen wirksam werden sollen.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Rechte & App-Symbol",
+        "blurb": "",
+        "contentHtml": "<p>Der Standort zeigt Menschen und Events in der Nähe. Mitteilungen halten dich auf dem Laufenden. Ein Startsymbol bietet schnellen Zugriff. Alles ist optional, auch vor der Anmeldung.</p>"
+      }
+    ],
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system"
+  },
+  {
+    "_id": "explanation-home-filters-default-en-v6",
+    "documentType": "explanation",
+    "lang": "en",
+    "languageLabel": "English",
+    "version": 6,
+    "active": true,
+    "title": "Profile filters",
+    "summary": "Tune who appears in discovery.",
+    "description": "Set who can appear in discovery using age, height, identity, interests, values, and lifestyle preferences. Applying the choices refreshes suggestions without changing anyone’s profile.",
+    "headerColor": "violet",
+    "createdDate": "2026-09-29T00:00:00.000Z",
+    "createdUser": "system",
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system",
+    "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Game type",
+        "blurb": "",
+        "contentHtml": "<p>Choose Single to rate one person or Pair to rate two together. Turn on Friends to see people with a mutual friend in Single or to pair your own friends in Pair. Use Choose to narrow the results to specific friends.</p>"
+      },
+      {
+        "id": "guide-home-filter-basics",
+        "guideStepId": "home-filter-basics",
+        "icon": "help_outline",
+        "title": "Age and height",
+        "blurb": "",
+        "contentHtml": "<p>Set the age and height ranges for people shown in discovery. These limits narrow suggestions to profiles that better fit what you are looking for.</p>"
+      },
+      {
+        "id": "guide-home-filter-horoscopes-trigger",
+        "guideStepId": "home-filter-horoscopes:trigger",
+        "icon": "help_outline",
+        "title": "Horoscope",
+        "blurb": "",
+        "contentHtml": "<p>Choose horoscope signs to include in discovery. This narrows suggestions without changing anyone’s profile.</p>"
+      },
+      {
+        "id": "guide-home-filter-languages-trigger",
+        "guideStepId": "home-filter-languages:trigger",
+        "icon": "help_outline",
+        "title": "Languages",
+        "blurb": "",
+        "contentHtml": "<p>Select languages that matter for conversation. Matching this preference can help you find people you can communicate with more easily.</p>"
+      },
+      {
+        "id": "guide-home-filter-values-trigger",
+        "guideStepId": "home-filter-values:trigger",
+        "icon": "help_outline",
+        "title": "Values",
+        "blurb": "",
+        "contentHtml": "<p>Choose values that are important to you. The filter brings profiles with compatible priorities into your discovery list.</p>"
+      },
+      {
+        "id": "guide-home-filter-religions-trigger",
+        "guideStepId": "home-filter-religions:trigger",
+        "icon": "help_outline",
+        "title": "Beliefs",
+        "blurb": "",
+        "contentHtml": "<p>Select belief preferences that matter in a connection. These choices refine suggestions and follow your profile privacy settings.</p>"
+      },
+      {
+        "id": "guide-home-filter-interests-trigger",
+        "guideStepId": "home-filter-interests:trigger",
+        "icon": "help_outline",
+        "title": "Interests",
+        "blurb": "",
+        "contentHtml": "<p>Choose shared interests to look for. Similar interests can give you an easy starting point for a conversation or activity.</p>"
+      },
+      {
+        "id": "guide-home-filter-physiques-trigger",
+        "guideStepId": "home-filter-physiques:trigger",
+        "icon": "help_outline",
+        "title": "Physique",
+        "blurb": "",
+        "contentHtml": "<p>Set the body-type preferences discovery should consider. This narrows cards without changing anyone’s profile data.</p>"
+      },
+      {
+        "id": "guide-home-filter-smoking-trigger",
+        "guideStepId": "home-filter-smoking:trigger",
+        "icon": "help_outline",
+        "title": "Smoking",
+        "blurb": "",
+        "contentHtml": "<p>Choose the smoking preferences you want to see. This helps focus on profiles whose lifestyle details fit your expectations.</p>"
+      },
+      {
+        "id": "guide-home-filter-drinking-trigger",
+        "guideStepId": "home-filter-drinking:trigger",
+        "icon": "help_outline",
+        "title": "Drinking",
+        "blurb": "",
+        "contentHtml": "<p>Set which drinking habits are relevant to you. This makes lifestyle expectations easier to compare before opening a profile.</p>"
+      },
+      {
+        "id": "guide-home-filter-workout-trigger",
+        "guideStepId": "home-filter-workout:trigger",
+        "icon": "help_outline",
+        "title": "Exercise",
+        "blurb": "",
+        "contentHtml": "<p>Choose activity levels that suit your lifestyle. Matching this preference can help you find people with similar routines.</p>"
+      },
+      {
+        "id": "guide-home-filter-pets-trigger",
+        "guideStepId": "home-filter-pets:trigger",
+        "icon": "help_outline",
+        "title": "Pets",
+        "blurb": "",
+        "contentHtml": "<p>Select pet preferences that matter in your home and plans. This can prevent mismatched expectations before you arrange to meet.</p>"
+      },
+      {
+        "id": "guide-home-filter-genders-trigger",
+        "guideStepId": "home-filter-genders:trigger",
+        "icon": "help_outline",
+        "title": "Gender",
+        "blurb": "",
+        "contentHtml": "<p>Choose which genders to include in discovery. Your selection controls the profiles shown and can be changed later.</p>"
+      },
+      {
+        "id": "guide-home-filter-traitlabels-trigger",
+        "guideStepId": "home-filter-traitLabels:trigger",
+        "icon": "help_outline",
+        "title": "Personality traits",
+        "blurb": "",
+        "contentHtml": "<p>Select traits you value in a connection. This can make profiles with compatible qualities easier to find and compare.</p>"
+      },
+      {
+        "id": "guide-home-filter-familyplans-trigger",
+        "guideStepId": "home-filter-familyPlans:trigger",
+        "icon": "help_outline",
+        "title": "Family plans",
+        "blurb": "",
+        "contentHtml": "<p>Choose family plans that align with yours. Comparing this early helps decide which profiles to explore in more detail.</p>"
+      },
+      {
+        "id": "guide-home-filter-children-trigger",
+        "guideStepId": "home-filter-children:trigger",
+        "icon": "help_outline",
+        "title": "Children",
+        "blurb": "",
+        "contentHtml": "<p>Set whether having children is an important preference. This aligns discovery with your current family situation and plans.</p>"
+      },
+      {
+        "id": "guide-home-filter-lovestyles-trigger",
+        "guideStepId": "home-filter-loveStyles:trigger",
+        "icon": "help_outline",
+        "title": "Relationship style",
+        "blurb": "",
+        "contentHtml": "<p>Choose relationship styles you are open to. Clear preferences make it easier to find people with similar expectations.</p>"
+      },
+      {
+        "id": "guide-home-filter-communicationstyles-trigger",
+        "guideStepId": "home-filter-communicationStyles:trigger",
+        "icon": "help_outline",
+        "title": "Communication style",
+        "blurb": "",
+        "contentHtml": "<p>Select ways of communicating that feel comfortable. This adds context to discovery and can guide a natural first conversation.</p>"
+      },
+      {
+        "id": "guide-home-filter-sexualorientations-trigger",
+        "guideStepId": "home-filter-sexualOrientations:trigger",
+        "icon": "help_outline",
+        "title": "Orientation",
+        "blurb": "",
+        "contentHtml": "<p>Choose orientation preferences relevant to discovery. These choices affect the profiles shown, not their stored information.</p>"
+      },
+      {
+        "id": "guide-game-filter-apply",
+        "guideStepId": "game-filter-apply",
+        "icon": "help_outline",
+        "title": "Apply filters",
+        "blurb": "",
+        "contentHtml": "<p>Save these choices and return to discovery with updated results. You can reopen the filter popup later to adjust them.</p>"
+      },
+      {
+        "id": "guide-close",
+        "guideStepId": "close",
+        "icon": "close",
+        "title": "Close filters",
+        "blurb": "",
+        "contentHtml": "<p>Close this popup and return to discovery. Unapplied edits are not saved, so use Apply when you want the new choices to take effect.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Permissions & app icon",
+        "blurb": "",
+        "contentHtml": "<p>Location shows nearby people and events. Notifications keep you informed. Add a home-screen icon for quick access. All are optional; you can sign in or register without them.</p>"
+      }
+    ],
+    "contextKey": "home.filters",
+    "presentation": "tour",
+    "baseGroupId": null
+  },
+  {
+    "isSystem": false,
+    "createdDate": "2026-10-07T00:00:00.000Z",
+    "createdUser": "system",
+    "_id": "explanation-home-filters-default-es-v6",
+    "documentType": "explanation",
+    "baseGroupId": null,
+    "contextKey": "home.filters",
+    "lang": "es",
+    "languageLabel": "Español",
+    "version": 6,
+    "active": true,
+    "presentation": "tour",
+    "title": "Filtros de perfil",
+    "summary": "Sintoniza quién aparece en el descubrimiento.",
+    "description": "establezca quién puede aparecer en el descubrimiento mediante edad, altura, identidad, intereses, valores y preferencias de estilo de vida. La aplicación de las opciones actualiza las sugerencias sin cambiar el perfil de nadie.",
+    "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Tipo de juego",
+        "blurb": "",
+        "contentHtml": "<p>Elige Individual para valorar a una persona o Pareja para valorar a dos juntas. Activa Amigos para ver personas con amigos en común o formar parejas entre tus amigos. Pulsa Elegir para filtrar por personas concretas.</p>"
+      },
+      {
+        "id": "guide-home-filter-basics",
+        "guideStepId": "home-filter-basics",
+        "icon": "help_outline",
+        "title": "Edad y altura",
+        "blurb": "",
+        "contentHtml": "<p>establece los rangos de edad y altura de las personas que se muestran en Discovery. Estos límites limitan las sugerencias a perfiles que se ajustan mejor a lo que estás buscando.</p>"
+      },
+      {
+        "id": "guide-home-filter-horoscopes-trigger",
+        "guideStepId": "home-filter-horoscopes:trigger",
+        "icon": "help_outline",
+        "title": "Horóscopo",
+        "blurb": "",
+        "contentHtml": "<p>Elija los signos del horóscopo para incluirlos en el descubrimiento. Esto reduce las sugerencias sin cambiar el perfil de nadie.</p>"
+      },
+      {
+        "id": "guide-home-filter-languages-trigger",
+        "guideStepId": "home-filter-languages:trigger",
+        "icon": "help_outline",
+        "title": "Idiomas",
+        "blurb": "",
+        "contentHtml": "<p>seleccione idiomas importantes para la conversación. Hacer coincidir esta preferencia puede ayudarle a encontrar personas con las que pueda comunicarse más fácilmente.</p>"
+      },
+      {
+        "id": "guide-home-filter-values-trigger",
+        "guideStepId": "home-filter-values:trigger",
+        "icon": "help_outline",
+        "title": "Valores",
+        "blurb": "",
+        "contentHtml": "<p>Elija valores que sean importantes para usted. El filtro incluye perfiles con prioridades compatibles en su lista de descubrimiento.</p>"
+      },
+      {
+        "id": "guide-home-filter-religions-trigger",
+        "guideStepId": "home-filter-religions:trigger",
+        "icon": "help_outline",
+        "title": "Creencias",
+        "blurb": "",
+        "contentHtml": "<p>seleccione las preferencias de creencias que importan en una conexión. Estas opciones refinan las sugerencias y siguen la configuración de privacidad de su perfil.</p>"
+      },
+      {
+        "id": "guide-home-filter-interests-trigger",
+        "guideStepId": "home-filter-interests:trigger",
+        "icon": "help_outline",
+        "title": "Intereses",
+        "blurb": "",
+        "contentHtml": "<p>Elija intereses compartidos para buscar. Intereses similares pueden brindarle un punto de partida fácil para una conversación o actividad.</p>"
+      },
+      {
+        "id": "guide-home-filter-physiques-trigger",
+        "guideStepId": "home-filter-physiques:trigger",
+        "icon": "help_outline",
+        "title": "Físico",
+        "blurb": "",
+        "contentHtml": "<p>Establezca las preferencias de tipo de cuerpo que el descubrimiento debe considerar. Esto reduce las tarjetas sin cambiar los datos del perfil de nadie.</p>"
+      },
+      {
+        "id": "guide-home-filter-smoking-trigger",
+        "guideStepId": "home-filter-smoking:trigger",
+        "icon": "help_outline",
+        "title": "Fumar",
+        "blurb": "",
+        "contentHtml": "<p>Elija las preferencias de fumar que desea ver. Esto ayuda a centrarse en perfiles cuyos detalles de estilo de vida se ajustan a sus expectativas.</p>"
+      },
+      {
+        "id": "guide-home-filter-drinking-trigger",
+        "guideStepId": "home-filter-drinking:trigger",
+        "icon": "help_outline",
+        "title": "Beber",
+        "blurb": "",
+        "contentHtml": "<p>Establezca qué hábitos de bebida son relevantes para usted. Esto hace que las expectativas de estilo de vida sean más fáciles de comparar antes de abrir un perfil.</p>"
+      },
+      {
+        "id": "guide-home-filter-workout-trigger",
+        "guideStepId": "home-filter-workout:trigger",
+        "icon": "help_outline",
+        "title": "Ejercicio",
+        "blurb": "",
+        "contentHtml": "<p>Elija niveles de actividad que se adapten a su estilo de vida. Hacer coincidir esta preferencia puede ayudarle a encontrar personas con rutinas similares.</p>"
+      },
+      {
+        "id": "guide-home-filter-pets-trigger",
+        "guideStepId": "home-filter-pets:trigger",
+        "icon": "help_outline",
+        "title": "Mascotas",
+        "blurb": "",
+        "contentHtml": "<p>seleccione las preferencias de mascotas que sean importantes en su hogar y sus planes. Esto puede evitar expectativas no coincidentes antes de concertar una reunión.</p>"
+      },
+      {
+        "id": "guide-home-filter-genders-trigger",
+        "guideStepId": "home-filter-genders:trigger",
+        "icon": "help_outline",
+        "title": "Género",
+        "blurb": "",
+        "contentHtml": "<p>elija qué géneros incluir en el descubrimiento. Su selección controla los perfiles mostrados y se puede cambiar más tarde.</p>"
+      },
+      {
+        "id": "guide-home-filter-traitlabels-trigger",
+        "guideStepId": "home-filter-traitLabels:trigger",
+        "icon": "help_outline",
+        "title": "Rasgos de personalidad",
+        "blurb": "",
+        "contentHtml": "<p>seleccione los rasgos que valora en una conexión. Esto puede hacer que los perfiles con cualidades compatibles sean más fáciles de encontrar y comparar.</p>"
+      },
+      {
+        "id": "guide-home-filter-familyplans-trigger",
+        "guideStepId": "home-filter-familyPlans:trigger",
+        "icon": "help_outline",
+        "title": "Planes familiares",
+        "blurb": "",
+        "contentHtml": "<p>Elija planes familiares que se alineen con los suyos. Comparar esto temprano ayuda a decidir qué perfiles explorar con más detalle.</p>"
+      },
+      {
+        "id": "guide-home-filter-children-trigger",
+        "guideStepId": "home-filter-children:trigger",
+        "icon": "help_outline",
+        "title": "Niños",
+        "blurb": "",
+        "contentHtml": "<p>Establece si tener hijos es una preferencia importante. Esto alinea el descubrimiento con su situación y planes familiares actuales.</p>"
+      },
+      {
+        "id": "guide-home-filter-lovestyles-trigger",
+        "guideStepId": "home-filter-loveStyles:trigger",
+        "icon": "help_outline",
+        "title": "Estilo de relación",
+        "blurb": "",
+        "contentHtml": "<p>Elija estilos de relación a los que esté abierto. Las preferencias claras hacen que sea más fácil encontrar personas con expectativas similares.</p>"
+      },
+      {
+        "id": "guide-home-filter-communicationstyles-trigger",
+        "guideStepId": "home-filter-communicationStyles:trigger",
+        "icon": "help_outline",
+        "title": "Estilo de comunicación",
+        "blurb": "",
+        "contentHtml": "<p>Seleccione formas de comunicarse que le resulten cómodas. Esto agrega contexto al descubrimiento y puede guiar una primera conversación natural.</p>"
+      },
+      {
+        "id": "guide-home-filter-sexualorientations-trigger",
+        "guideStepId": "home-filter-sexualOrientations:trigger",
+        "icon": "help_outline",
+        "title": "Orientación",
+        "blurb": "",
+        "contentHtml": "<p>elija las preferencias de orientación relevantes para el descubrimiento. Estas opciones afectan a los perfiles mostrados, no a la información almacenada.</p>"
+      },
+      {
+        "id": "guide-game-filter-apply",
+        "guideStepId": "game-filter-apply",
+        "icon": "help_outline",
+        "title": "Aplicar filtros",
+        "blurb": "",
+        "contentHtml": "<p>guarde estas opciones y vuelva al descubrimiento con resultados actualizados. Puede volver a abrir la ventana emergente de filtros más tarde para ajustarlos.</p>"
+      },
+      {
+        "id": "guide-close",
+        "guideStepId": "close",
+        "icon": "close",
+        "title": "Cerrar filtros",
+        "blurb": "",
+        "contentHtml": "<p>cierre esta ventana emergente y regrese al descubrimiento. Las ediciones no aplicadas no se guardan, así que utilice Aplicar cuando desee que las nuevas opciones surtan efecto.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Permisos e icono",
+        "blurb": "",
+        "contentHtml": "<p>La ubicación muestra personas y eventos cercanos. Los avisos te informan. El icono de inicio da acceso rápido. Todo es opcional; puedes entrar o registrarte sin ello.</p>"
+      }
+    ],
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system"
+  },
+  {
+    "_id": "explanation-home-filters-default-hu-v6",
+    "documentType": "explanation",
+    "lang": "hu",
+    "languageLabel": "Magyar",
+    "version": 6,
+    "active": true,
+    "title": "Profil szűrői",
+    "summary": "Állítsd be, kik jelenjenek meg a felfedezésben.",
+    "description": "A kor, magasság, identitás, érdeklődés, értékek és életmód alapján szabályozhatod, kik jelenjenek meg a felfedezésben. Alkalmazáskor az ajánlások frissülnek, mások profilja nem változik.",
+    "headerColor": "violet",
+    "createdDate": "2026-09-29T00:00:00.000Z",
+    "createdUser": "system",
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system",
+    "sections": [
+      {
+        "id": "guide-home-mode",
+        "guideStepId": "home-mode",
+        "icon": "help_outline",
+        "title": "Játéktípus",
+        "blurb": "",
+        "contentHtml": "<p>Egyéni módban egy embert, páros módban két embert értékelhetsz együtt. Ha bekapcsolod a Barátok szűrőt, egyéni módban közös ismerősön keresztül kapsz ajánlásokat, páros módban saját ismerőseidet párosíthatod. A Választás gombbal konkrét személyekre is szűkíthetsz.</p>"
+      },
+      {
+        "id": "guide-home-filter-basics",
+        "guideStepId": "home-filter-basics",
+        "icon": "help_outline",
+        "title": "Kor és magasság",
+        "blurb": "",
+        "contentHtml": "<p>Állítsd be, milyen korú és magasságú emberek jelenjenek meg a felfedezésben. Ezek a határok az elképzeléseidhez jobban illő profilokra szűkítik az ajánlásokat.</p>"
+      },
+      {
+        "id": "guide-home-filter-horoscopes-trigger",
+        "guideStepId": "home-filter-horoscopes:trigger",
+        "icon": "help_outline",
+        "title": "Horoszkóp",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, mely csillagjegyek jelenjenek meg a felfedezésben. Ez az ajánlásokat szűkíti, mások profilját nem módosítja.</p>"
+      },
+      {
+        "id": "guide-home-filter-languages-trigger",
+        "guideStepId": "home-filter-languages:trigger",
+        "icon": "help_outline",
+        "title": "Nyelvek",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki a beszélgetéshez fontos nyelveket. Ez segíthet olyan embereket találni, akikkel könnyebben megértitek egymást.</p>"
+      },
+      {
+        "id": "guide-home-filter-values-trigger",
+        "guideStepId": "home-filter-values:trigger",
+        "icon": "help_outline",
+        "title": "Értékek",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki a számodra fontos értékeket. A szűrő előrébb hozhatja azokat, akiknek a prioritásai közelebb állnak a tieidhez.</p>"
+      },
+      {
+        "id": "guide-home-filter-religions-trigger",
+        "guideStepId": "home-filter-religions:trigger",
+        "icon": "help_outline",
+        "title": "Vallás",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki a fontos hitbeli szempontokat. Ezek pontosítják az ajánlásokat, és a profilod adatvédelmi beállításai érvényesek rájuk.</p>"
+      },
+      {
+        "id": "guide-home-filter-interests-trigger",
+        "guideStepId": "home-filter-interests:trigger",
+        "icon": "help_outline",
+        "title": "Érdeklődési körök",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki a közös érdeklődési területeket. A hasonló érdeklődés jó kiindulópont lehet egy beszélgetéshez vagy közös programhoz.</p>"
+      },
+      {
+        "id": "guide-home-filter-physiques-trigger",
+        "guideStepId": "home-filter-physiques:trigger",
+        "icon": "help_outline",
+        "title": "Testalkat",
+        "blurb": "",
+        "contentHtml": "<p>Állítsd be, milyen testalkati szempontokat vegyen figyelembe a felfedezés. Ez szűkíti a kártyákat, de nem módosít profiladatot.</p>"
+      },
+      {
+        "id": "guide-home-filter-smoking-trigger",
+        "guideStepId": "home-filter-smoking:trigger",
+        "icon": "help_outline",
+        "title": "Dohányzás",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen dohányzási szokások jelenjenek meg. Így az elvárásaidhoz jobban illő életmódú profilokra figyelhetsz.</p>"
+      },
+      {
+        "id": "guide-home-filter-drinking-trigger",
+        "guideStepId": "home-filter-drinking:trigger",
+        "icon": "help_outline",
+        "title": "Alkoholfogyasztás",
+        "blurb": "",
+        "contentHtml": "<p>Állítsd be, mely szokások fontosak neked. Így könnyebb összevetni az életmódbeli elvárásokat a profil megnyitása előtt.</p>"
+      },
+      {
+        "id": "guide-home-filter-workout-trigger",
+        "guideStepId": "home-filter-workout:trigger",
+        "icon": "help_outline",
+        "title": "Testmozgás",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki a hozzád illő aktivitási szintet. Ez segíthet olyan embereket találni, akiknek hasonló a napi rutinjuk.</p>"
+      },
+      {
+        "id": "guide-home-filter-pets-trigger",
+        "guideStepId": "home-filter-pets:trigger",
+        "icon": "help_outline",
+        "title": "Háziállatok",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen állatok fontosak az otthonodban és terveidben. Így könnyebb elkerülni az eltérő elvárásokat egy találkozó előtt.</p>"
+      },
+      {
+        "id": "guide-home-filter-genders-trigger",
+        "guideStepId": "home-filter-genders:trigger",
+        "icon": "help_outline",
+        "title": "Nem",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, mely nemű emberek jelenjenek meg. Ez szabályozza a látható profilokat, és a preferenciáid változásakor módosítható.</p>"
+      },
+      {
+        "id": "guide-home-filter-traitlabels-trigger",
+        "guideStepId": "home-filter-traitLabels:trigger",
+        "icon": "help_outline",
+        "title": "Személyiségjegyek",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen tulajdonságokat értékelsz egy kapcsolatban. Így könnyebb hasonló profilokat találni és összehasonlítani.</p>"
+      },
+      {
+        "id": "guide-home-filter-familyplans-trigger",
+        "guideStepId": "home-filter-familyPlans:trigger",
+        "icon": "help_outline",
+        "title": "Családi tervek",
+        "blurb": "",
+        "contentHtml": "<p>Válassz a saját terveidhez illő családi elképzeléseket. Korai összevetésük segít eldönteni, mely profilokat nézd meg részletesebben.</p>"
+      },
+      {
+        "id": "guide-home-filter-children-trigger",
+        "guideStepId": "home-filter-children:trigger",
+        "icon": "help_outline",
+        "title": "Gyermekek",
+        "blurb": "",
+        "contentHtml": "<p>Állítsd be, fontos szempont-e a gyermekvállalás. Ez a jelenlegi családi helyzetedhez és terveidhez igazítja az ajánlásokat.</p>"
+      },
+      {
+        "id": "guide-home-filter-lovestyles-trigger",
+        "guideStepId": "home-filter-loveStyles:trigger",
+        "icon": "help_outline",
+        "title": "Kapcsolati forma",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen kapcsolati formákra vagy nyitott. A világos preferenciák segítenek hasonló elvárású embereket találni.</p>"
+      },
+      {
+        "id": "guide-home-filter-communicationstyles-trigger",
+        "guideStepId": "home-filter-communicationStyles:trigger",
+        "icon": "help_outline",
+        "title": "Kommunikációs stílus",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen kommunikáció áll közel hozzád. Ez pontosítja az ajánlásokat, és természetesebb első beszélgetéshez ad támpontot.</p>"
+      },
+      {
+        "id": "guide-home-filter-sexualorientations-trigger",
+        "guideStepId": "home-filter-sexualOrientations:trigger",
+        "icon": "help_outline",
+        "title": "Orientáció",
+        "blurb": "",
+        "contentHtml": "<p>Válaszd ki, milyen orientációk relevánsak a felfedezésben. Ez a látható profilokat szabályozza, mások mentett adatait nem módosítja.</p>"
+      },
+      {
+        "id": "guide-game-filter-apply",
+        "guideStepId": "game-filter-apply",
+        "icon": "help_outline",
+        "title": "Szűrők alkalmazása",
+        "blurb": "",
+        "contentHtml": "<p>Mentsd el a választásaidat, és térj vissza a frissített találatokhoz. A szűrőket később újra megnyithatod és módosíthatod.</p>"
+      },
+      {
+        "id": "guide-close",
+        "guideStepId": "close",
+        "icon": "close",
+        "title": "Szűrők bezárása",
+        "blurb": "",
+        "contentHtml": "<p>Zárd be ezt az ablakot, és térj vissza a felfedezéshez. Az alkalmazás nélküli módosítások nem mentődnek; a változásokhoz válaszd az Alkalmazást.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Engedélyek és appikon",
+        "blurb": "",
+        "contentHtml": "<p>A helyadat közeli embereket és eseményeket mutat. Az értesítések tájékoztatnak. A kezdőképernyős ikon gyors elérést ad. Mind opcionális; nélkülük is beléphetsz és regisztrálhatsz.</p>"
+      }
+    ],
+    "contextKey": "home.filters",
+    "presentation": "tour",
+    "baseGroupId": null
+  },
+  {
+    "isSystem": false,
+    "createdDate": "2026-10-07T00:00:00.000Z",
+    "createdUser": "system",
+    "_id": "explanation-home-game-default-de-v8",
+    "documentType": "explanation",
+    "baseGroupId": null,
+    "contextKey": "home.game",
+    "lang": "de",
+    "languageLabel": "Deutsch",
+    "version": 8,
+    "active": true,
+    "presentation": "tour",
+    "title": "Heimkarten",
+    "summary": "Karten bewerten, Gruppen wechseln und Bewertungen erneut besuchen.",
+    "description": "Erfahren Sie, wie Sie eine Karte bewerten und steuern, welche Vorschläge angezeigt werden.",
+    "sections": [
+      {
+        "id": "guide-home-header",
+        "guideStepId": "home-header",
+        "icon": "touch_app",
+        "title": "Zuhause und Aktivität",
+        "blurb": "",
+        "contentHtml": "<p>Verwenden Sie diese Verknüpfungen, um Profileinstellungen auszuwählen, Vorschläge zu filtern oder Ihren Bewertungsverlauf zu öffnen.</p>"
+      },
+      {
+        "id": "guide-home-cards",
+        "guideStepId": "home-cards",
+        "icon": "touch_app",
+        "title": "Vorgeschlagene Personen",
+        "blurb": "",
+        "contentHtml": "<p>Diese Karten zeigen Personen in Ihrer aktuellen Entdeckungsansicht. Abzeichen fassen Aktivitäten zusammen, während die Karte geöffnete Fotos, Profile und Bewertungsaktionen steuert.</p>"
+      },
+      {
+        "id": "guide-home-game",
+        "guideStepId": "home-game",
+        "icon": "help_outline",
+        "title": "Spieleinstellungen",
+        "blurb": "",
+        "contentHtml": "<p>Wähle neue Leute, frühere Bekanntschaften oder beides. Für ein Wiedersehen kannst du die Auswahl auf Personen beschränken, die du erst einmal getroffen hast. Schalte beide Gruppenoptionen aus, um das Spiel zu pausieren.</p>"
+      },
+      {
+        "id": "guide-home-filter",
+        "guideStepId": "home-filter",
+        "icon": "help_outline",
+        "title": "Profilfilter",
+        "blurb": "",
+        "contentHtml": "<p>Legen Sie Interessen und Profilkriterien fest, um die angezeigten Vorschläge gezielt anzuzeigen. Das Filter-Badge zeigt an, wann Kriterien aktiv sind, sodass Sie erkennen können, warum die Liste enger ist.</p>"
+      },
+      {
+        "id": "guide-home-history",
+        "guideStepId": "home-history",
+        "icon": "help_outline",
+        "title": "Bewertungsverlauf",
+        "blurb": "",
+        "contentHtml": "<p>Die Verknüpfung „Bewertungen“ auf der Startseite öffnet Ihre Bewertungsaktivität. Von dort aus können Sie im Bewertungsgruppenmenü die von Ihnen gesendeten, empfangenen, abgeglichenen oder als erfüllt markierten „Gefällt mir“-Angaben überprüfen.</p>"
+      },
+      {
+        "id": "guide-rating-input",
+        "guideStepId": "rating-input",
+        "icon": "help_outline",
+        "title": "Affinitätsschieberegler",
+        "blurb": "",
+        "contentHtml": "<p>Bewegen Sie den Schieberegler von 1 auf 10, um auszudrücken, wie stark dieses Profil zu Ihnen passt. Der gewählte Wert wird gespeichert, wenn Sie Go drücken.</p>"
+      },
+      {
+        "id": "guide-rating-details",
+        "guideStepId": "rating-details",
+        "icon": "help_outline",
+        "title": "Feinabstimmung der Bewertung",
+        "blurb": "",
+        "contentHtml": "<p>Öffnen Sie die Ziffern- und Pfeilschaltfläche neben „Los“. Passen Sie die einzelnen Kriterien an; Ihr Durchschnitt bestimmt Ihre Bewertung. Der Hauptschieberegler verschiebt sie zusammen. Schließen Sie das Bedienfeld und bestätigen Sie mit „Los“.</p>"
+      },
+      {
+        "id": "guide-image-switch",
+        "guideStepId": "image-switch",
+        "icon": "touch_app",
+        "title": "Profilfotos wechseln",
+        "blurb": "",
+        "contentHtml": "<p>Das Foto ist pro Bild in einen anklickbaren Abschnitt unterteilt: Drei Fotos ergeben Drittel, vier ergeben Viertel. Tippen Sie auf einen Abschnitt, um das Foto auszuwählen, ohne ein Popup zu öffnen.</p>"
+      },
+      {
+        "id": "guide-profile",
+        "guideStepId": "profile",
+        "icon": "touch_app",
+        "title": "Vollständiges Profil öffnen",
+        "blurb": "",
+        "contentHtml": "<p>Verwenden Sie die Augentaste, um das Profil, die Erfahrung und andere Details der Person anzuzeigen. Ihre aktuelle Entdeckungsliste bleibt hinter dem Profil-Popup verfügbar.</p>"
+      },
+      {
+        "id": "guide-pagination-next",
+        "guideStepId": "pagination-next",
+        "icon": "touch_app",
+        "title": "Speichern und zum nächsten Profil wechseln",
+        "blurb": "",
+        "contentHtml": "<p>Go ist eine Schaltfläche: Sie speichert den ausgewählten Affinitätswert und geht zum nächsten vorgeschlagenen Profil über. Passen Sie den Schieberegler an, bevor Sie darauf drücken.</p>"
+      },
+      {
+        "id": "guide-pair-resize",
+        "guideStepId": "pair-resize",
+        "icon": "touch_app",
+        "title": "Größe von Paarkarten ändern",
+        "blurb": "",
+        "contentHtml": "<p>Durch Ziehen ändert sich, wie viel Platz die Karte jeder Person erhält. Es passt nur das Vergleichslayout an; Weder Profil- noch Bewertungsänderungen.</p>"
+      },
+      {
+        "id": "guide-pair-images",
+        "guideStepId": "pair-images",
+        "icon": "touch_app",
+        "title": "Jede Seite hat ihre eigenen Fotos",
+        "blurb": "",
+        "contentHtml": "<p>Tippen Sie auf einen Abschnitt eines der Fotos, um das Bild dieser Person unabhängig voneinander zu wechseln. Drei Fotos ergeben Drittel; vier geben Viertel. Eine Seite mit nur einem Foto hat keinen Schalter.</p>"
+      },
+      {
+        "id": "guide-pair-profiles",
+        "guideStepId": "pair-profiles",
+        "icon": "touch_app",
+        "title": "Öffnen Sie das Profil einer der Personen",
+        "blurb": "",
+        "contentHtml": "<p>Jedes Auge öffnet das Profil auf seiner eigenen Seite. Schließen Sie das Popup, um zu diesem Paar zurückzukehren. Das Ansehen eines Profils führt nicht zu einer Änderung der Bewertung oder zur Annahme eines Vorschlags.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Rechte & App-Symbol",
+        "blurb": "",
+        "contentHtml": "<p>Der Standort zeigt Menschen und Events in der Nähe. Mitteilungen halten dich auf dem Laufenden. Ein Startsymbol bietet schnellen Zugriff. Alles ist optional, auch vor der Anmeldung.</p>"
+      }
+    ],
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system"
+  },
+  {
+    "_id": "explanation-home-game-default-en-v8",
+    "documentType": "explanation",
+    "lang": "en",
+    "languageLabel": "English",
+    "version": 8,
+    "active": true,
+    "title": "Home cards",
+    "summary": "Rate cards, switch groups, and revisit ratings.",
+    "description": "Learn how to rate a card and control which suggestions appear.",
+    "headerColor": "violet",
+    "createdDate": "2026-09-29T00:00:00.000Z",
+    "createdUser": "system",
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system",
+    "sections": [
+      {
+        "id": "guide-home-header",
+        "guideStepId": "home-header",
+        "icon": "touch_app",
+        "title": "Home and activity",
+        "blurb": "",
+        "contentHtml": "<p>Use these shortcuts to choose profile preferences, filter suggestions, or open your rating history.</p>"
+      },
+      {
+        "id": "guide-home-cards",
+        "guideStepId": "home-cards",
+        "icon": "touch_app",
+        "title": "Suggested people",
+        "blurb": "",
+        "contentHtml": "<p>These cards show people in your current discovery view. Badges summarize activity, while the card controls open photos, profiles, and rating actions.</p>"
+      },
+      {
+        "id": "guide-home-game",
+        "guideStepId": "home-game",
+        "icon": "help_outline",
+        "title": "Game settings",
+        "blurb": "",
+        "contentHtml": "<p>Choose new people, people you’ve met, or both. For repeat meetings, you can limit the group to people you’ve met only once. Turn both group options off to pause the game.</p>"
+      },
+      {
+        "id": "guide-home-filter",
+        "guideStepId": "home-filter",
+        "icon": "help_outline",
+        "title": "Profile filters",
+        "blurb": "",
+        "contentHtml": "<p>Set interests and profile criteria to focus the suggestions you see. The filter badge shows when criteria are active, so you can tell why the list is narrower.</p>"
+      },
+      {
+        "id": "guide-home-history",
+        "guideStepId": "home-history",
+        "icon": "help_outline",
+        "title": "Rating history",
+        "blurb": "",
+        "contentHtml": "<p>The Ratings shortcut on Home opens your rating activity. From there, the rating group menu lets you review likes you sent, received, matched, or marked as met.</p>"
+      },
+      {
+        "id": "guide-rating-input",
+        "guideStepId": "rating-input",
+        "icon": "help_outline",
+        "title": "Affinity slider",
+        "blurb": "",
+        "contentHtml": "<p>Move the slider from 1 to 10 to express how strongly this profile fits you. The chosen value is saved when you press Go.</p>"
+      },
+      {
+        "id": "guide-rating-details",
+        "guideStepId": "rating-details",
+        "icon": "help_outline",
+        "title": "Fine-tune the rating",
+        "blurb": "",
+        "contentHtml": "<p>Open the number and arrow button beside Go. Adjust the individual criteria; their average sets your rating. The main slider moves them together. Close the panel, then confirm with Go.</p>"
+      },
+      {
+        "id": "guide-image-switch",
+        "guideStepId": "image-switch",
+        "icon": "touch_app",
+        "title": "Switch profile photos",
+        "blurb": "",
+        "contentHtml": "<p>The photo is divided into one clickable section per image: three photos give thirds, four give quarters. Tap a section to select that photo without opening a popup.</p>"
+      },
+      {
+        "id": "guide-profile",
+        "guideStepId": "profile",
+        "icon": "touch_app",
+        "title": "Open full profile",
+        "blurb": "",
+        "contentHtml": "<p>Use the eye button to see the person’s profile, experience, and other details. Your current discovery list stays available behind the profile popup.</p>"
+      },
+      {
+        "id": "guide-pagination-next",
+        "guideStepId": "pagination-next",
+        "icon": "touch_app",
+        "title": "Save and go to the next profile",
+        "blurb": "",
+        "contentHtml": "<p>Go is a button: it saves the selected affinity value and advances to the next suggested profile. Adjust the slider before pressing it.</p>"
+      },
+      {
+        "id": "guide-pair-resize",
+        "guideStepId": "pair-resize",
+        "icon": "touch_app",
+        "title": "Resize pair cards",
+        "blurb": "",
+        "contentHtml": "<p>Dragging changes how much space each person’s card gets. It only adjusts the comparison layout; neither profile nor rating changes.</p>"
+      },
+      {
+        "id": "guide-pair-images",
+        "guideStepId": "pair-images",
+        "icon": "touch_app",
+        "title": "Each side has its own photos",
+        "blurb": "",
+        "contentHtml": "<p>Tap a section of either photo to switch that person’s image independently. Three photos give thirds; four give quarters. A side with just one photo has no switch.</p>"
+      },
+      {
+        "id": "guide-pair-profiles",
+        "guideStepId": "pair-profiles",
+        "icon": "touch_app",
+        "title": "Open either person’s profile",
+        "blurb": "",
+        "contentHtml": "<p>Each eye opens the profile on its own side. Close that popup to return to this pair. Viewing a profile does not change a rating or accept a suggestion.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Permissions & app icon",
+        "blurb": "",
+        "contentHtml": "<p>Location shows nearby people and events. Notifications keep you informed. Add a home-screen icon for quick access. All are optional; you can sign in or register without them.</p>"
+      }
+    ],
+    "contextKey": "home.game",
+    "presentation": "tour",
+    "baseGroupId": null
+  },
+  {
+    "isSystem": false,
+    "createdDate": "2026-10-07T00:00:00.000Z",
+    "createdUser": "system",
+    "_id": "explanation-home-game-default-es-v8",
+    "documentType": "explanation",
+    "baseGroupId": null,
+    "contextKey": "home.game",
+    "lang": "es",
+    "languageLabel": "Español",
+    "version": 8,
+    "active": true,
+    "presentation": "tour",
+    "title": "Tarjetas de inicio",
+    "summary": "Hojas de tarifas, cambios de grupos y calificaciones de revisita.",
+    "description": "Aprenda a calificar una tarjeta y controlar qué sugerencias aparecen.",
+    "sections": [
+      {
+        "id": "guide-home-header",
+        "guideStepId": "home-header",
+        "icon": "touch_app",
+        "title": "Hogar y actividad",
+        "blurb": "",
+        "contentHtml": "<p>utilice estos atajos para elegir preferencias de perfil, filtrar sugerencias o abrir su historial de calificaciones.</p>"
+      },
+      {
+        "id": "guide-home-cards",
+        "guideStepId": "home-cards",
+        "icon": "touch_app",
+        "title": "Personas sugeridas",
+        "blurb": "",
+        "contentHtml": "<p>Estas tarjetas muestran personas en su vista de descubrimiento actual. Las insignias resumen la actividad, mientras que la tarjeta controla las fotos abiertas, los perfiles y las acciones de calificación.</p>"
+      },
+      {
+        "id": "guide-home-game",
+        "guideStepId": "home-game",
+        "icon": "help_outline",
+        "title": "Ajustes del juego",
+        "blurb": "",
+        "contentHtml": "<p>Elige gente nueva, personas que ya conoces o ambas opciones. Puedes limitar los reencuentros a personas que solo has visto una vez. Desactiva las dos opciones de grupo para pausar el juego.</p>"
+      },
+      {
+        "id": "guide-home-filter",
+        "guideStepId": "home-filter",
+        "icon": "help_outline",
+        "title": "Filtros de perfil",
+        "blurb": "",
+        "contentHtml": "<p>establece intereses y criterios de perfil para centrar las sugerencias que ves. La insignia de filtro muestra cuándo los criterios están activos, para que pueda saber por qué la lista es más limitada.</p>"
+      },
+      {
+        "id": "guide-home-history",
+        "guideStepId": "home-history",
+        "icon": "help_outline",
+        "title": "Historial de calificaciones",
+        "blurb": "",
+        "contentHtml": "<p>El acceso directo a Calificaciones en Inicio abre su actividad de calificación. Desde allí, el menú del grupo de calificación le permite revisar los Me gusta que envió, recibió, coincidió o marcó como cumplido.</p>"
+      },
+      {
+        "id": "guide-rating-input",
+        "guideStepId": "rating-input",
+        "icon": "help_outline",
+        "title": "control deslizante de afinidad",
+        "blurb": "",
+        "contentHtml": "<p>Mueva el control deslizante del 1 al 10 para expresar qué tan bien se adapta este perfil a usted. El valor elegido se guarda cuando presiona Ir.</p>"
+      },
+      {
+        "id": "guide-rating-details",
+        "guideStepId": "rating-details",
+        "icon": "help_outline",
+        "title": "Ajustar la calificación",
+        "blurb": "",
+        "contentHtml": "<p>abra el botón numérico y de flecha al lado de Ir. Ajustar los criterios individuales; su promedio establece su calificación. El control deslizante principal los junta. Cierre el panel y luego confirme con Ir.</p>"
+      },
+      {
+        "id": "guide-image-switch",
+        "guideStepId": "image-switch",
+        "icon": "touch_app",
+        "title": "Cambiar fotos de perfil",
+        "blurb": "",
+        "contentHtml": "<p>La foto está dividida en una sección en la que se puede hacer clic por imagen: tres fotos dan tercios, cuatro dan cuartos. Toque una sección para seleccionar esa foto sin abrir una ventana emergente.</p>"
+      },
+      {
+        "id": "guide-profile",
+        "guideStepId": "profile",
+        "icon": "touch_app",
+        "title": "Abrir perfil completo",
+        "blurb": "",
+        "contentHtml": "<p>utilice el botón del ojo para ver el perfil, la experiencia y otros detalles de la persona. Su lista de descubrimiento actual permanece disponible detrás de la ventana emergente del perfil.</p>"
+      },
+      {
+        "id": "guide-pagination-next",
+        "guideStepId": "pagination-next",
+        "icon": "touch_app",
+        "title": "Guardar y pasar al siguiente perfil",
+        "blurb": "",
+        "contentHtml": "<p>Ir es un botón: guarda el valor de afinidad seleccionado y avanza al siguiente perfil sugerido. Ajuste el control deslizante antes de presionarlo.</p>"
+      },
+      {
+        "id": "guide-pair-resize",
+        "guideStepId": "pair-resize",
+        "icon": "touch_app",
+        "title": "Cambiar el tamaño de las tarjetas de par",
+        "blurb": "",
+        "contentHtml": "<p>Arrastrar cambia la cantidad de espacio que obtiene la tarjeta de cada persona. Sólo ajusta el diseño de comparación; ni el perfil ni la calificación cambian.</p>"
+      },
+      {
+        "id": "guide-pair-images",
+        "guideStepId": "pair-images",
+        "icon": "touch_app",
+        "title": "Cada lado tiene sus propias fotos.",
+        "blurb": "",
+        "contentHtml": "<p>toca una sección de cualquiera de las fotos para cambiar la imagen de esa persona de forma independiente. Tres fotos dan tercios; cuatro dan cuartos. Un lado con una sola foto no tiene interruptor.</p>"
+      },
+      {
+        "id": "guide-pair-profiles",
+        "guideStepId": "pair-profiles",
+        "icon": "touch_app",
+        "title": "Abra el perfil de cualquiera de las personas",
+        "blurb": "",
+        "contentHtml": "<p>Cada ojo abre el perfil por su lado. Cierra esa ventana emergente para volver a este par. Ver un perfil no cambia una calificación ni acepta una sugerencia.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Permisos e icono",
+        "blurb": "",
+        "contentHtml": "<p>La ubicación muestra personas y eventos cercanos. Los avisos te informan. El icono de inicio da acceso rápido. Todo es opcional; puedes entrar o registrarte sin ello.</p>"
+      }
+    ],
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system"
+  },
+  {
+    "_id": "explanation-home-game-default-hu-v8",
+    "documentType": "explanation",
+    "lang": "hu",
+    "languageLabel": "Magyar",
+    "version": 8,
+    "active": true,
+    "title": "Kezdőlap kártyái",
+    "summary": "Értékelés, kártyacsoportok és előzmények.",
+    "description": "Itt megtudhatod, hogyan értékelj, és hogyan válaszd ki a megjelenő ajánlásokat.",
+    "headerColor": "violet",
+    "createdDate": "2026-09-29T00:00:00.000Z",
+    "createdUser": "system",
+    "updatedDate": "2026-10-07T00:00:00.000Z",
+    "updatedUser": "system",
+    "sections": [
+      {
+        "id": "guide-home-header",
+        "guideStepId": "home-header",
+        "icon": "touch_app",
+        "title": "Kezdőlap és aktivitás",
+        "blurb": "",
+        "contentHtml": "<p>Ezekkel a gyorsgombokkal válthatsz keresési módot, szűrheted az ajánlásokat, és megnyithatod az értékeléseidet.</p>"
+      },
+      {
+        "id": "guide-home-cards",
+        "guideStepId": "home-cards",
+        "icon": "touch_app",
+        "title": "Ajánlott emberek",
+        "blurb": "",
+        "contentHtml": "<p>Ezek a kártyák az aktuális felfedező nézet embereit mutatják. A jelvények összefoglalják az aktivitást, a gombok pedig képeket, profilt és értékelést nyitnak.</p>"
+      },
+      {
+        "id": "guide-home-game",
+        "guideStepId": "home-game",
+        "icon": "help_outline",
+        "title": "Játékbeállítások",
+        "blurb": "",
+        "contentHtml": "<p>Találkozhatsz új emberekkel, korábbi résztvevőkkel vagy mindkét körrel. Az újratalálkozást azokra szűkítheted, akikkel eddig csak egyszer találkoztál. A játék szüneteltetéséhez kapcsold ki mindkét csoportot.</p>"
+      },
+      {
+        "id": "guide-home-filter",
+        "guideStepId": "home-filter",
+        "icon": "help_outline",
+        "title": "Profil szűrői",
+        "blurb": "",
+        "contentHtml": "<p>Érdeklődés és profiladatok alapján szűkítheted az ajánlásokat. A szűrő jelvénye mutatja az aktív feltételeket, így láthatod, miért szűkebb a lista.</p>"
+      },
+      {
+        "id": "guide-home-history",
+        "guideStepId": "home-history",
+        "icon": "help_outline",
+        "title": "Értékelési előzmények",
+        "blurb": "",
+        "contentHtml": "<p>A kezdőlap Értékelések gombja megnyitja az értékelési aktivitásokat. A csoportmenüben külön nézheted az általad küldött, kapott, kölcsönös vagy találkozott profilokat.</p>"
+      },
+      {
+        "id": "guide-rating-input",
+        "guideStepId": "rating-input",
+        "icon": "help_outline",
+        "title": "Szimpátia csúszkája",
+        "blurb": "",
+        "contentHtml": "<p>A csúszkán 1–10 között állíthatod be, mennyire szimpatikus a profil. A választott értéket a Go gomb menti el.</p>"
+      },
+      {
+        "id": "guide-rating-details",
+        "guideStepId": "rating-details",
+        "icon": "help_outline",
+        "title": "Az értékelés finomhangolása",
+        "blurb": "",
+        "contentHtml": "<p>A Go előtti szám és nyíl gomb nyitja a részértékeket. A részcsúszkák átlaga adja az értékelést; a főcsúszka együtt mozgatja őket. Zárd be a panelt, majd a Go gombbal rögzítsd.</p>"
+      },
+      {
+        "id": "guide-image-switch",
+        "guideStepId": "image-switch",
+        "icon": "touch_app",
+        "title": "Profilképek váltása",
+        "blurb": "",
+        "contentHtml": "<p>A kép annyi kattintható sávra oszlik, ahány fotó van: háromnál harmadokra, négynél negyedekre. A sávra koppintva azt a fotót választod, popup nélkül.</p>"
+      },
+      {
+        "id": "guide-profile",
+        "guideStepId": "profile",
+        "icon": "touch_app",
+        "title": "Teljes profil megnyitása",
+        "blurb": "",
+        "contentHtml": "<p>A szem gombbal megnyithatod az illető profilját, tapasztalatait és további adatait. Az aktuális felfedezési lista a profilablak mögött megmarad.</p>"
+      },
+      {
+        "id": "guide-pagination-next",
+        "guideStepId": "pagination-next",
+        "icon": "touch_app",
+        "title": "Mentés és következő profil",
+        "blurb": "",
+        "contentHtml": "<p>A Go egy gomb: elmenti a kiválasztott szimpátiaértéket, és a következő ajánlott profilra lép. Megnyomása előtt állítsd be a csúszkát.</p>"
+      },
+      {
+        "id": "guide-pair-resize",
+        "guideStepId": "pair-resize",
+        "icon": "touch_app",
+        "title": "Páros kártyák mérete",
+        "blurb": "",
+        "contentHtml": "<p>Húzással a két profilnak jutó teret osztod el. Csak az összehasonlítás elrendezése változik, a profilok és értékelések nem.</p>"
+      },
+      {
+        "id": "guide-pair-images",
+        "guideStepId": "pair-images",
+        "icon": "touch_app",
+        "title": "A két oldal képei külön válthatók",
+        "blurb": "",
+        "contentHtml": "<p>Bármelyik kép egyik szeletére kattintva csak annak a személynek a fotóját váltod. Három kép harmadokat, négy negyedeket ad. Egyetlen képnél nincs váltó.</p>"
+      },
+      {
+        "id": "guide-pair-profiles",
+        "guideStepId": "pair-profiles",
+        "icon": "touch_app",
+        "title": "Bármelyik személy profilja megnyitható",
+        "blurb": "",
+        "contentHtml": "<p>Mindkét szem a saját oldalán látható személy profilját nyitja. A popup bezárásával ehhez a párhoz térsz vissza. A megtekintés nem módosít értékelést és nem fogad el ajánlást.</p>"
+      },
+      {
+        "id": "guide-setup-launcher",
+        "guideStepId": "setup-launcher",
+        "icon": "help_outline",
+        "title": "Engedélyek és appikon",
+        "blurb": "",
+        "contentHtml": "<p>A helyadat közeli embereket és eseményeket mutat. Az értesítések tájékoztatnak. A kezdőképernyős ikon gyors elérést ad. Mind opcionális; nélkülük is beléphetsz és regisztrálhatsz.</p>"
+      }
+    ],
+    "contextKey": "home.game",
     "presentation": "tour",
     "baseGroupId": null
   }
