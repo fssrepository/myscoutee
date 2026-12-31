@@ -2871,7 +2871,7 @@
     "_id": "i18n-message-en-admin-jobs-rule-event-random-groups-description",
     "key": "admin.jobs.rule.event.random.groups.description",
     "lang": "en",
-    "value": "Assigns accepted event members to generated rooms based on their connections and prior meetings."
+    "value": "Each week, matches Dating players who chose to meet new people and have not met each other yet."
   },
   {
     "_id": "i18n-message-en-admin-jobs-rule-event-auto-inviter",
@@ -3021,7 +3021,7 @@
     "_id": "i18n-message-en-admin-jobs-run-detail-loading-published",
     "key": "admin.jobs.run.detail.loading.published",
     "lang": "en",
-    "value": "Loading published events for matched rooms."
+    "value": "Loading players for weekly rooms."
   },
   {
     "_id": "i18n-message-en-admin-jobs-run-detail-scheduled-running",
@@ -3861,7 +3861,7 @@
     "_id": "i18n-message-en-event-scheduler-random-groups-description",
     "key": "event.scheduler.random-groups.description",
     "lang": "en",
-    "value": "Builds balanced generated rooms for eligible published events."
+    "value": "Creates weekly rooms for Dating players who have not met each other yet."
   },
   {
     "_id": "i18n-message-en-event-scheduler-auto-inviter",
@@ -39447,7 +39447,7 @@
     "_id": "i18n-message-hu-admin-jobs-rule-event-random-groups-description",
     "key": "admin.jobs.rule.event.random.groups.description",
     "lang": "hu",
-    "value": "Az elfogadott eseménytagokat automatikusan szobákba osztja a kapcsolataik és korábbi találkozásaik alapján."
+    "value": "Hetente összehozza az egyazon Dating-csoportban új ismeretséget kereső játékosokat, akik még nem találkoztak egymással."
   },
   {
     "_id": "i18n-message-hu-admin-jobs-rule-event-auto-inviter",
@@ -39597,7 +39597,7 @@
     "_id": "i18n-message-hu-admin-jobs-run-detail-loading-published",
     "key": "admin.jobs.run.detail.loading.published",
     "lang": "hu",
-    "value": "Közzétett események betöltése az illesztett szobákhoz."
+    "value": "A heti szobák résztvevőinek betöltése."
   },
   {
     "_id": "i18n-message-hu-admin-jobs-run-detail-scheduled-running",
@@ -40437,7 +40437,7 @@
     "_id": "i18n-message-hu-event-scheduler-random-groups-description",
     "key": "event.scheduler.random-groups.description",
     "lang": "hu",
-    "value": "Kiegyensúlyozott generált szobákat épít az alkalmas publikált eseményekhez."
+    "value": "Heti szobákat hoz létre olyan Dating-játékosoknak, akik még nem találkoztak egymással."
   },
   {
     "_id": "i18n-message-hu-event-scheduler-auto-inviter",
@@ -92583,7 +92583,7 @@
     "_id": "i18n-message-de-admin-jobs-rule-event-random-groups-description",
     "key": "admin.jobs.rule.event.random.groups.description",
     "lang": "de",
-    "value": "Weist akzeptierte Veranstaltungsmitglieder basierend auf ihren Verbindungen und früheren Treffen den generierten Räumen zu."
+    "value": "Bringt jede Woche Dating-Spieler zusammen, die neue Leute kennenlernen möchten und sich noch nicht getroffen haben."
   },
   {
     "_id": "i18n-message-de-admin-jobs-rule-event-tournament-review",
@@ -92817,7 +92817,7 @@
     "_id": "i18n-message-de-admin-jobs-run-detail-loading-published",
     "key": "admin.jobs.run.detail.loading.published",
     "lang": "de",
-    "value": "Laden veröffentlichter Ereignisse für übereinstimmende Räume."
+    "value": "Teilnehmer für die wöchentlichen Räume werden geladen."
   },
   {
     "_id": "i18n-message-de-admin-jobs-run-detail-manual-requested",
@@ -101541,7 +101541,7 @@
     "_id": "i18n-message-de-event-scheduler-random-groups-description",
     "key": "event.scheduler.random-groups.description",
     "lang": "de",
-    "value": "Erstellt ausgeglichen generierte Räume für berechtigte veröffentlichte Veranstaltungen."
+    "value": "Erstellt wöchentliche Räume für Dating-Spieler, die sich noch nicht getroffen haben."
   },
   {
     "_id": "i18n-message-de-event-scheduler-tournament-review",
@@ -146823,7 +146823,7 @@
     "_id": "i18n-message-es-admin-jobs-rule-event-random-groups-description",
     "key": "admin.jobs.rule.event.random.groups.description",
     "lang": "es",
-    "value": "Asigna miembros del evento aceptados a salas generadas en función de sus conexiones y reuniones anteriores."
+    "value": "Cada semana agrupa a quienes han elegido conocer gente nueva en Dating y aún no se conocen entre sí."
   },
   {
     "_id": "i18n-message-es-admin-jobs-rule-event-tournament-review",
@@ -147057,7 +147057,7 @@
     "_id": "i18n-message-es-admin-jobs-run-detail-loading-published",
     "key": "admin.jobs.run.detail.loading.published",
     "lang": "es",
-    "value": "Cargando eventos publicados para salas coincidentes."
+    "value": "Cargando participantes para las salas semanales."
   },
   {
     "_id": "i18n-message-es-admin-jobs-run-detail-manual-requested",
@@ -155781,7 +155781,7 @@
     "_id": "i18n-message-es-event-scheduler-random-groups-description",
     "key": "event.scheduler.random-groups.description",
     "lang": "es",
-    "value": "Crea salas generadas equilibradas para eventos publicados elegibles."
+    "value": "Crea salas semanales para participantes de Dating que aún no se conocen entre sí."
   },
   {
     "_id": "i18n-message-es-event-scheduler-tournament-review",

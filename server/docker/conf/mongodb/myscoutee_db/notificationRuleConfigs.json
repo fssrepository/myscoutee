@@ -51,7 +51,7 @@
         "group": "Matched rooms",
         "groupKey": "admin.params.group.matched.rooms",
         "valueType": "number",
-        "numberValue": 2,
+        "numberValue": 6,
         "textValue": null,
         "unit": "",
         "options": [],
@@ -66,7 +66,7 @@
         "group": "Matched rooms",
         "groupKey": "admin.params.group.matched.rooms",
         "valueType": "number",
-        "numberValue": 4,
+        "numberValue": 6,
         "textValue": null,
         "unit": "",
         "options": [],
@@ -98,7 +98,7 @@
         ],
         "strategy": "",
         "strategyKey": "",
-        "readOnly": false
+        "readOnly": true
       }
     ],
     "message": {},
@@ -167,7 +167,7 @@
         "group": "Matched rooms",
         "groupKey": "admin.params.group.matched.rooms",
         "valueType": "number",
-        "numberValue": 2,
+        "numberValue": 6,
         "textValue": null,
         "unit": "",
         "options": [],
@@ -182,7 +182,7 @@
         "group": "Matched rooms",
         "groupKey": "admin.params.group.matched.rooms",
         "valueType": "number",
-        "numberValue": 4,
+        "numberValue": 6,
         "textValue": null,
         "unit": "",
         "options": [],
@@ -214,7 +214,7 @@
         ],
         "strategy": "",
         "strategyKey": "",
-        "readOnly": false
+        "readOnly": true
       },
       {
         "key": "jobs.process.randomGroups.excludeAfterSecondMeeting",

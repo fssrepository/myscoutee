@@ -209,9 +209,17 @@ if (original) {
         const actionKey = 'event.scheduler.' + kind + '-groups';
         const scheduleSlots = [{id: 'run-window-1', frequency: 'weekly', date: '', dayOfWeek: 3,
             time: '03:00', timezone: 'UTC', cronExpression: timing.cronExpression, actionKey, enabled: true}];
-        const parameters = [...(original.parameters ?? [])];
+        const parameters = (original.parameters ?? []).map(p => ({...p}));
+        const min = parameters.find(p => p.key === 'jobs.process.randomGroups.minRoomSize');
+        const max = parameters.find(p => p.key === 'jobs.process.randomGroups.maxRoomSize');
+        // Replace the previous stock range, preserving operator-defined sizes.
+        if (min?.numberValue === 2 && max?.numberValue === 4) {
+            min.numberValue = max.numberValue = 6;
+        }
         const add = entry => { if (!parameters.some(p => p.key === entry.key)) parameters.push(entry); };
-        add(flag('requireGenderBalance', 'Require gender balance', 'true'));
+        const balance = flag('requireGenderBalance', 'Require gender balance', 'true');
+        add(balance);
+        Object.assign(parameters.find(p => p.key === balance.key), {textValue: 'true', readOnly: true});
         if (kind === 'random') {
             const changes = {parameters, 'runState.scheduleStartsAtIso': now};
             if (!original.scheduleSlots?.length && original.timing?.intervalUnit === 'days' && original.timing.intervalAmount === 1) {

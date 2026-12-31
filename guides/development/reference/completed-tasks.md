@@ -90,6 +90,12 @@ shared menu aligns the eye and text at the start and the switch at the end.
 Both states were checked in English, German, Hungarian and Spanish at
 320, 375, 393 and 1320 CSS pixels in headless Chrome.
 
+In the shared inline menu, the Frequency pill now keeps its icon and
+label together at the start and its arrow at the end. The previous
+alignment rule covered only switches. Angular and React menu tests,
+the case editor and Template showcase tests passed with the updated
+packages. The frontend-sync service was already stopped and stayed stopped.
+
 **153.10.04 · Event editor** Visibility sits above the gallery. Open Event
 and Blind Event still control whether attendees see each other before the
 event. Publish and Unpublish use the popup header's compact mobile mode
@@ -148,6 +154,110 @@ All 201 targeted tests passed on 2026-12-31. EntryPageComponent covered
 desktop layouts, all six badge colours against the full document, dismissal,
 reload, demo and login setup with local data. The version change used a
 simulated v2. These checks did not sign in through Firebase.
+
+## MSC-152
+
+**152.01 · React alignment** React in Components, Base and Template now
+matches Angular for row timestamps, linked card titles, the initial
+horizontal SmartList position, popup menu bounds and compact entry consent.
+It handles chat requests, blocks, leaving rooms, notification links and
+realtime counters.
+
+SmartList indexes rows by identity and alternate key. Chat actions use
+the index and batch read receipts. Reaction details stay current and
+loading older history preserves the visible message. On a 300-row list,
+React trackBy calls for a last-row lookup, patch and upsert dropped from
+300 each to 0, 1 and 2 respectively. This measures store operations only.
+
+On 2026-12-31, the React suites passed in Components (705), Base (1,850)
+and Template (17). React line and branch coverage was 100% in each project.
+Combined Angular and React reports covered all lines and branches in
+the Components and Base shared sources. The local Template build used
+packed React Components and Base snapshots. No packages were published.
+
+**152.02 · Sample tests and deployment schema** Each Template server ran
+one SampleCard pagination unit test separately. Go and Java had existing
+examples. Rust, Python, Node.js, .NET and PHP now have examples using the
+same bounds as the live handler. All seven passed. See
+`server/app/README.md` in Template.
+
+Rust, Python, Node.js, .NET and PHP accept stable 1.x deployment schemas
+from 1.6.0 onward. All five Template artifacts built. The existing Java
+JUnit check passed for 1.6.2. The Base report now counts
+`ContactPermissionsTest` once under `chat-api`.
+
+**152.02 · Chat access and blocked profiles** Java, Rust, Python,
+Node.js, .NET and PHP read `chatAccess` and expose the authenticated
+`GET /navigator/chat-access` and `GET /navigator/contacts/blocked` routes.
+The reference is the shared Go behavior in Base c51b90a and e493db7
+and the Template registrations in ef94d65 and 9af2798. Template has
+no separate address book.
+
+On 2026-12-31, all six Template servers matched the Go HTTP responses
+on an isolated copy of the demo data. Checks included event expiry,
+group invitations, archived and deleted records, cross-workspace profiles,
+blocks in either direction, missing profiles, pagination, invalid limits
+and absent credentials. All seven served the same public deployment
+configuration from the Template 1.6.2 seed. Base Java `check` and Template
+`standardTest` passed using locally built dependencies.
+
+**152.02 · Chat decisions and room membership** Base fe4277c, d68ed99
+and e309734 align the six Template servers with Go for requests, approvals,
+rejections, group invitations, blocking, unblocking and leaving. The servers
+use MongoDB transactions on the Template replica set. Counter updates return
+the new value directly. A new approval after a block opens a separate private
+room. The previous owner can read history up to the archive time.
+
+On 2026-12-31, isolated HTTP checks covered competing decisions on the
+same version, repeated leave, two-way notification hiding, edited and
+deleted messages, and separate unread counts for both owners. Normalized
+group approval responses matched Go on all six servers. The Java checks
+and all six Template builds passed. Delivery and retry handling remain
+separate from these checks.
+
+**152.02 · Chat pagination** On 2026-12-31, all six Template servers
+matched the Go page order, totals and continuation values for date and
+relevance in both directions. The isolated checks included ties, missing
+unread values, hidden members, numeric offsets and eight target messages
+across five pages. A target lookup skips at most one page of newer rows
+after counting them. Java Base and Template tests passed.
+
+**152.02 · Notification delivery and counters** Base cafa0e6 aligns Java,
+Rust, Python, Node.js, .NET and PHP with the Go chat and delivery behavior
+in c51b90a and the retry and unread tests in 2c3ee51. Repeating a chat
+decision produces one notification. Reading a message updates the delivery
+account even when a different profile owns the chat.
+
+On 2026-12-31, all six Template builds, Base Java `check`, Template Java
+`standardTest` and three targeted Go tests passed. Isolated HTTP checks
+against Go covered competing decisions, repeated reads, blocked recipients
+and a room at 2,147,483,647 unread messages. At that limit the preview
+updated and the counters stayed unchanged. MongoDB profiling showed that
+all six servers returned the pending request count from the update itself
+without a separate read for that count.
+
+The six workers ran with a previously confirmed device and simulated
+delivery failures. They retained the confirmation, skipped blocked and
+replaced devices, respected active leases and stopped after five attempts.
+The checks used an isolated replica set with external push delivery off.
+No live provider, manual QA or deployment was involved.
+
+**152.03 · Angular member chat** The Template chat used full thread scans
+before extraction (Template 613cd048). Base fa00211 now looks up actions,
+reactions, message details and channel counts by ID. Components 3c43aaf
+applies a read receipt in one batch, matching the React approach in
+Base fd8ca76. Late page receipts cannot change a newly opened channel's
+unread count. The MyScoutee home route retains its own event chat.
+
+On 2026-12-31, the 300-row SmartList test updated three rows in two groups
+with one state change. It preserved focus and unrelated rows. All 1,297
+Angular Components tests passed, with full line and branch coverage of
+the SmartList component. The focused runs passed 53 Base chat tests,
+seven Template chat access tests and four MyScoutee read-state tests.
+The broader Base coverage run was stopped before completion.
+
+Frontend 5cb1b0df8, Template a9ec3f5 and CI 59531af pin the local packages.
+The installed files matched the locked archives. No packages were published.
 
 ## MSC-151
 
@@ -563,9 +673,21 @@ remain in the development TODO.
 
 - **148.06.01 · Weekly rooms** New and previously met groups run
   independently on Wednesdays at 03:00 UTC. Each rule has its own
-  participation settings and strict gender balance by default. The met
-  rule excludes a third meeting if either profile or the job requires it. Shared Base scheduling
-  respects activation time. Template has no MyScoutee room jobs.
+  participation settings. Each Dating workspace draws from public
+  Game profiles without requiring an event signup. The new round
+  excludes past contacts. The repeat round excludes a third meeting
+  if either profile or the job requires it. Weekly rooms last seven
+  days. Completed meetings are processed before the next assignment.
+  The existing planner receives equal, even minimum and maximum
+  room sizes and requires equal numbers of men and women. Both weekly
+  jobs default to six seats. The organizer's invitation priorities
+  and event stage capacities remain separate. The six-person manual
+  scheduler fixture defines two three-person tables.
+  Disposable MongoDB checks cover 3+3, a configured 4+4, insufficient
+  and unbalanced pools, and a two-seat run with 100 players across
+  three weekly slots. Set MSC_WEEKLY_TEST_PORT to the local MongoDB port
+  to include TestWeeklyRoomsMongo. Shared Base scheduling respects
+  activation time. Template has no MyScoutee room jobs.
   Verified fresh MongoDB seeds, two repeatable 1.6.1 upgrades and
   an isolated server restart with a partial retry. Neither job backdated
   a round or duplicated rooms or welcome messages.

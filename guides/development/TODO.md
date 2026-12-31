@@ -1,32 +1,5 @@
 # MyScoutee tasks
 
-## MSC-152
-
-### Keep the Template developer platform aligned with Go and Angular
-
-Template supports seven servers and two frontends. Make shared changes in
-the repositories that own the affected features and verify both products
-where they use the same code. Backend development stays on Go and Angular.
-Backend-specific Java and Rust ports are outside MSC-152.
-
-- [ ] **152.01** Bring React up to date with Angular across Components,
-  Base and Template. Extend the existing Vitest tests for the affected flows.
-  Start with incoming chat requests, blocked contacts and navigation from
-  notifications. During React SmartList parity work, profile ID lookups
-  in `packages/react/src/list-store.ts` against the Angular behavior.
-  For the Template member chat, replace the remaining Base Angular
-  thread scans for actions, reactions and read receipts with SmartList
-  key lookups. Verify message details and channel unread counts.
-  See the [list review](frontend-sharing.md#angular-lists-and-local-data-on-2026-12-29).
-- [ ] **152.02** Port missing Go behavior used by Template to Java, Rust,
-  Python, Node.js, .NET and PHP. Compare Base handlers and Template entry
-  points with Go, starting with deployment schema compatibility, chat
-  access, message paging and notification delivery. Use the Go tests as
-  examples of the expected behavior.
-
-Additional server tests are optional per language. Extend the existing
-JUnit or Rust tests where useful. React regression tests take priority.
-
 ## MSC-149
 
 ### Release checks for a later run
@@ -44,3 +17,37 @@ JUnit or Rust tests where useful. React regression tests take priority.
   [archived 1.6.0 installer](releases/v1.6.0.md#archived-debian-package).
   After a successful rehearsal and approval, back up Netcup, update it
   and verify the app version, data and service health.
+
+## MSC-153
+
+### Community priorities and provider selection
+
+- [ ] **153.15** Revisit the Community questions from
+  [153.12](reference/completed-tasks.md#msc-153). Decide how personal
+  preferences, completed-work feedback and event matching should work in
+  Community.
+
+  - **Community Home.** Several offers from one provider share a single
+    interest score. Rating their painting offer can overwrite the score
+    given through their electrical work offer. Decide whether to keep one
+    provider preference or save interest per offer and average it per
+    provider. Clarify what the card and the Ratings list each represent.
+  - **Cases and Tasks.** The service picker sorts by distance and shows
+    neither personal interest nor past feedback. Service details show only
+    the review count. Show completed-work feedback where people choose a
+    provider or staff member, compare quotations and assign a person or
+    accepted quotation to a task. Distinguish the actual worker from the
+    listing owner. Decide how to display the review count, overall average
+    and breakdown by quality, reliability, communication and value, and
+    whether to show the viewer’s own preference separately.
+  - **Base Community matching.** Service interest currently plays no role
+    in case invitations. The base workspace allows priority matching for
+    events. The default affinity settings give one-sided interest zero
+    weight as relationship evidence. Decide whether mutual interest
+    between a customer and a provider should influence event invitations
+    or seating, and whether a provider has any reason to rate a customer.
+  - **Community groups.** Removing the group type selector left the
+    existing matching rules in place. Groups use announcements and votes,
+    with priority invitations disabled and random mixing in Mingle and
+    tournaments. Consider allowing Dating-style person priorities for
+    group events independently of service ratings and community votes.
