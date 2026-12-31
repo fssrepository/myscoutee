@@ -81,6 +81,10 @@
       "owner": "package",
       "path": "tests/consumer/mongo/indexes/integration-indexes-test.py"
     },
+    "upgrade-parity-test.py": {
+      "owner": "package",
+      "path": "tests/consumer/mongo/release/upgrade-parity-test.py"
+    },
     "migration-chain-test.py": {
       "owner": "package",
       "path": "tests/consumer/mongo/release/migration-chain-test.py"

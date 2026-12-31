@@ -1,5 +1,10 @@
 {
   "schemaVersion": 1,
+  "audit": {
+    "deploymentConfiguration": {
+      "schemaVersion": "1.6.2"
+    }
+  },
   "build": {
     "privateBuildServices": [
       "server",

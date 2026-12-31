@@ -80,6 +80,7 @@ db.notificationRuleConfigs.updateOne({ruleKey: 'event-met-groups'}, {$set: {enab
 const jobsBefore = plain(jobs());
 const beforeRetry = rows();
 db.deploymentConfigurations.updateOne({_id: 'deployment-configuration'}, {$set: {interfaceModeSwitchEnabled: false}});
+process.env.MYSCOUTEE_MIGRATION_SEED_DIRECTORY = '/migrations/1.6.2/seeds';
 load('/migrations/1.6.2/migrate.js');
 load('/runner.js');
 check.equal(db.deploymentConfigurations.findOne().interfaceModeSwitchEnabled, false);

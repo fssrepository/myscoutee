@@ -1,4 +1,54 @@
 {
+// Update only the original server captions. Retain operator translations.
+const directory = process.env.MYSCOUTEE_MIGRATION_SEED_DIRECTORY;
+const updates = JSON.parse(require('fs').readFileSync(directory + '/server-i18n-updates.json', 'utf8'));
+for (const {key, lang, previous, value} of updates) {
+    db.i18n_messages.updateOne({key, lang, value: previous}, {$set: {value}});
+}
+}
+
+{
+// Only move or retire fields that still match the original guide.
+const directory = process.env.MYSCOUTEE_MIGRATION_SEED_DIRECTORY;
+const fields = JSON.parse(require('fs').readFileSync(directory + '/guide-fields.json', 'utf8'));
+db.helpCenterGuideFields.bulkWrite(fields.map(({previous, next}) => {
+    if (!next) return {deleteOne: {filter: previous}};
+    if (previous) return {updateOne: {filter: previous, update: {$set: {order: next.order}}}};
+    return {updateOne: {filter: {screenKey: next.screenKey, id: next.id}, update: {$setOnInsert: next}, upsert: true}};
+}));
+}
+
+{
+// Keep previous revisions as history. Only supersede the unchanged system guide
+// for this workspace, screen and language. Insert before deactivating for retries.
+const fs = require('fs');
+const crypto = require('crypto');
+const directory = process.env.MYSCOUTEE_MIGRATION_SEED_DIRECTORY;
+const read = name => JSON.parse(fs.readFileSync(directory + '/' + name + '.json', 'utf8'));
+const ordered = (_, value) => value && typeof value === 'object' && !Array.isArray(value)
+    ? Object.fromEntries(Object.keys(value).sort().map(key => [key, value[key]])) : value;
+const digest = value => crypto.createHash('sha256').update(JSON.stringify(value, ordered)).digest('hex');
+const guides = db.helpCenterRevisions;
+for (const {previousId, previousSha256, revisions} of read('guide-revisions')) {
+    const previous = guides.findOne({_id: previousId, active: true});
+    if (!previous || digest(previous) !== previousSha256) continue;
+    const {baseGroupId = null, documentType, contextKey, lang} = previous;
+    const scope = {baseGroupId, documentType, contextKey, lang};
+    const ids = revisions.map(row => row._id);
+    if (guides.findOne({...scope, active: true, _id: {$nin: [previousId, ...ids]}})) continue;
+    const existing = guides.find({_id: {$in: ids}}).toArray();
+    if (existing.some(row => digest(row) !== digest(revisions.find(next => next._id === row._id)))) continue;
+    for (const row of revisions) {
+        guides.updateOne({_id: row._id}, {$setOnInsert: row}, {upsert: true});
+    }
+    if (!guides.updateOne(previous, {$set: {active: false}}).matchedCount) {
+        throw new Error('Guide changed during migration: ' + previousId);
+    }
+}
+db.i18n_messages.bulkWrite(read('retired-messages').map(filter => ({deleteOne: {filter}})));
+}
+
+{
 const names = db.getCollectionNames();
 if (names.includes('contactChatAccess')) {
     if (names.includes('chatAccess') && db.chatAccess.findOne()) {
@@ -228,11 +278,13 @@ if (original) {
             rules.updateOne({_id: original._id, 'runState.scheduleStartsAtIso': {$exists: false}}, {$set: changes});
         } else {
             add(flag('excludeAfterSecondMeeting', 'Exclude after two meetings', 'false'));
-            rules.updateOne({baseGroupId: null, ruleKey}, {$setOnInsert: {
+            if (rules.findOne({baseGroupId: null, ruleKey})) continue;
+            rules.updateOne({_id: id}, {$setOnInsert: {
                 _id: id, syncKey: id, ruleKey, label, category: original.category, description: label + '.description',
                 actionKey, triggerKind: 'scheduled_process', enabled: original.enabled, manualRunEnabled: true,
                 adminManageable: true, priority: 201, channels: original.channels, timing, scheduleSlots, parameters,
-                message: {}, runState: {currentStatus: 'idle', progressPercent: 0, pendingCount: 0, scheduleStartsAtIso: now},
+                message: {}, runState: {currentStatus: 'idle', progressPercent: 0, pendingCount: 0,
+                    progressDetail: 'Ready for the next scheduled slot.', scheduleStartsAtIso: now},
                 runHistory: [], createdDate: now, updatedDate: now, createdUser: 'notification-registry', updatedUser: 'notification-registry'
             }}, {upsert: true});
         }

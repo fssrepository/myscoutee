@@ -1,0 +1,26 @@
+[
+  {
+    "key": "stats.kpi.profile.visibility.caption",
+    "lang": "de",
+    "previous": "Öffentlich {public} · Freunde {friends} · Gastgeber {host}",
+    "value": "Öffentlich {public} · Freunde {friends} · Spiel aus {gameOff}"
+  },
+  {
+    "key": "stats.kpi.profile.visibility.caption",
+    "lang": "en",
+    "previous": "Public {public} · Friends {friends} · Host {host}",
+    "value": "Public {public} · Friends {friends} · Game off {gameOff}"
+  },
+  {
+    "key": "stats.kpi.profile.visibility.caption",
+    "lang": "es",
+    "previous": "Público {public} · Amigos {friends} · Anfitrión {host}",
+    "value": "Público {public} · Amigos {friends} · Juego desactivado {gameOff}"
+  },
+  {
+    "key": "stats.kpi.profile.visibility.caption",
+    "lang": "hu",
+    "previous": "Nyilvános {public} · Ismerősök {friends} · Házigazda {host}",
+    "value": "Nyilvános {public} · Ismerősök {friends} · Játék kikapcsolva {gameOff}"
+  }
+]

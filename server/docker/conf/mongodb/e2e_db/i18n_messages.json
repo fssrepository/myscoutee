@@ -221614,5 +221614,293 @@
     "key": "privacy.consent.updated",
     "lang": "hu",
     "value": "Frissült az adatvédelmi tájékoztató. Kérjük, nézd át újra a beállításaidat."
+  },
+  {
+    "_id": "i18n-message-de-asset-join-cancel-message",
+    "key": "asset.join.cancel.message",
+    "lang": "de",
+    "value": "Deine offene Beitrittsanfrage für diese Ressource wird zurückgezogen."
+  },
+  {
+    "_id": "i18n-message-de-confirmation-delete-event",
+    "key": "confirmation.delete.event",
+    "lang": "de",
+    "value": "Veranstaltung löschen?"
+  },
+  {
+    "_id": "i18n-message-de-event-delete-error",
+    "key": "event.delete.error",
+    "lang": "de",
+    "value": "Die Veranstaltung konnte nicht gelöscht werden."
+  },
+  {
+    "_id": "i18n-message-de-invitation-delete-error",
+    "key": "invitation.delete.error",
+    "lang": "de",
+    "value": "Die Einladung konnte nicht gelöscht werden."
+  },
+  {
+    "_id": "i18n-message-de-invitation-reject-error",
+    "key": "invitation.reject.error",
+    "lang": "de",
+    "value": "Die Einladung konnte nicht abgelehnt werden."
+  },
+  {
+    "_id": "i18n-message-de-member-admin-remove",
+    "key": "member.admin.remove",
+    "lang": "de",
+    "value": "Admin entfernen"
+  },
+  {
+    "_id": "i18n-message-de-member-admin-remove-error",
+    "key": "member.admin.remove.error",
+    "lang": "de",
+    "value": "Der Admin konnte nicht entfernt werden."
+  },
+  {
+    "_id": "i18n-message-de-member-remove-error",
+    "key": "member.remove.error",
+    "lang": "de",
+    "value": "Das Mitglied konnte nicht entfernt werden."
+  },
+  {
+    "_id": "i18n-message-de-request-cancel",
+    "key": "request.cancel",
+    "lang": "de",
+    "value": "Anfrage zurückziehen"
+  },
+  {
+    "_id": "i18n-message-de-request-join-cancel-error",
+    "key": "request.join.cancel.error",
+    "lang": "de",
+    "value": "Die Beitrittsanfrage konnte nicht zurückgezogen werden."
+  },
+  {
+    "_id": "i18n-message-de-request-reject-error",
+    "key": "request.reject.error",
+    "lang": "de",
+    "value": "Die Anfrage konnte nicht abgelehnt werden."
+  },
+  {
+    "_id": "i18n-message-de-request-send",
+    "key": "request.send",
+    "lang": "de",
+    "value": "Anfrage senden"
+  },
+  {
+    "_id": "i18n-message-en-asset-join-cancel-message",
+    "key": "asset.join.cancel.message",
+    "lang": "en",
+    "value": "Your pending request to join this asset will be cancelled."
+  },
+  {
+    "_id": "i18n-message-en-confirmation-delete-event",
+    "key": "confirmation.delete.event",
+    "lang": "en",
+    "value": "Delete event?"
+  },
+  {
+    "_id": "i18n-message-en-event-delete-error",
+    "key": "event.delete.error",
+    "lang": "en",
+    "value": "Unable to delete event."
+  },
+  {
+    "_id": "i18n-message-en-invitation-delete-error",
+    "key": "invitation.delete.error",
+    "lang": "en",
+    "value": "Unable to delete invitation."
+  },
+  {
+    "_id": "i18n-message-en-invitation-reject-error",
+    "key": "invitation.reject.error",
+    "lang": "en",
+    "value": "Unable to reject invitation."
+  },
+  {
+    "_id": "i18n-message-en-member-admin-remove",
+    "key": "member.admin.remove",
+    "lang": "en",
+    "value": "Remove admin"
+  },
+  {
+    "_id": "i18n-message-en-member-admin-remove-error",
+    "key": "member.admin.remove.error",
+    "lang": "en",
+    "value": "Unable to remove admin."
+  },
+  {
+    "_id": "i18n-message-en-member-remove-error",
+    "key": "member.remove.error",
+    "lang": "en",
+    "value": "Unable to remove member."
+  },
+  {
+    "_id": "i18n-message-en-request-cancel",
+    "key": "request.cancel",
+    "lang": "en",
+    "value": "Cancel request"
+  },
+  {
+    "_id": "i18n-message-en-request-join-cancel-error",
+    "key": "request.join.cancel.error",
+    "lang": "en",
+    "value": "Unable to cancel the join request."
+  },
+  {
+    "_id": "i18n-message-en-request-reject-error",
+    "key": "request.reject.error",
+    "lang": "en",
+    "value": "Unable to reject request."
+  },
+  {
+    "_id": "i18n-message-en-request-send",
+    "key": "request.send",
+    "lang": "en",
+    "value": "Send request"
+  },
+  {
+    "_id": "i18n-message-es-asset-join-cancel-message",
+    "key": "asset.join.cancel.message",
+    "lang": "es",
+    "value": "Se cancelará tu solicitud pendiente para unirte a este recurso."
+  },
+  {
+    "_id": "i18n-message-es-confirmation-delete-event",
+    "key": "confirmation.delete.event",
+    "lang": "es",
+    "value": "¿Eliminar el evento?"
+  },
+  {
+    "_id": "i18n-message-es-event-delete-error",
+    "key": "event.delete.error",
+    "lang": "es",
+    "value": "No se pudo eliminar el evento."
+  },
+  {
+    "_id": "i18n-message-es-invitation-delete-error",
+    "key": "invitation.delete.error",
+    "lang": "es",
+    "value": "No se pudo eliminar la invitación."
+  },
+  {
+    "_id": "i18n-message-es-invitation-reject-error",
+    "key": "invitation.reject.error",
+    "lang": "es",
+    "value": "No se pudo rechazar la invitación."
+  },
+  {
+    "_id": "i18n-message-es-member-admin-remove",
+    "key": "member.admin.remove",
+    "lang": "es",
+    "value": "Eliminar administrador"
+  },
+  {
+    "_id": "i18n-message-es-member-admin-remove-error",
+    "key": "member.admin.remove.error",
+    "lang": "es",
+    "value": "No se pudo eliminar al administrador."
+  },
+  {
+    "_id": "i18n-message-es-member-remove-error",
+    "key": "member.remove.error",
+    "lang": "es",
+    "value": "No se pudo eliminar al miembro."
+  },
+  {
+    "_id": "i18n-message-es-request-cancel",
+    "key": "request.cancel",
+    "lang": "es",
+    "value": "Cancelar solicitud"
+  },
+  {
+    "_id": "i18n-message-es-request-join-cancel-error",
+    "key": "request.join.cancel.error",
+    "lang": "es",
+    "value": "No se pudo cancelar la solicitud de acceso."
+  },
+  {
+    "_id": "i18n-message-es-request-reject-error",
+    "key": "request.reject.error",
+    "lang": "es",
+    "value": "No se pudo rechazar la solicitud."
+  },
+  {
+    "_id": "i18n-message-es-request-send",
+    "key": "request.send",
+    "lang": "es",
+    "value": "Enviar solicitud"
+  },
+  {
+    "_id": "i18n-message-hu-asset-join-cancel-message",
+    "key": "asset.join.cancel.message",
+    "lang": "hu",
+    "value": "Visszavonod az eszközhöz való csatlakozásra küldött függőben lévő kérelmedet."
+  },
+  {
+    "_id": "i18n-message-hu-confirmation-delete-event",
+    "key": "confirmation.delete.event",
+    "lang": "hu",
+    "value": "Törlöd az eseményt?"
+  },
+  {
+    "_id": "i18n-message-hu-event-delete-error",
+    "key": "event.delete.error",
+    "lang": "hu",
+    "value": "Nem sikerült törölni az eseményt."
+  },
+  {
+    "_id": "i18n-message-hu-invitation-delete-error",
+    "key": "invitation.delete.error",
+    "lang": "hu",
+    "value": "Nem sikerült törölni a meghívást."
+  },
+  {
+    "_id": "i18n-message-hu-invitation-reject-error",
+    "key": "invitation.reject.error",
+    "lang": "hu",
+    "value": "Nem sikerült elutasítani a meghívást."
+  },
+  {
+    "_id": "i18n-message-hu-member-admin-remove",
+    "key": "member.admin.remove",
+    "lang": "hu",
+    "value": "Adminisztrátor eltávolítása"
+  },
+  {
+    "_id": "i18n-message-hu-member-admin-remove-error",
+    "key": "member.admin.remove.error",
+    "lang": "hu",
+    "value": "Nem sikerült eltávolítani az adminisztrátort."
+  },
+  {
+    "_id": "i18n-message-hu-member-remove-error",
+    "key": "member.remove.error",
+    "lang": "hu",
+    "value": "Nem sikerült eltávolítani a tagot."
+  },
+  {
+    "_id": "i18n-message-hu-request-cancel",
+    "key": "request.cancel",
+    "lang": "hu",
+    "value": "Kérelem visszavonása"
+  },
+  {
+    "_id": "i18n-message-hu-request-join-cancel-error",
+    "key": "request.join.cancel.error",
+    "lang": "hu",
+    "value": "Nem sikerült visszavonni a csatlakozási kérelmet."
+  },
+  {
+    "_id": "i18n-message-hu-request-reject-error",
+    "key": "request.reject.error",
+    "lang": "hu",
+    "value": "Nem sikerült elutasítani a kérelmet."
+  },
+  {
+    "_id": "i18n-message-hu-request-send",
+    "key": "request.send",
+    "lang": "hu",
+    "value": "Kérelem küldése"
   }
 ]

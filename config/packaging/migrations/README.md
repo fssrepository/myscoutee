@@ -31,3 +31,10 @@ and workspace profiles. It preserves lifecycle states and uses public
 visibility when the old host marker held no separate visibility.
 These profiles start with Game off. Other profiles default to Game on.
 The weekly defaults enable new contacts and leave repeat meetings opt-in.
+
+The 1.6.2 migration also moves guide fields, archives superseded system
+explanations and updates the visibility caption in four languages. The
+revision hashes cover the original 1.6.1 documents with sorted object keys.
+Edited guides and translations keep their content. The retired Community
+services screen has no replacement guide. The Template shares field updates
+but has its own unchanged explanations and server captions.

@@ -29,6 +29,6 @@
     "synchronize-seed-profile-details": "myscoutee-packaging seeds synchronize-seed-profile-details"
   },
   "devDependencies": {
-    "@fssrepository/myscoutee-packaging": "https://codeload.github.com/fssrepository/myscoutee-packaging/tar.gz/f4c71af3441b2c4b3f07da7c14e5d449d8572695"
+    "@fssrepository/myscoutee-packaging": "1.6.2"
   }
 }
