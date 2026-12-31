@@ -1215,7 +1215,7 @@
     "_id": "i18n-message-en-blind-event",
     "key": "blind.event",
     "lang": "en",
-    "value": "Blind Event"
+    "value": "Attendees hidden"
   },
   {
     "_id": "i18n-message-en-birthday",
@@ -4377,7 +4377,7 @@
     "_id": "i18n-message-en-open-event",
     "key": "open.event",
     "lang": "en",
-    "value": "Open Event"
+    "value": "Attendees visible"
   },
   {
     "_id": "i18n-message-en-offline-ready",
@@ -22761,7 +22761,7 @@
     "_id": "i18n-message-en-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "en",
-    "value": "Blind Group"
+    "value": "Member list hidden"
   },
   {
     "_id": "i18n-message-en-groups-workspace",
@@ -22869,7 +22869,7 @@
     "_id": "i18n-message-en-groups-show-members",
     "key": "groups.show.members",
     "lang": "en",
-    "value": "Open Group"
+    "value": "Member list visible"
   },
   {
     "_id": "i18n-message-en-groups-show-members-description",
@@ -29145,7 +29145,7 @@
     "_id": "i18n-message-en-guide-event-editor-event-blind-mode-description",
     "key": "guide.event.editor.event-blind-mode.description",
     "lang": "en",
-    "value": "Blind Event hides attendees from each other before the event. Turn it off when guests should be able to preview who is coming."
+    "value": "Hide attendees from each other before the event. Turn this off to let guests see who is coming."
   },
   {
     "_id": "i18n-message-en-guide-event-editor-event-topics-label",
@@ -32613,7 +32613,7 @@
     "_id": "i18n-message-en-guide-event-checkout-event-blind-mode-description",
     "key": "guide.event.checkout.event-blind-mode.description",
     "lang": "en",
-    "value": "Blind Event hides attendees from each other before the event. Turn it off when guests should be able to preview who is coming."
+    "value": "Hide attendees from each other before the event. Turn this off to let guests see who is coming."
   },
   {
     "_id": "i18n-message-en-guide-event-checkout-event-ticketing-label",
@@ -37785,7 +37785,7 @@
     "_id": "i18n-message-hu-blind-event",
     "key": "blind.event",
     "lang": "hu",
-    "value": "Vak esemény"
+    "value": "Résztvevők rejtve"
   },
   {
     "_id": "i18n-message-hu-birthday",
@@ -40947,7 +40947,7 @@
     "_id": "i18n-message-hu-open-event",
     "key": "open.event",
     "lang": "hu",
-    "value": "Nyílt esemény"
+    "value": "Résztvevők láthatók"
   },
   {
     "_id": "i18n-message-hu-offline-ready",
@@ -50319,13 +50319,13 @@
     "_id": "i18n-message-hu-event-editor-auto-inviter-on",
     "key": "event.editor.auto.inviter.on",
     "lang": "hu",
-    "value": "Automatikus meghívó bekapcsolva"
+    "value": "Automata meghívó bekapcsolva"
   },
   {
     "_id": "i18n-message-hu-event-editor-auto-inviter-off",
     "key": "event.editor.auto.inviter.off",
     "lang": "hu",
-    "value": "Automatikus meghívó kikapcsolva"
+    "value": "Automata meghívó"
   },
   {
     "_id": "i18n-message-hu-event-editor-auto-inviter-enabled-description",
@@ -50349,7 +50349,7 @@
     "_id": "i18n-message-hu-event-editor-ticketing-off",
     "key": "event.editor.ticketing.off",
     "lang": "hu",
-    "value": "Jegykezelés kikapcsolva"
+    "value": "Jegykezelés"
   },
   {
     "_id": "i18n-message-hu-event-editor-ticketing-enabled-description",
@@ -50367,13 +50367,13 @@
     "_id": "i18n-message-hu-event-editor-auto-approve-on",
     "key": "event.editor.auto.approve.on",
     "lang": "hu",
-    "value": "Automatikus jóváhagyás bekapcsolva"
+    "value": "Automata jóváhagyás bekapcsolva"
   },
   {
     "_id": "i18n-message-hu-event-editor-auto-approve-off",
     "key": "event.editor.auto.approve.off",
     "lang": "hu",
-    "value": "Automatikus jóváhagyás kikapcsolva"
+    "value": "Automata jóváhagyás"
   },
   {
     "_id": "i18n-message-hu-event-editor-approval-required-description",
@@ -59331,7 +59331,7 @@
     "_id": "i18n-message-hu-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "hu",
-    "value": "Vak csoport"
+    "value": "Taglista rejtve"
   },
   {
     "_id": "i18n-message-hu-groups-workspace",
@@ -59439,7 +59439,7 @@
     "_id": "i18n-message-hu-groups-show-members",
     "key": "groups.show.members",
     "lang": "hu",
-    "value": "Nyílt csoport"
+    "value": "Taglista látható"
   },
   {
     "_id": "i18n-message-hu-groups-show-members-description",
@@ -65715,7 +65715,7 @@
     "_id": "i18n-message-hu-guide-event-editor-event-blind-mode-description",
     "key": "guide.event.editor.event-blind-mode.description",
     "lang": "hu",
-    "value": "A vak esemény résztvevői előre nem látják egymást. Kapcsold ki, ha a vendégeknek előzetesen is látniuk kell, kik érkeznek."
+    "value": "Ha elrejted a résztvevőket, az esemény előtt nem látják egymást. Kapcsold ki az elrejtést, ha előre láthatják, kik érkeznek."
   },
   {
     "_id": "i18n-message-hu-guide-event-editor-event-topics-label",
@@ -69183,7 +69183,7 @@
     "_id": "i18n-message-hu-guide-event-checkout-event-blind-mode-description",
     "key": "guide.event.checkout.event-blind-mode.description",
     "lang": "hu",
-    "value": "A vak esemény résztvevői előre nem látják egymást. Kapcsold ki, ha a vendégeknek előzetesen is látniuk kell, kik érkeznek."
+    "value": "Ha elrejted a résztvevőket, az esemény előtt nem látják egymást. Kapcsold ki az elrejtést, ha előre láthatják, kik érkeznek."
   },
   {
     "_id": "i18n-message-hu-guide-event-checkout-event-ticketing-label",
@@ -96585,7 +96585,7 @@
     "_id": "i18n-message-de-blind-event",
     "key": "blind.event",
     "lang": "de",
-    "value": "Blindes Ereignis"
+    "value": "Teilnehmer verborgen"
   },
   {
     "_id": "i18n-message-de-block-user",
@@ -102903,7 +102903,7 @@
     "_id": "i18n-message-de-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "de",
-    "value": "Blinde Gruppe"
+    "value": "Mitgliederliste verborgen"
   },
   {
     "_id": "i18n-message-de-groups-hide-members-description",
@@ -103035,7 +103035,7 @@
     "_id": "i18n-message-de-groups-show-members",
     "key": "groups.show.members",
     "lang": "de",
-    "value": "Offene Gruppe"
+    "value": "Mitgliederliste sichtbar"
   },
   {
     "_id": "i18n-message-de-groups-show-members-description",
@@ -113181,7 +113181,7 @@
     "_id": "i18n-message-de-guide-event-checkout-event-blind-mode-description",
     "key": "guide.event.checkout.event-blind-mode.description",
     "lang": "de",
-    "value": "Blind Event verbirgt die Teilnehmer vor der Veranstaltung voreinander. Schalten Sie es aus, wenn Gäste eine Vorschau sehen sollen, wer kommt."
+    "value": "Wenn du die Teilnehmer ausblendest, sehen sie vor der Veranstaltung nicht, wer kommt. Schalte die Option aus, um die Liste vorab zu zeigen."
   },
   {
     "_id": "i18n-message-de-guide-event-checkout-event-blind-mode-label",
@@ -113541,7 +113541,7 @@
     "_id": "i18n-message-de-guide-event-editor-event-blind-mode-description",
     "key": "guide.event.editor.event-blind-mode.description",
     "lang": "de",
-    "value": "Blind Event verbirgt die Teilnehmer vor der Veranstaltung voreinander. Schalten Sie es aus, wenn Gäste eine Vorschau sehen sollen, wer kommt."
+    "value": "Wenn du die Teilnehmer ausblendest, sehen sie vor der Veranstaltung nicht, wer kommt. Schalte die Option aus, um die Liste vorab zu zeigen."
   },
   {
     "_id": "i18n-message-de-guide-event-editor-event-blind-mode-label",
@@ -126105,7 +126105,7 @@
     "_id": "i18n-message-de-open-event",
     "key": "open.event",
     "lang": "de",
-    "value": "Offenes Ereignis"
+    "value": "Teilnehmer sichtbar"
   },
   {
     "_id": "i18n-message-de-open-events",
@@ -150717,7 +150717,7 @@
     "_id": "i18n-message-es-blind-event",
     "key": "blind.event",
     "lang": "es",
-    "value": "Evento ciego"
+    "value": "Asistentes ocultos"
   },
   {
     "_id": "i18n-message-es-block-user",
@@ -157035,7 +157035,7 @@
     "_id": "i18n-message-es-groups-hide-members",
     "key": "groups.hide.members",
     "lang": "es",
-    "value": "Grupo ciego"
+    "value": "Lista de miembros oculta"
   },
   {
     "_id": "i18n-message-es-groups-hide-members-description",
@@ -157167,7 +157167,7 @@
     "_id": "i18n-message-es-groups-show-members",
     "key": "groups.show.members",
     "lang": "es",
-    "value": "Grupo abierto"
+    "value": "Lista de miembros visible"
   },
   {
     "_id": "i18n-message-es-groups-show-members-description",
@@ -167313,7 +167313,7 @@
     "_id": "i18n-message-es-guide-event-checkout-event-blind-mode-description",
     "key": "guide.event.checkout.event-blind-mode.description",
     "lang": "es",
-    "value": "El evento ciego oculta a los asistentes entre sí antes del evento. Desactívelo cuando los invitados puedan obtener una vista previa de quién vendrá."
+    "value": "Oculta la lista de asistentes antes del evento. Desactiva esta opción para que los invitados vean quién asistirá."
   },
   {
     "_id": "i18n-message-es-guide-event-checkout-event-blind-mode-label",
@@ -167673,7 +167673,7 @@
     "_id": "i18n-message-es-guide-event-editor-event-blind-mode-description",
     "key": "guide.event.editor.event-blind-mode.description",
     "lang": "es",
-    "value": "El evento ciego oculta a los asistentes entre sí antes del evento. Desactívelo cuando los invitados puedan obtener una vista previa de quién vendrá."
+    "value": "Oculta la lista de asistentes antes del evento. Desactiva esta opción para que los invitados vean quién asistirá."
   },
   {
     "_id": "i18n-message-es-guide-event-editor-event-blind-mode-label",
@@ -180237,7 +180237,7 @@
     "_id": "i18n-message-es-open-event",
     "key": "open.event",
     "lang": "es",
-    "value": "Evento abierto"
+    "value": "Asistentes visibles"
   },
   {
     "_id": "i18n-message-es-open-events",

@@ -2,25 +2,25 @@
   {
     "_id": "i18n-bundle-en",
     "lang": "en",
-    "version": "2026.12.31.4",
+    "version": "2026.12.31.5",
     "updatedAt": 1798675200000
   },
   {
     "_id": "i18n-bundle-hu",
     "lang": "hu",
-    "version": "2026.12.31.4",
+    "version": "2026.12.31.6",
     "updatedAt": 1798675200000
   },
   {
     "_id": "i18n-bundle-de",
     "lang": "de",
-    "version": "2026.12.31.4",
+    "version": "2026.12.31.5",
     "updatedAt": 1798675200000
   },
   {
     "_id": "i18n-bundle-es",
     "lang": "es",
-    "version": "2026.12.31.4",
+    "version": "2026.12.31.5",
     "updatedAt": 1798675200000
   }
 ]
