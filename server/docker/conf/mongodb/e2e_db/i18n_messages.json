@@ -36420,16 +36420,10 @@
     "value": "Appointments in the case have changed."
   },
   {
-    "_id": "i18n-message-en-guide-community-services-home-service-discovery",
-    "key": "guide.community.services.home.service-discovery",
-    "lang": "en",
-    "value": "Browse service information and rank the provider. Several services from one provider share that person’s priority."
-  },
-  {
     "_id": "i18n-message-en-guide-community-services-service-list",
     "key": "guide.community.services.service-list",
     "lang": "en",
-    "value": "Create a service with +, then publish it. Drafts and trash are visible only to their owner. When selecting a provider for a case, + picks the service; choose the assigned worker when it has several staff members."
+    "value": "Use + to create a service, then publish it. In a case, filter by category and sort by distance, average score or latest review. Open the card menu to read reviews. Select a service with + and confirm with the checkmark. Choose the worker separately."
   },
   {
     "_id": "i18n-message-en-guide-community-service-editor-service-details",
@@ -36879,7 +36873,7 @@
     "_id": "i18n-message-en-feedback-evaluation-statistics",
     "key": "feedback.evaluation.statistics",
     "lang": "en",
-    "value": "Provider feedback"
+    "value": "Service reviews"
   },
   {
     "_id": "i18n-message-en-feedback-evaluation-count",
@@ -72996,16 +72990,10 @@
     "value": "Megváltoztak az ügy időpontfoglalásai."
   },
   {
-    "_id": "i18n-message-hu-guide-community-services-home-service-discovery",
-    "key": "guide.community.services.home.service-discovery",
-    "lang": "hu",
-    "value": "Nézd meg a szolgáltatásokat, és rangsorold a szolgáltatót. Egy szolgáltató több szolgáltatása ugyanahhoz a személyes prioritáshoz tartozik."
-  },
-  {
     "_id": "i18n-message-hu-guide-community-services-service-list",
     "key": "guide.community.services.service-list",
     "lang": "hu",
-    "value": "A + gombbal készíthetsz szolgáltatáslapot, majd közzéteheted. A piszkozatokat és a törölt lapokat csak te látod. Ügyhöz a + választ szolgáltatást; több munkatárs esetén az érintett szerelőt is kiválasztod."
+    "value": "A + gombbal hozhatsz létre szolgáltatást, majd közzéteheted. Ügyben kategóriára szűrhetsz, és távolság, átlagpontszám vagy a legutóbbi értékelés szerint rendezhetsz. Az értékeléseket a kártya menüjében találod. A + gombbal jelöld ki a szolgáltatást, majd a pipával erősítsd meg. A munkát végző személyt külön választhatod ki."
   },
   {
     "_id": "i18n-message-hu-guide-community-service-editor-service-details",
@@ -73455,7 +73443,7 @@
     "_id": "i18n-message-hu-feedback-evaluation-statistics",
     "key": "feedback.evaluation.statistics",
     "lang": "hu",
-    "value": "A szolgáltató értékelései"
+    "value": "A szolgáltatás értékelései"
   },
   {
     "_id": "i18n-message-hu-feedback-evaluation-count",
@@ -74604,106 +74592,10 @@
     "value": "New service"
   },
   {
-    "_id": "i18n-message-en-guide-community-services-home-category-description",
-    "key": "guide.community.services.home.category.description",
-    "lang": "en",
-    "value": "Choose a category directly here, or All to browse every category."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-category-label",
-    "key": "guide.community.services.home.category.label",
-    "lang": "en",
-    "value": "Category filter"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-profile-description",
-    "key": "guide.community.services.home.profile.description",
-    "lang": "en",
-    "value": "Use the eye icon to see the information behind this card before rating it."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-profile-label",
-    "key": "guide.community.services.home.profile.label",
-    "lang": "en",
-    "value": "Open details"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rates-description",
-    "key": "guide.community.services.home.rates.description",
-    "lang": "en",
-    "value": "Review given, received and mutual service-interest ratings with the available filters."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rates-label",
-    "key": "guide.community.services.home.rates.label",
-    "lang": "en",
-    "value": "Ratings"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-criteria-description",
-    "key": "guide.community.services.home.rating-criteria.description",
-    "lang": "en",
-    "value": "Adjust each criterion independently. Whole-number criterion scores can produce a fractional average such as 8.5."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-criteria-label",
-    "key": "guide.community.services.home.rating-criteria.label",
-    "lang": "en",
-    "value": "Rating criteria"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-details-description",
-    "key": "guide.community.services.home.rating-details.description",
-    "lang": "en",
-    "value": "Open the separate criteria. Their meaning follows the card type: a campaign and a service offer ask different questions. Their average is the displayed score."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-details-label",
-    "key": "guide.community.services.home.rating-details.label",
-    "lang": "en",
-    "value": "Detailed rating"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-input-description",
-    "key": "guide.community.services.home.rating-input.description",
-    "lang": "en",
-    "value": "Set your interest from 1 to 10. The value is a preference for this card, not a booking or a contract."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-input-label",
-    "key": "guide.community.services.home.rating-input.label",
-    "lang": "en",
-    "value": "Interest"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-save-description",
-    "key": "guide.community.services.home.rating-save.description",
-    "lang": "en",
-    "value": "Use Go to save the selected score and proceed to the next card."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-rating-save-label",
-    "key": "guide.community.services.home.rating-save.label",
-    "lang": "en",
-    "value": "Submit interest"
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-service-discovery-description",
-    "key": "guide.community.services.home.service-discovery.description",
-    "lang": "en",
-    "value": "Browse service cards, inspect the provider and express interest. Interest before the work uses different criteria from feedback after completion."
-  },
-  {
-    "_id": "i18n-message-en-guide-community-services-home-service-discovery-label",
-    "key": "guide.community.services.home.service-discovery.label",
-    "lang": "en",
-    "value": "Discover services"
-  },
-  {
     "_id": "i18n-message-en-guide-community-services-service-list-description",
     "key": "guide.community.services.service-list.description",
     "lang": "en",
-    "value": "Manage your service offers or select an available offer for a case. The available actions follow the current purpose and permissions."
+    "value": "Use + to create a service, then publish it. In a case, filter by category and sort by distance, average score or latest review. Open the card menu to read reviews. Select a service with + and confirm with the checkmark. Choose the worker separately."
   },
   {
     "_id": "i18n-message-en-guide-community-services-service-list-label",
@@ -76902,106 +76794,10 @@
     "value": "Új szolgáltatás"
   },
   {
-    "_id": "i18n-message-hu-guide-community-services-home-category-description",
-    "key": "guide.community.services.home.category.description",
-    "lang": "hu",
-    "value": "Válassz itt közvetlenül kategóriát, vagy az Összes lehetőséggel nézd meg mindet."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-category-label",
-    "key": "guide.community.services.home.category.label",
-    "lang": "hu",
-    "value": "Kategóriaszűrő"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-profile-description",
-    "key": "guide.community.services.home.profile.description",
-    "lang": "hu",
-    "value": "Értékelés előtt a szem ikonnal nyisd meg a kártyához tartozó további információt."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-profile-label",
-    "key": "guide.community.services.home.profile.label",
-    "lang": "hu",
-    "value": "Részletek megnyitása"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rates-description",
-    "key": "guide.community.services.home.rates.description",
-    "lang": "hu",
-    "value": "Nézd meg az adott, kapott és kölcsönös szolgáltatásérdeklődési értékeléseket az elérhető szűrőkkel."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rates-label",
-    "key": "guide.community.services.home.rates.label",
-    "lang": "hu",
-    "value": "Értékelések"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-criteria-description",
-    "key": "guide.community.services.home.rating-criteria.description",
-    "lang": "hu",
-    "value": "A szempontokat külön-külön állíthatod. Az egész pontokból tört átlag, például 8,5 is kijöhet."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-criteria-label",
-    "key": "guide.community.services.home.rating-criteria.label",
-    "lang": "hu",
-    "value": "Értékelési szempontok"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-details-description",
-    "key": "guide.community.services.home.rating-details.description",
-    "lang": "hu",
-    "value": "Nyisd meg a külön szempontokat. A jelentésük a kártya típusát követi: kampánynál és szolgáltatáshirdetésnél más kérdések szerepelnek. A megjelenített pont ezek átlaga."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-details-label",
-    "key": "guide.community.services.home.rating-details.label",
-    "lang": "hu",
-    "value": "Részletes értékelés"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-input-description",
-    "key": "guide.community.services.home.rating-input.description",
-    "lang": "hu",
-    "value": "Állítsd be az érdeklődésedet 1 és 10 között. Ez a kártyához tartozó preferencia, nem foglalás vagy szerződés."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-input-label",
-    "key": "guide.community.services.home.rating-input.label",
-    "lang": "hu",
-    "value": "Érdeklődés"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-save-description",
-    "key": "guide.community.services.home.rating-save.description",
-    "lang": "hu",
-    "value": "A Mehet gomb menti a kiválasztott pontot, majd a következő kártyára lép."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-rating-save-label",
-    "key": "guide.community.services.home.rating-save.label",
-    "lang": "hu",
-    "value": "Érdeklődés mentése"
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-service-discovery-description",
-    "key": "guide.community.services.home.service-discovery.description",
-    "lang": "hu",
-    "value": "Nézd át a szolgáltatásokat, ismerd meg a szolgáltatót és jelezd az érdeklődésed. A munka előtti érdeklődés más szempontokat használ, mint a befejezés utáni visszajelzés."
-  },
-  {
-    "_id": "i18n-message-hu-guide-community-services-home-service-discovery-label",
-    "key": "guide.community.services.home.service-discovery.label",
-    "lang": "hu",
-    "value": "Szolgáltatások felfedezése"
-  },
-  {
     "_id": "i18n-message-hu-guide-community-services-service-list-description",
     "key": "guide.community.services.service-list.description",
     "lang": "hu",
-    "value": "Kezeld a saját hirdetéseidet, vagy válassz elérhető szolgáltatást egy ügyhöz. A műveletek az aktuális célt és jogosultságot követik."
+    "value": "A + gombbal hozhatsz létre szolgáltatást, majd közzéteheted. Ügyben kategóriára szűrhetsz, és távolság, átlagpontszám vagy a legutóbbi értékelés szerint rendezhetsz. Az értékeléseket a kártya menüjében találod. A + gombbal jelöld ki a szolgáltatást, majd a pipával erősítsd meg. A munkát végző személyt külön választhatod ki."
   },
   {
     "_id": "i18n-message-hu-guide-community-services-service-list-label",
@@ -90732,12 +90528,6 @@
     "value": "Service details and availability"
   },
   {
-    "_id": "i18n-message-en-ui-service-priorities",
-    "key": "ui.service.priorities",
-    "lang": "en",
-    "value": "Service priorities"
-  },
-  {
     "_id": "i18n-message-en-ui-smileys-people",
     "key": "ui.smileys.people",
     "lang": "en",
@@ -91234,12 +91024,6 @@
     "key": "ui.service.details.and.availability",
     "lang": "hu",
     "value": "Szolgáltatás adatai és elérhetősége"
-  },
-  {
-    "_id": "i18n-message-hu-ui-service-priorities",
-    "key": "ui.service.priorities",
-    "lang": "hu",
-    "value": "Szolgáltatási prioritások"
   },
   {
     "_id": "i18n-message-hu-ui-smileys-people",
@@ -102129,7 +101913,7 @@
     "_id": "i18n-message-de-feedback-evaluation-statistics",
     "key": "feedback.evaluation.statistics",
     "lang": "de",
-    "value": "Feedback des Anbieters"
+    "value": "Bewertungen der Leistung"
   },
   {
     "_id": "i18n-message-de-feedback-evaluation-title",
@@ -110976,118 +110760,16 @@
     "value": "Neuer Dienst"
   },
   {
-    "_id": "i18n-message-de-guide-community-services-home-category-description",
-    "key": "guide.community.services.home.category.description",
-    "lang": "de",
-    "value": "Wählen Sie hier direkt eine Kategorie oder „Alle“, um alle Kategorien zu durchsuchen."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-category-label",
-    "key": "guide.community.services.home.category.label",
-    "lang": "de",
-    "value": "Kategoriefilter"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-profile-description",
-    "key": "guide.community.services.home.profile.description",
-    "lang": "de",
-    "value": "Verwenden Sie das Augensymbol, um die Informationen hinter dieser Karte anzuzeigen, bevor Sie sie bewerten."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-profile-label",
-    "key": "guide.community.services.home.profile.label",
-    "lang": "de",
-    "value": "Details öffnen"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rates-description",
-    "key": "guide.community.services.home.rates.description",
-    "lang": "de",
-    "value": "Bewerten Sie abgegebene, erhaltene und gegenseitige Service-Interessen-Bewertungen mit den verfügbaren Filtern."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rates-label",
-    "key": "guide.community.services.home.rates.label",
-    "lang": "de",
-    "value": "Bewertungen"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-criteria-description",
-    "key": "guide.community.services.home.rating-criteria.description",
-    "lang": "de",
-    "value": "Passen Sie jedes Kriterium unabhängig an. Ganzzahlige Kriterienbewertungen können einen Bruchdurchschnitt wie etwa 8,5 ergeben."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-criteria-label",
-    "key": "guide.community.services.home.rating-criteria.label",
-    "lang": "de",
-    "value": "Bewertungskriterien"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-details-description",
-    "key": "guide.community.services.home.rating-details.description",
-    "lang": "de",
-    "value": "Öffnen Sie die separaten Kriterien. Ihre Bedeutung richtet sich nach dem Kartentyp: Eine Kampagne und ein Serviceangebot stellen unterschiedliche Fragen. Ihr Durchschnitt ist die angezeigte Punktzahl."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-details-label",
-    "key": "guide.community.services.home.rating-details.label",
-    "lang": "de",
-    "value": "Detaillierte Bewertung"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-input-description",
-    "key": "guide.community.services.home.rating-input.description",
-    "lang": "de",
-    "value": "Legen Sie Ihren Zinssatz zwischen 1 und 10 fest. Der Wert ist eine Präferenz für diese Karte, keine Buchung oder ein Vertrag."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-input-label",
-    "key": "guide.community.services.home.rating-input.label",
-    "lang": "de",
-    "value": "Interesse"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-save-description",
-    "key": "guide.community.services.home.rating-save.description",
-    "lang": "de",
-    "value": "Verwenden Sie „Los“, um den ausgewählten Punktestand zu speichern und mit der nächsten Karte fortzufahren."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-rating-save-label",
-    "key": "guide.community.services.home.rating-save.label",
-    "lang": "de",
-    "value": "Interesse einreichen"
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-service-discovery",
-    "key": "guide.community.services.home.service-discovery",
-    "lang": "de",
-    "value": "Durchsuchen Sie Serviceinformationen und bewerten Sie den Anbieter. Mehrere Dienste eines Anbieters teilen sich die Priorität dieser Person."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-service-discovery-description",
-    "key": "guide.community.services.home.service-discovery.description",
-    "lang": "de",
-    "value": "Servicekarten durchstöbern, Anbieter begutachten und Interesse bekunden. Das Interesse vor der Arbeit verwendet andere Kriterien als das Feedback nach der Fertigstellung."
-  },
-  {
-    "_id": "i18n-message-de-guide-community-services-home-service-discovery-label",
-    "key": "guide.community.services.home.service-discovery.label",
-    "lang": "de",
-    "value": "Dienste entdecken"
-  },
-  {
     "_id": "i18n-message-de-guide-community-services-service-list",
     "key": "guide.community.services.service-list",
     "lang": "de",
-    "value": "Erstellen Sie einen Dienst mit + und veröffentlichen Sie ihn dann. Entwürfe und Papierkorb sind nur für ihren Besitzer sichtbar. Bei der Auswahl eines Anbieters für einen Fall wählt + den Dienst aus; Wählen Sie den zugewiesenen Arbeiter aus, wenn dieser mehrere Mitarbeiter hat."
+    "value": "Erstelle mit + eine Leistung und veröffentliche sie. In einem Fall kannst du nach Kategorie filtern und nach Entfernung, Durchschnittsnote oder letzter Bewertung sortieren. Im Kartenmenü findest du die Bewertungen. Wähle die Leistung mit + aus und bestätige mit dem Häkchen. Die ausführende Person wählst du separat."
   },
   {
     "_id": "i18n-message-de-guide-community-services-service-list-description",
     "key": "guide.community.services.service-list.description",
     "lang": "de",
-    "value": "Verwalten Sie Ihre Serviceangebote oder wählen Sie ein verfügbares Angebot für einen Fall aus. Die verfügbaren Aktionen richten sich nach dem aktuellen Zweck und den aktuellen Berechtigungen."
+    "value": "Erstelle mit + eine Leistung und veröffentliche sie. In einem Fall kannst du nach Kategorie filtern und nach Entfernung, Durchschnittsnote oder letzter Bewertung sortieren. Im Kartenmenü findest du die Bewertungen. Wähle die Leistung mit + aus und bestätige mit dem Häkchen. Die ausführende Person wählst du separat."
   },
   {
     "_id": "i18n-message-de-guide-community-services-service-list-label",
@@ -140616,12 +140298,6 @@
     "value": "Servicedetails und Verfügbarkeit"
   },
   {
-    "_id": "i18n-message-de-ui-service-priorities",
-    "key": "ui.service.priorities",
-    "lang": "de",
-    "value": "Dienstprioritäten"
-  },
-  {
     "_id": "i18n-message-de-ui-smileys-people",
     "key": "ui.smileys.people",
     "lang": "de",
@@ -156369,7 +156045,7 @@
     "_id": "i18n-message-es-feedback-evaluation-statistics",
     "key": "feedback.evaluation.statistics",
     "lang": "es",
-    "value": "Comentarios del proveedor"
+    "value": "Valoraciones del servicio"
   },
   {
     "_id": "i18n-message-es-feedback-evaluation-title",
@@ -165216,118 +164892,16 @@
     "value": "Nuevo servicio"
   },
   {
-    "_id": "i18n-message-es-guide-community-services-home-category-description",
-    "key": "guide.community.services.home.category.description",
-    "lang": "es",
-    "value": "Elija una categoría directamente aquí o Todo para explorar cada categoría."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-category-label",
-    "key": "guide.community.services.home.category.label",
-    "lang": "es",
-    "value": "filtro de categoría"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-profile-description",
-    "key": "guide.community.services.home.profile.description",
-    "lang": "es",
-    "value": "use el ícono del ojo para ver la información detrás de esta tarjeta antes de calificarla."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-profile-label",
-    "key": "guide.community.services.home.profile.label",
-    "lang": "es",
-    "value": "Abrir detalles"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rates-description",
-    "key": "guide.community.services.home.rates.description",
-    "lang": "es",
-    "value": "Revisar calificaciones otorgadas, recibidas y de interés de servicio mutuo con los filtros disponibles."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rates-label",
-    "key": "guide.community.services.home.rates.label",
-    "lang": "es",
-    "value": "Calificaciones"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-criteria-description",
-    "key": "guide.community.services.home.rating-criteria.description",
-    "lang": "es",
-    "value": "Ajusta cada criterio de forma independiente. Las puntuaciones de criterios de números enteros pueden producir un promedio fraccionario como 8,5."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-criteria-label",
-    "key": "guide.community.services.home.rating-criteria.label",
-    "lang": "es",
-    "value": "Criterios de calificación"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-details-description",
-    "key": "guide.community.services.home.rating-details.description",
-    "lang": "es",
-    "value": "Abra los criterios separados. Su significado depende del tipo de tarjeta: una campaña y una oferta de servicio plantean preguntas diferentes. Su promedio es la puntuación mostrada."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-details-label",
-    "key": "guide.community.services.home.rating-details.label",
-    "lang": "es",
-    "value": "Calificación detallada"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-input-description",
-    "key": "guide.community.services.home.rating-input.description",
-    "lang": "es",
-    "value": "Establece tu interés del 1 al 10. El valor es una preferencia para esta tarjeta, no una reserva ni un contrato."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-input-label",
-    "key": "guide.community.services.home.rating-input.label",
-    "lang": "es",
-    "value": "Interés"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-save-description",
-    "key": "guide.community.services.home.rating-save.description",
-    "lang": "es",
-    "value": "Utilice Ir para guardar la puntuación seleccionada y pasar a la siguiente tarjeta."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-rating-save-label",
-    "key": "guide.community.services.home.rating-save.label",
-    "lang": "es",
-    "value": "Enviar interés"
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-service-discovery",
-    "key": "guide.community.services.home.service-discovery",
-    "lang": "es",
-    "value": "busque información del servicio y clasifique al proveedor. Varios servicios de un proveedor comparten la prioridad de esa persona."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-service-discovery-description",
-    "key": "guide.community.services.home.service-discovery.description",
-    "lang": "es",
-    "value": "busque tarjetas de servicio, inspeccione el proveedor y exprese interés. El interés antes del trabajo utiliza criterios diferentes a los de la retroalimentación después de su finalización."
-  },
-  {
-    "_id": "i18n-message-es-guide-community-services-home-service-discovery-label",
-    "key": "guide.community.services.home.service-discovery.label",
-    "lang": "es",
-    "value": "Descubrir servicios"
-  },
-  {
     "_id": "i18n-message-es-guide-community-services-service-list",
     "key": "guide.community.services.service-list",
     "lang": "es",
-    "value": "Cree un servicio con + y luego publíquelo. Los borradores y la basura solo son visibles para su propietario. Al seleccionar un proveedor para un caso, + elige el servicio; elegir el trabajador asignado cuando éste tenga varios miembros en plantilla."
+    "value": "Crea un servicio con + y publícalo. En un caso, filtra por categoría y ordena por distancia, nota media o última valoración. Consulta las valoraciones en el menú de la tarjeta. Elige el servicio con + y confirma con la marca de verificación. Elige por separado a quien realizará el trabajo."
   },
   {
     "_id": "i18n-message-es-guide-community-services-service-list-description",
     "key": "guide.community.services.service-list.description",
     "lang": "es",
-    "value": "Administre sus ofertas de servicios o seleccione una oferta disponible para un caso. Las acciones disponibles siguen el propósito y los permisos actuales."
+    "value": "Crea un servicio con + y publícalo. En un caso, filtra por categoría y ordena por distancia, nota media o última valoración. Consulta las valoraciones en el menú de la tarjeta. Elige el servicio con + y confirma con la marca de verificación. Elige por separado a quien realizará el trabajo."
   },
   {
     "_id": "i18n-message-es-guide-community-services-service-list-label",
@@ -194856,12 +194430,6 @@
     "value": "Detalles del servicio y disponibilidad"
   },
   {
-    "_id": "i18n-message-es-ui-service-priorities",
-    "key": "ui.service.priorities",
-    "lang": "es",
-    "value": "Prioridades de servicio"
-  },
-  {
     "_id": "i18n-message-es-ui-smileys-people",
     "key": "ui.smileys.people",
     "lang": "es",
@@ -201048,24 +200616,6 @@
     "value": "Ihre Dienste"
   },
   {
-    "_id": "i18n-message-de-guide-context-community-services-home-description",
-    "key": "guide.context.community.services.home.description",
-    "lang": "de",
-    "value": "Dienstprioritäten"
-  },
-  {
-    "_id": "i18n-message-de-guide-context-community-services-home-summary",
-    "key": "guide.context.community.services.home.summary",
-    "lang": "de",
-    "value": "Dienstprioritäten"
-  },
-  {
-    "_id": "i18n-message-de-guide-context-community-services-home-title",
-    "key": "guide.context.community.services.home.title",
-    "lang": "de",
-    "value": "Dienstprioritäten"
-  },
-  {
     "_id": "i18n-message-de-guide-context-community-services-summary",
     "key": "guide.context.community.services.summary",
     "lang": "de",
@@ -201622,24 +201172,6 @@
     "key": "guide.context.community.services.description",
     "lang": "en",
     "value": "Your services"
-  },
-  {
-    "_id": "i18n-message-en-guide-context-community-services-home-description",
-    "key": "guide.context.community.services.home.description",
-    "lang": "en",
-    "value": "Service priorities"
-  },
-  {
-    "_id": "i18n-message-en-guide-context-community-services-home-summary",
-    "key": "guide.context.community.services.home.summary",
-    "lang": "en",
-    "value": "Service priorities"
-  },
-  {
-    "_id": "i18n-message-en-guide-context-community-services-home-title",
-    "key": "guide.context.community.services.home.title",
-    "lang": "en",
-    "value": "Service priorities"
   },
   {
     "_id": "i18n-message-en-guide-context-community-services-summary",
@@ -202200,24 +201732,6 @@
     "value": "Sus servicios"
   },
   {
-    "_id": "i18n-message-es-guide-context-community-services-home-description",
-    "key": "guide.context.community.services.home.description",
-    "lang": "es",
-    "value": "Prioridades de servicio"
-  },
-  {
-    "_id": "i18n-message-es-guide-context-community-services-home-summary",
-    "key": "guide.context.community.services.home.summary",
-    "lang": "es",
-    "value": "Prioridades de servicio"
-  },
-  {
-    "_id": "i18n-message-es-guide-context-community-services-home-title",
-    "key": "guide.context.community.services.home.title",
-    "lang": "es",
-    "value": "Prioridades de servicio"
-  },
-  {
     "_id": "i18n-message-es-guide-context-community-services-summary",
     "key": "guide.context.community.services.summary",
     "lang": "es",
@@ -202774,24 +202288,6 @@
     "key": "guide.context.community.services.description",
     "lang": "hu",
     "value": "Szolgáltatásaid"
-  },
-  {
-    "_id": "i18n-message-hu-guide-context-community-services-home-description",
-    "key": "guide.context.community.services.home.description",
-    "lang": "hu",
-    "value": "Szolgáltatási prioritások"
-  },
-  {
-    "_id": "i18n-message-hu-guide-context-community-services-home-summary",
-    "key": "guide.context.community.services.home.summary",
-    "lang": "hu",
-    "value": "Szolgáltatási prioritások"
-  },
-  {
-    "_id": "i18n-message-hu-guide-context-community-services-home-title",
-    "key": "guide.context.community.services.home.title",
-    "lang": "hu",
-    "value": "Szolgáltatási prioritások"
   },
   {
     "_id": "i18n-message-hu-guide-context-community-services-summary",
@@ -221902,5 +221398,221 @@
     "key": "game.type.failed",
     "lang": "hu",
     "value": "A lista nem nyitható meg. Próbáld újra."
+  },
+  {
+    "_id": "i18n-message-en-groups-home-mode",
+    "key": "groups.home.mode",
+    "lang": "en",
+    "value": "Group mode"
+  },
+  {
+    "_id": "i18n-message-en-groups-home-voting",
+    "key": "groups.home.voting",
+    "lang": "en",
+    "value": "Voting"
+  },
+  {
+    "_id": "i18n-message-en-groups-home-matching",
+    "key": "groups.home.matching",
+    "lang": "en",
+    "value": "Member matching"
+  },
+  {
+    "_id": "i18n-message-en-service-feedback-none",
+    "key": "service.feedback.none",
+    "lang": "en",
+    "value": "No reviews yet"
+  },
+  {
+    "_id": "i18n-message-en-service-action-feedback",
+    "key": "service.action.feedback",
+    "lang": "en",
+    "value": "View reviews"
+  },
+  {
+    "_id": "i18n-message-hu-groups-home-mode",
+    "key": "groups.home.mode",
+    "lang": "hu",
+    "value": "Működési mód"
+  },
+  {
+    "_id": "i18n-message-hu-groups-home-voting",
+    "key": "groups.home.voting",
+    "lang": "hu",
+    "value": "Szavazás"
+  },
+  {
+    "_id": "i18n-message-hu-groups-home-matching",
+    "key": "groups.home.matching",
+    "lang": "hu",
+    "value": "Tagok párosítása"
+  },
+  {
+    "_id": "i18n-message-hu-service-feedback-none",
+    "key": "service.feedback.none",
+    "lang": "hu",
+    "value": "Még nincs értékelés"
+  },
+  {
+    "_id": "i18n-message-hu-service-action-feedback",
+    "key": "service.action.feedback",
+    "lang": "hu",
+    "value": "Értékelések megnyitása"
+  },
+  {
+    "_id": "i18n-message-de-groups-home-mode",
+    "key": "groups.home.mode",
+    "lang": "de",
+    "value": "Gruppenmodus"
+  },
+  {
+    "_id": "i18n-message-de-groups-home-voting",
+    "key": "groups.home.voting",
+    "lang": "de",
+    "value": "Abstimmung"
+  },
+  {
+    "_id": "i18n-message-de-groups-home-matching",
+    "key": "groups.home.matching",
+    "lang": "de",
+    "value": "Mitglieder zusammenbringen"
+  },
+  {
+    "_id": "i18n-message-de-service-feedback-none",
+    "key": "service.feedback.none",
+    "lang": "de",
+    "value": "Noch keine Bewertungen"
+  },
+  {
+    "_id": "i18n-message-de-service-action-feedback",
+    "key": "service.action.feedback",
+    "lang": "de",
+    "value": "Bewertungen ansehen"
+  },
+  {
+    "_id": "i18n-message-es-groups-home-mode",
+    "key": "groups.home.mode",
+    "lang": "es",
+    "value": "Modo del grupo"
+  },
+  {
+    "_id": "i18n-message-es-groups-home-voting",
+    "key": "groups.home.voting",
+    "lang": "es",
+    "value": "Votación"
+  },
+  {
+    "_id": "i18n-message-es-groups-home-matching",
+    "key": "groups.home.matching",
+    "lang": "es",
+    "value": "Emparejar miembros"
+  },
+  {
+    "_id": "i18n-message-es-service-feedback-none",
+    "key": "service.feedback.none",
+    "lang": "es",
+    "value": "Sin valoraciones"
+  },
+  {
+    "_id": "i18n-message-es-service-action-feedback",
+    "key": "service.action.feedback",
+    "lang": "es",
+    "value": "Ver valoraciones"
+  },
+  {
+    "_id": "i18n-message-de-privacy-consent-accept-all",
+    "key": "privacy.consent.accept.all",
+    "lang": "de",
+    "value": "Alle akzeptieren"
+  },
+  {
+    "_id": "i18n-message-de-privacy-consent-options",
+    "key": "privacy.consent.options",
+    "lang": "de",
+    "value": "Weitere Optionen"
+  },
+  {
+    "_id": "i18n-message-de-privacy-consent-reject-all",
+    "key": "privacy.consent.reject.all",
+    "lang": "de",
+    "value": "Alle ablehnen"
+  },
+  {
+    "_id": "i18n-message-de-privacy-consent-updated",
+    "key": "privacy.consent.updated",
+    "lang": "de",
+    "value": "Unsere Datenschutzerklärung hat sich geändert. Bitte überprüfe deine Einstellungen für die neue Version."
+  },
+  {
+    "_id": "i18n-message-en-privacy-consent-accept-all",
+    "key": "privacy.consent.accept.all",
+    "lang": "en",
+    "value": "Accept all"
+  },
+  {
+    "_id": "i18n-message-en-privacy-consent-options",
+    "key": "privacy.consent.options",
+    "lang": "en",
+    "value": "More options"
+  },
+  {
+    "_id": "i18n-message-en-privacy-consent-reject-all",
+    "key": "privacy.consent.reject.all",
+    "lang": "en",
+    "value": "Reject all"
+  },
+  {
+    "_id": "i18n-message-en-privacy-consent-updated",
+    "key": "privacy.consent.updated",
+    "lang": "en",
+    "value": "Our privacy policy has changed. Please review your choices for the new version."
+  },
+  {
+    "_id": "i18n-message-es-privacy-consent-accept-all",
+    "key": "privacy.consent.accept.all",
+    "lang": "es",
+    "value": "Aceptar todo"
+  },
+  {
+    "_id": "i18n-message-es-privacy-consent-options",
+    "key": "privacy.consent.options",
+    "lang": "es",
+    "value": "Más opciones"
+  },
+  {
+    "_id": "i18n-message-es-privacy-consent-reject-all",
+    "key": "privacy.consent.reject.all",
+    "lang": "es",
+    "value": "Rechazar todo"
+  },
+  {
+    "_id": "i18n-message-es-privacy-consent-updated",
+    "key": "privacy.consent.updated",
+    "lang": "es",
+    "value": "Hemos actualizado la política de privacidad. Revisa tus preferencias para la nueva versión."
+  },
+  {
+    "_id": "i18n-message-hu-privacy-consent-accept-all",
+    "key": "privacy.consent.accept.all",
+    "lang": "hu",
+    "value": "Összes elfogadása"
+  },
+  {
+    "_id": "i18n-message-hu-privacy-consent-options",
+    "key": "privacy.consent.options",
+    "lang": "hu",
+    "value": "További lehetőségek"
+  },
+  {
+    "_id": "i18n-message-hu-privacy-consent-reject-all",
+    "key": "privacy.consent.reject.all",
+    "lang": "hu",
+    "value": "Összes elutasítása"
+  },
+  {
+    "_id": "i18n-message-hu-privacy-consent-updated",
+    "key": "privacy.consent.updated",
+    "lang": "hu",
+    "value": "Frissült az adatvédelmi tájékoztató. Kérjük, nézd át újra a beállításaidat."
   }
 ]

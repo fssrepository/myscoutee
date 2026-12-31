@@ -155,6 +155,39 @@ desktop layouts, all six badge colours against the full document, dismissal,
 reload, demo and login setup with local data. The version change used a
 simulated v2. These checks did not sign in through Firebase.
 
+**153.15 · Community voting, member matching and service feedback**
+Frontend `3988eb498` and Go `e45dac9` resolve the questions from 153.12.
+The base Community uses Voting Home with its existing announcement and
+voting rights. New subgroups default to Member matching. Creators can
+choose Voting with the same two-position switch used for Lite and
+Advanced. The choice is fixed on creation. Older groups keep Voting.
+
+People set priorities within the active matching group. The weekly job,
+priority invitations, Mingle and tournaments respect that group's mode.
+Matching Community groups and Work use Dating's Game settings. Services
+and votes have no personal priority score.
+
+The case picker shows all visible published services, including those
+without reviews. It starts with Distance and offers Relevant and Recent.
+A single list request returns feedback totals and averages by service.
+Opening the summary loads visible submitted reviews with the worker's
+name and scores for quality, reliability, communication and value.
+Reviewers, case references and private comments stay private. Grouped
+lists use SmartList's first-item positioning under the sticky heading.
+
+On 2026-12-31 the full run passed 5,879 Angular tests and 72 worker tests.
+V8 covered all 58,267 lines, 64,963 branches and 14,921 functions.
+After the final test changes, all 184 tests in the four affected files
+passed. This focused run exercised all four previously missed statements
+in unchanged application files. The two runs together covered all 66,236
+statements. The Go suite covered all statements
+and 29,945 branches using the test database fixtures. The 32 compiled UI
+checks passed. Headless Chrome 159 checked mobile and desktop layouts,
+reload, both modes, a ballot, Game in both Work levels, picker requests
+and scrolling with local sample data. The translation audit still flagged
+13 strings in unchanged event screens. Template has no equivalent product
+screens or matching jobs.
+
 ## MSC-152
 
 **152.01 · React alignment** React in Components, Base and Template now

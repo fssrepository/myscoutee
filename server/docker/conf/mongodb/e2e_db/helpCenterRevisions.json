@@ -52696,13 +52696,13 @@
     ]
   },
   {
-    "_id": "community:explanation-community.services-en-v9",
+    "_id": "community:explanation-community.services-en-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "community.services",
     "lang": "en",
     "languageLabel": "English",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Your services",
@@ -52720,7 +52720,7 @@
         "icon": "help_outline",
         "title": "Service offers",
         "blurb": "",
-        "contentHtml": "<p>Manage your service offers or select an available offer for a case. The available actions follow the current purpose and permissions.</p>"
+        "contentHtml": "<p>Use + to create a service, then publish it. In a case, filter by category and sort by distance, average score or latest review. Open the card menu to read reviews. Select a service with + and confirm with the checkmark. Choose the worker separately.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -52861,13 +52861,13 @@
     ]
   },
   {
-    "_id": "community:explanation-community.services-hu-v9",
+    "_id": "community:explanation-community.services-hu-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "community.services",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Szolgáltatásaid",
@@ -52885,7 +52885,7 @@
         "icon": "help_outline",
         "title": "Szolgáltatáshirdetések",
         "blurb": "",
-        "contentHtml": "<p>Kezeld a saját hirdetéseidet, vagy válassz elérhető szolgáltatást egy ügyhöz. A műveletek az aktuális célt és jogosultságot követik.</p>"
+        "contentHtml": "<p>A + gombbal hozhatsz létre szolgáltatást, majd közzéteheted. Ügyben kategóriára szűrhetsz, és távolság, átlagpontszám vagy a legutóbbi értékelés szerint rendezhetsz. Az értékeléseket a kártya menüjében találod. A + gombbal jelöld ki a szolgáltatást, majd a pipával erősítsd meg. A munkát végző személyt külön választhatod ki.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -53033,7 +53033,7 @@
     "lang": "en",
     "languageLabel": "English",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Service priorities",
     "summary": "Service priorities",
@@ -53126,7 +53126,7 @@
     "lang": "hu",
     "languageLabel": "Magyar",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Szolgáltatási prioritások",
     "summary": "Szolgáltatási prioritások",
@@ -66598,13 +66598,13 @@
     ]
   },
   {
-    "_id": "work:explanation-community.services-en-v9",
+    "_id": "work:explanation-community.services-en-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "community.services",
     "lang": "en",
     "languageLabel": "English",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Your services",
@@ -66622,7 +66622,7 @@
         "icon": "help_outline",
         "title": "Service offers",
         "blurb": "",
-        "contentHtml": "<p>Manage your service offers or select an available offer for a case. The available actions follow the current purpose and permissions.</p>"
+        "contentHtml": "<p>Use + to create a service, then publish it. In a case, filter by category and sort by distance, average score or latest review. Open the card menu to read reviews. Select a service with + and confirm with the checkmark. Choose the worker separately.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -66763,13 +66763,13 @@
     ]
   },
   {
-    "_id": "work:explanation-community.services-hu-v9",
+    "_id": "work:explanation-community.services-hu-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "community.services",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Szolgáltatásaid",
@@ -66787,7 +66787,7 @@
         "icon": "help_outline",
         "title": "Szolgáltatáshirdetések",
         "blurb": "",
-        "contentHtml": "<p>Kezeld a saját hirdetéseidet, vagy válassz elérhető szolgáltatást egy ügyhöz. A műveletek az aktuális célt és jogosultságot követik.</p>"
+        "contentHtml": "<p>A + gombbal hozhatsz létre szolgáltatást, majd közzéteheted. Ügyben kategóriára szűrhetsz, és távolság, átlagpontszám vagy a legutóbbi értékelés szerint rendezhetsz. Az értékeléseket a kártya menüjében találod. A + gombbal jelöld ki a szolgáltatást, majd a pipával erősítsd meg. A munkát végző személyt külön választhatod ki.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -66935,7 +66935,7 @@
     "lang": "en",
     "languageLabel": "English",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Service priorities",
     "summary": "Service priorities",
@@ -67028,7 +67028,7 @@
     "lang": "hu",
     "languageLabel": "Magyar",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Szolgáltatási prioritások",
     "summary": "Szolgáltatási prioritások",
@@ -127785,13 +127785,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-community.services-de-v9",
+    "_id": "community:explanation-community.services-de-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "community.services",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -127801,7 +127801,7 @@
         "icon": "help_outline",
         "title": "Serviceangebote",
         "blurb": "",
-        "contentHtml": "<p>Verwalten Sie Ihre Serviceangebote oder wählen Sie ein verfügbares Angebot für einen Fall aus. Die verfügbaren Aktionen richten sich nach dem aktuellen Zweck und den aktuellen Berechtigungen.</p>"
+        "contentHtml": "<p>Erstelle mit + eine Leistung und veröffentliche sie. In einem Fall kannst du nach Kategorie filtern und nach Entfernung, Durchschnittsnote oder letzter Bewertung sortieren. Im Kartenmenü findest du die Bewertungen. Wähle die Leistung mit + aus und bestätige mit dem Häkchen. Die ausführende Person wählst du separat.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -127950,13 +127950,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "community:explanation-community.services-es-v9",
+    "_id": "community:explanation-community.services-es-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-community",
     "contextKey": "community.services",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -127966,7 +127966,7 @@
         "icon": "help_outline",
         "title": "Ofertas de servicios",
         "blurb": "",
-        "contentHtml": "<p>Administre sus ofertas de servicios o seleccione una oferta disponible para un caso. Las acciones disponibles siguen el propósito y los permisos actuales.</p>"
+        "contentHtml": "<p>Crea un servicio con + y publícalo. En un caso, filtra por categoría y ordena por distancia, nota media o última valoración. Consulta las valoraciones en el menú de la tarjeta. Elige el servicio con + y confirma con la marca de verificación. Elige por separado a quien realizará el trabajo.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -128122,7 +128122,7 @@
     "lang": "de",
     "languageLabel": "Deutsch",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -128215,7 +128215,7 @@
     "lang": "es",
     "languageLabel": "Español",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -163797,13 +163797,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-community.services-de-v9",
+    "_id": "work:explanation-community.services-de-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "community.services",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -163813,7 +163813,7 @@
         "icon": "help_outline",
         "title": "Serviceangebote",
         "blurb": "",
-        "contentHtml": "<p>Verwalten Sie Ihre Serviceangebote oder wählen Sie ein verfügbares Angebot für einen Fall aus. Die verfügbaren Aktionen richten sich nach dem aktuellen Zweck und den aktuellen Berechtigungen.</p>"
+        "contentHtml": "<p>Erstelle mit + eine Leistung und veröffentliche sie. In einem Fall kannst du nach Kategorie filtern und nach Entfernung, Durchschnittsnote oder letzter Bewertung sortieren. Im Kartenmenü findest du die Bewertungen. Wähle die Leistung mit + aus und bestätige mit dem Häkchen. Die ausführende Person wählst du separat.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -163962,13 +163962,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "work:explanation-community.services-es-v9",
+    "_id": "work:explanation-community.services-es-v10",
     "documentType": "explanation",
     "baseGroupId": "myscoutee-work",
     "contextKey": "community.services",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -163978,7 +163978,7 @@
         "icon": "help_outline",
         "title": "Ofertas de servicios",
         "blurb": "",
-        "contentHtml": "<p>Administre sus ofertas de servicios o seleccione una oferta disponible para un caso. Las acciones disponibles siguen el propósito y los permisos actuales.</p>"
+        "contentHtml": "<p>Crea un servicio con + y publícalo. En un caso, filtra por categoría y ordena por distancia, nota media o última valoración. Consulta las valoraciones en el menú de la tarjeta. Elige el servicio con + y confirma con la marca de verificación. Elige por separado a quien realizará el trabajo.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -164134,7 +164134,7 @@
     "lang": "de",
     "languageLabel": "Deutsch",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -164227,7 +164227,7 @@
     "lang": "es",
     "languageLabel": "Español",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -194095,13 +194095,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "explanation-community-services-default-de-v9",
+    "_id": "explanation-community-services-default-de-v10",
     "documentType": "explanation",
     "baseGroupId": null,
     "contextKey": "community.services",
     "lang": "de",
     "languageLabel": "Deutsch",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -194111,7 +194111,7 @@
         "icon": "help_outline",
         "title": "Serviceangebote",
         "blurb": "",
-        "contentHtml": "<p>Verwalten Sie Ihre Serviceangebote oder wählen Sie ein verfügbares Angebot für einen Fall aus. Die verfügbaren Aktionen richten sich nach dem aktuellen Zweck und den aktuellen Berechtigungen.</p>"
+        "contentHtml": "<p>Erstelle mit + eine Leistung und veröffentliche sie. In einem Fall kannst du nach Kategorie filtern und nach Entfernung, Durchschnittsnote oder letzter Bewertung sortieren. Im Kartenmenü findest du die Bewertungen. Wähle die Leistung mit + aus und bestätige mit dem Häkchen. Die ausführende Person wählst du separat.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -194257,13 +194257,13 @@
     "description": "Ihre Dienste"
   },
   {
-    "_id": "explanation-community-services-default-en-v9",
+    "_id": "explanation-community-services-default-en-v10",
     "documentType": "explanation",
     "baseGroupId": null,
     "contextKey": "community.services",
     "lang": "en",
     "languageLabel": "English",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Your services",
@@ -194281,7 +194281,7 @@
         "icon": "help_outline",
         "title": "Service offers",
         "blurb": "",
-        "contentHtml": "<p>Manage your service offers or select an available offer for a case. The available actions follow the current purpose and permissions.</p>"
+        "contentHtml": "<p>Use + to create a service, then publish it. In a case, filter by category and sort by distance, average score or latest review. Open the card menu to read reviews. Select a service with + and confirm with the checkmark. Choose the worker separately.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -194425,13 +194425,13 @@
     "isSystem": false,
     "createdDate": "2026-10-07T00:00:00.000Z",
     "createdUser": "system",
-    "_id": "explanation-community-services-default-es-v9",
+    "_id": "explanation-community-services-default-es-v10",
     "documentType": "explanation",
     "baseGroupId": null,
     "contextKey": "community.services",
     "lang": "es",
     "languageLabel": "Español",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "sections": [
@@ -194441,7 +194441,7 @@
         "icon": "help_outline",
         "title": "Ofertas de servicios",
         "blurb": "",
-        "contentHtml": "<p>Administre sus ofertas de servicios o seleccione una oferta disponible para un caso. Las acciones disponibles siguen el propósito y los permisos actuales.</p>"
+        "contentHtml": "<p>Crea un servicio con + y publícalo. En un caso, filtra por categoría y ordena por distancia, nota media o última valoración. Consulta las valoraciones en el menú de la tarjeta. Elige el servicio con + y confirma con la marca de verificación. Elige por separado a quien realizará el trabajo.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -194587,13 +194587,13 @@
     "description": "Sus servicios"
   },
   {
-    "_id": "explanation-community-services-default-hu-v9",
+    "_id": "explanation-community-services-default-hu-v10",
     "documentType": "explanation",
     "baseGroupId": null,
     "contextKey": "community.services",
     "lang": "hu",
     "languageLabel": "Magyar",
-    "version": 9,
+    "version": 10,
     "active": true,
     "presentation": "tour",
     "title": "Szolgáltatásaid",
@@ -194611,7 +194611,7 @@
         "icon": "help_outline",
         "title": "Szolgáltatáshirdetések",
         "blurb": "",
-        "contentHtml": "<p>Kezeld a saját hirdetéseidet, vagy válassz elérhető szolgáltatást egy ügyhöz. A műveletek az aktuális célt és jogosultságot követik.</p>"
+        "contentHtml": "<p>A + gombbal hozhatsz létre szolgáltatást, majd közzéteheted. Ügyben kategóriára szűrhetsz, és távolság, átlagpontszám vagy a legutóbbi értékelés szerint rendezhetsz. Az értékeléseket a kártya menüjében találod. A + gombbal jelöld ki a szolgáltatást, majd a pipával erősítsd meg. A munkát végző személyt külön választhatod ki.</p>"
       },
       {
         "id": "guide-card-actions",
@@ -194762,7 +194762,7 @@
     "lang": "de",
     "languageLabel": "Deutsch",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -194852,7 +194852,7 @@
     "lang": "en",
     "languageLabel": "English",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Service priorities",
     "summary": "Service priorities",
@@ -194948,7 +194948,7 @@
     "lang": "es",
     "languageLabel": "Español",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "sections": [
       {
@@ -195038,7 +195038,7 @@
     "lang": "hu",
     "languageLabel": "Magyar",
     "version": 7,
-    "active": true,
+    "active": false,
     "presentation": "tour",
     "title": "Szolgáltatási prioritások",
     "summary": "Szolgáltatási prioritások",
