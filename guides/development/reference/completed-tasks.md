@@ -682,7 +682,8 @@ remain in the development TODO.
   room sizes and requires equal numbers of men and women. Both weekly
   jobs default to six seats. The organizer's invitation priorities
   and event stage capacities remain separate. The six-person manual
-  scheduler fixture defines two three-person tables.
+  scheduler fixture disables balance for its two three-person tables
+  and restores the original rule during cleanup.
   Disposable MongoDB checks cover 3+3, a configured 4+4, insufficient
   and unbalanced pools, and a two-seat run with 100 players across
   three weekly slots. Set MSC_WEEKLY_TEST_PORT to the local MongoDB port
@@ -692,7 +693,10 @@ remain in the development TODO.
   an isolated server restart with a partial retry. Neither job backdated
   a round or duplicated rooms or welcome messages.
 - **148.06.02 · Matching** The planner checks blocks and quotas during
-  selection, fill, fallback and swaps. It recomputes connectivity only
+  selection, fill, fallback and swaps. With gender balance enabled, every
+  room must have equal numbers of men and women, including when filling
+  an existing room. A 2–4 seat range permits 1+1 or 2+2. With balance
+  disabled, three people can also share the room. It recomputes connectivity only
   in the affected component (994 of 9,994 remaining people in the
   10,000-person benchmark). Swaps use positive cross-group edges and
   preserve traversal order. Results matched exhaustive scans on 120 graphs.

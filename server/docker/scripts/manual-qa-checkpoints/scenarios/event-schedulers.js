@@ -520,8 +520,11 @@
           $set: {
             manualRunEnabled: true,
             parameters: [
+              // This fixture checks two three-person rooms and restores the original rule afterwards.
               ...(rule.parameters || []).filter(
                 parameter => parameter.key !== scopeParameter.key
+              ).map(parameter => parameter.key === "jobs.process.randomGroups.requireGenderBalance"
+                ? { ...parameter, textValue: "false" } : parameter
               ),
               scopeParameter
             ],
